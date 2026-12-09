@@ -25,7 +25,7 @@ A Coruja Criativa Tech ajuda instituições de ensino a transformar atendimento 
 
 ## Referência
 - [Radar 2027](https://corujacriativatech.com.br/radar-2027/): dados recentes, com fontes, sobre matrículas, mensalidades, atendimento e IA para gestores de escolas no Brasil.
-- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre tempo de resposta, rematrícula, IA no atendimento, Selo e Raio-X.
+- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre estruturação comercial, tempo de resposta, rematrícula, CRM, IA no atendimento, Raio-X e Selo.
 - [Ebook Da mensagem à matrícula](https://chaisales.github.io/ebook/): guia prático (R$ 27) para escolas pararem de perder famílias entre a primeira mensagem e a matrícula.
 
 ## Artigos
