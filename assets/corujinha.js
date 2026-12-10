@@ -1,5 +1,5 @@
-/* Corujinha · assistente virtual da Coruja Criativa Tech
-   Assistente automática com respostas prontas (não é IA generativa).
+/* Charles · assistente virtual da Coruja Criativa Tech
+   Assistente automático com respostas prontas (não é IA generativa).
    Não coleta dados pessoais: nada do que a pessoa digita sai do navegador. */
 (function () {
   var d = document, w = window;
@@ -7,13 +7,13 @@
   if (/^\/(comercial|painel|producao|oi)\//.test(location.pathname)) return;
 
   var WA = 'https://wa.me/5581999455944?text=';
-  function wa(msg) { return WA + encodeURIComponent('Olá, Chaiane! Vim pela Corujinha do site. ' + msg); }
+  function wa(msg) { return WA + encodeURIComponent('Olá, Chaiane! Vim pelo Charles do site. ' + msg); }
 
   /* ---------- Base de respostas ---------- */
   var INICIO = ['comercial', 'rematricula', 'conteudo', 'produtos', 'pessoa'];
   var R = {
     inicio: {
-      t: 'Oi! Eu sou a <b>Corujinha</b>, assistente da Coruja Criativa Tech. 🦉<br>Me conta: o que você está buscando hoje?',
+      t: 'Oi! Eu sou o <b>Charles</b>, assistente virtual da Coruja Criativa Tech. 🦉<br>Me conta: o que você está buscando hoje?',
       o: INICIO
     },
     comercial: {
@@ -69,7 +69,7 @@
     },
     ia: {
       q: 'IA no atendimento',
-      t: 'Dá para usar IA no atendimento às famílias, com cuidado: ela ajuda a responder rápido, mas não substitui quem resolve. E as famílias precisam saber quando estão falando com uma máquina. Eu mesma sou uma assistente automática, com respostas prontas. 😉',
+      t: 'Dá para usar IA no atendimento às famílias, com cuidado: ela ajuda a responder rápido, mas não substitui quem resolve. E as famílias precisam saber quando estão falando com uma máquina. Eu mesmo sou um assistente automático, com respostas prontas. 😉',
       l: [['Política de IA', '/politica-de-ia/'], ['Agente de IA no WhatsApp', '/blog/agente-de-ia-no-whatsapp-para-escolas/']],
       o: ['comercial', 'pessoa']
     },
@@ -81,7 +81,7 @@
     },
     naosei: {
       t: 'Hmm, essa eu ainda não sei responder. 🦉 Posso te mostrar os assuntos que eu conheço, ou você fala direto com a Chaiane.',
-      w: 'Tenho uma dúvida que a Corujinha não soube responder.',
+      w: 'Tenho uma dúvida que o Charles não soube responder.',
       o: INICIO
     }
   };
@@ -146,17 +146,17 @@
   var IMG = '/assets/corujinha.svg';
   var btn = d.createElement('button');
   btn.className = 'cj-btn'; btn.type = 'button';
-  btn.setAttribute('aria-label', 'Abrir a Corujinha, assistente virtual da Coruja');
+  btn.setAttribute('aria-label', 'Abrir o Charles, assistente virtual da Coruja');
   btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'cj-panel');
   btn.setAttribute('data-track', 'corujinha_aberta');
   btn.innerHTML = '<img src="' + IMG + '" alt="" width="84" height="84">';
 
   var panel = d.createElement('div');
   panel.className = 'cj-panel'; panel.id = 'cj-panel'; panel.hidden = true;
-  panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Corujinha, assistente virtual');
+  panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Charles, assistente virtual');
   panel.innerHTML =
-    '<div class="cj-head"><img src="' + IMG + '" alt="" width="46" height="46"><div><b>Corujinha</b><small>Assistente automática da Coruja</small></div>' +
-    '<button type="button" class="cj-x" aria-label="Fechar a Corujinha">×</button></div>' +
+    '<div class="cj-head"><img src="' + IMG + '" alt="" width="46" height="46"><div><b>Charles</b><small>Assistente virtual da Coruja</small></div>' +
+    '<button type="button" class="cj-x" aria-label="Fechar o Charles">×</button></div>' +
     '<div class="cj-log" role="log" aria-live="polite"></div>' +
     '<form class="cj-form"><label for="cj-in" class="sr-only" style="position:absolute;left:-9999px">Escreva sua dúvida</label>' +
     '<input id="cj-in" type="text" maxlength="200" autocomplete="off" placeholder="Escreva sua dúvida…"><button type="submit">Enviar</button></form>' +
@@ -186,7 +186,7 @@
   }
   function responder(id) {
     var r = R[id];
-    var dots = add('<span class="cj-dots" aria-label="Corujinha digitando"><span></span><span></span><span></span></span>');
+    var dots = add('<span class="cj-dots" aria-label="Charles digitando"><span></span><span></span><span></span></span>');
     setTimeout(function () {
       var h = r.t;
       if (r.l || r.w) {
