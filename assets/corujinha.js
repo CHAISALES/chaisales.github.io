@@ -4,7 +4,7 @@
 (function () {
   var d = document, w = window;
   if (w.__corujinha) return; w.__corujinha = 1;
-  if (/^\/(comercial|painel|producao)\//.test(location.pathname)) return;
+  if (/^\/(comercial|painel|producao|oi)\//.test(location.pathname)) return;
 
   var WA = 'https://wa.me/5581999455944?text=';
   function wa(msg) { return WA + encodeURIComponent('Olá, Chaiane! Vim pela Corujinha do site. ' + msg); }
