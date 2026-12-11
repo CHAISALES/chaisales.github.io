@@ -206,4 +206,4 @@ dialog.sac::backdrop{background:rgba(36,24,14,.55)}
 @media(max-width:520px){.hb{margin-top:16px}.hb>*{width:100%;justify-content:center}.btn-loja{width:100%;justify-content:center}.nav-loja{padding:0 12px;gap:5px}}
 @media(max-width:360px){.nav-loja span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 .ht .hb .btn{order:0!important}
-.jz{overflow:hidden}.jz img{transform:scale(1.08)}.jz:hover img{transform:scale(1.14)}
+.jz{overflow:hidden}.jz img{transform:none}.jz:hover img{transform:scale(1.04)}

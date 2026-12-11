@@ -42,9 +42,6 @@ h1{font-size:clamp(38px,5.2vw,68px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-si
 :focus-visible{outline:3px solid var(--texto);outline-offset:3px}[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-</head>
-<body>
-<div class="skip"><a href="#conteudo">Ir para o conteúdo</a><a href="#provador">Ir para o provador</a><a href="#rodape">Ir para o rodapé</a></div>
 <style>
 nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--fino);display:flex;justify-content:space-between;align-items:center;padding:8px max(5vw,16px)}
 nav b{font:400 22px Marcellus,serif}nav div{display:flex;gap:22px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600}nav a:hover{color:var(--texto)}
@@ -56,16 +53,6 @@ nav b{white-space:nowrap}nav a{white-space:nowrap}
 .hc{position:absolute;right:max(5vw,16px);bottom:26px}
 @media(max-width:680px){.hero{height:auto;min-height:0;display:flex;flex-direction:column;padding:26px 0}.ht{display:contents}.ht>*{margin:0 16px}.ht h1{order:1}.ht p{order:2;margin-top:10px}#cena{order:3;position:relative;inset:auto;height:330px}.hc{order:4;position:static;margin:0 16px 18px}.ht .btn{order:5}.ht .hb{order:5}}
 </style>
-<nav aria-label="Principal" id="nav"><b>Ayanne Marília</b><div class="nl" id="nl"><a href="#provador">Provador</a><a href="#servicos">Serviços</a><a href="#cuidados">Cuidados</a><a href="#seguranca">Segurança</a><a href="#formacao">Formação</a><a href="#duvidas">Dúvidas</a><a href="#visita">Como chegar</a></div><div class="na"><a class="nav-loja" href="#colecoes"><svg class="gem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M2 9h20M9 3l3 18 3-18" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span>Loja</span></a><a class="nav-cta" href="https://ig.me/m/aybodypiercer" data-msg="Oi, Ayanne! Vim pelo site e quero marcar um horário." target="_blank" rel="noopener">Marcar</a><button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nl"><svg class="mi" viewBox="0 0 20 14" aria-hidden="true"><path d="M1 1h18M1 7h18M1 13h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="mt-t">Menu</span></button></div></nav>
-<main id="conteudo" tabindex="-1">
-<noscript><p style="padding:16px max(5vw,16px);background:#fbf3de;margin:0">O provador e a joia 3D precisam de JavaScript. Você ainda pode ler tudo abaixo e marcar pelo WhatsApp <a href="https://wa.me/558187387012">(81) 98738-7012</a> ou pelo Instagram <a href="https://www.instagram.com/aybodypiercer/">@aybodypiercer</a>.</p></noscript>
-<header class="hero">
-<svg class="orbita" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="250"/><circle cx="300" cy="300" r="190" class="o2"/><ellipse cx="300" cy="300" rx="285" ry="110" transform="rotate(-24 300 300)" class="o3"/><g class="st"><path d="M300 34l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M548 330l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M78 410l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5z"/><circle cx="470" cy="120" r="2.4"/><circle cx="130" cy="170" r="1.8"/><circle cx="520" cy="470" r="2"/><circle cx="230" cy="560" r="1.6"/></g></svg>
-<div id="cena" tabindex="0" role="group" aria-roledescription="visualizador 3D" aria-label="Joia em 3D. Arraste ou use as setas do teclado para girar."><div class="aro" id="aro"></div></div>
-<div class="ht"><p class="eyebrow"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/></svg> Body piercing · São Lourenço da Mata</p><h1>Piercing com <em>calma</em>, do primeiro furo à cicatrização</h1><p>Atendimento acolhedor em São Lourenço da Mata.<br>Gire a joia e prove na sua orelha.</p><div class="hb"><a class="btn" href="#provador">Provar agora</a><a class="btn-loja" href="#colecoes"><svg class="gem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M2 9h20M9 3l3 18 3-18" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Ver a loja de joias</a></div></div>
-<div class="chips hc" id="pecas" role="group" aria-label="Peça da joia 3D"><button class="chip" data-p="0">Lua</button><button class="chip" data-p="1">Serpente</button><button class="chip" data-p="2">Estrela</button><button class="chip" data-p="3">Ponto de luz</button></div>
-</header>
-
 <style>
 .pv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .palco{position:relative;background:radial-gradient(circle at 60% 40%,#fff,#e9e6e1);border-radius:24px;overflow:hidden;aspect-ratio:400/540;width:100%;max-width:540px;margin:auto}
@@ -107,15 +94,79 @@ nav b{white-space:nowrap}nav a{white-space:nowrap}
 .fine{font-size:15px}
 @media(max-width:800px){.pv{grid-template-columns:minmax(0,1fr)}.mt .btn{width:100%}.palco{max-width:420px}}
 </style>
+<style>
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px}.gal img{flex:0 0 min(78vw,360px);aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:start}
+.ouro{background:linear-gradient(115deg,#c99c3d,#f4dc98 38%,#d8ae4c 62%,#f0d68d)}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}.tres p{margin-top:8px}
+.ig{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}.esc{background:var(--tinta);color:#f8e7b8}
+.ng{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,7vw,110px);align-items:center}
+.cinco{font:400 clamp(96px,14vw,180px)/1 Marcellus,serif;color:#a5781c}
+blockquote{margin:0;padding:20px 0;border-top:1px solid var(--fino);font:400 25px/1.3 Marcellus,serif}blockquote:first-child{border:0}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 60px;margin-top:30px}.cg ul{margin:12px 0 0;padding-left:20px}.cg li{margin-bottom:8px}.cg li::marker{color:var(--ouro)}
+.vg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;align-items:end}.vg p{margin-top:14px}.vb{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}.vb a:not(.btn){min-height:44px;display:flex;align-items:center}
+footer{background:var(--tinta);color:#f0dda9;padding:24px max(5vw,16px);font-size:15px}
+@media(max-width:700px){.tres,.cg,.ng{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.sv-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}.tag{font-size:14px;font-weight:600;color:var(--texto);border:1px dashed var(--ouro);border-radius:20px;padding:4px 12px}
+.sv{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.sv li{border:1px solid var(--fino);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(180deg,#fffdf7,#fff)}
+.sv h3{font-size:22px}.sv p{flex:1}.sv a{font-weight:700;color:var(--texto);min-height:44px;display:flex;align-items:center}
+.imp{margin-top:18px;background:none;border:1px solid var(--ouro);border-radius:24px;min-height:44px;padding:6px 18px;font:600 16px Figtree,sans-serif;color:var(--tinta);cursor:pointer}
+@media print{body.so-cuidados>*:not(main),body.so-cuidados main>*:not(#cuidados){display:none!important}body.so-cuidados #cuidados{padding:0}.imp{display:none}}
+.eyebrow{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--texto);margin-bottom:10px}
+.qa,.fo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(22px,5vw,64px);align-items:start}.qa p,.fo p{max-width:62ch}.fo p+p{margin-top:12px}
+.qa-l{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}.qa-l li{border:1px solid var(--ouro);border-radius:24px;padding:6px 14px;font-weight:600;font-size:15px}
+.fo-b{align-self:center}@media(max-width:800px){.qa,.fo{grid-template-columns:minmax(0,1fr)}}
+.seg{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}.seg li{background:#fff;border:1px solid var(--fino);border-radius:18px;padding:20px;display:grid;gap:6px;counter-increment:s}.seg li::before{content:counter(s,decimal-leading-zero);font:400 22px Marcellus,serif;color:var(--texto)}.seg b{font-size:18px}
+.faq{display:grid;gap:10px;margin-top:26px;max-width:860px}.faq details{border:1px solid var(--fino);border-radius:16px;background:#fff}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font:400 26px/1 Marcellus,serif;color:var(--texto)}.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px 18px;max-width:70ch}
+.sg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,64px)}.sg h3{margin:22px 0 6px}.sg h3:first-child{margin-top:0}.sg p{max-width:68ch}
+@media(max-width:800px){.sg{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--tinta);color:#f3e7c8;padding:36px max(5vw,16px) 110px;font-size:15px}footer a{color:#f6dfa0}
+.fg{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}.cred{opacity:.9}
+main:focus{outline:none}
+</style>
+<style>
+.pt[aria-pressed=true]::after,.solta::after{transition:width .25s,height .25s}
+</style>
+<link rel="stylesheet" href="ux.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="estetica.css">
+<link rel="stylesheet" href="minimal.css">
+<style>.igs{position:fixed;inset:0;z-index:2147483000;background:rgba(36,24,14,.5);display:flex;align-items:flex-end;justify-content:center;padding:16px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+.igs[hidden]{display:none}.igs-c{background:var(--card,#fff);color:var(--tinta);border-radius:24px;padding:24px;width:min(100%,460px);display:grid;gap:12px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.igs-c h2{font-size:26px}.igs-x{min-height:44px;border:0;background:none;color:var(--texto);font:600 15px Figtree,sans-serif;text-decoration:underline;cursor:pointer}.fone{margin-top:10px;font-weight:600}.fone a{color:var(--texto)}.igs-c ol{margin:0;padding-left:22px;display:grid;gap:6px}.igs-ok{font-weight:700;color:var(--texto)}.igs-c .btn,.igs-c .btn2{width:100%;text-align:center}
+@media(min-width:700px){.igs{align-items:center}}body.igs-on{overflow:hidden}</style>
+</head>
+<body>
+<div class="skip"><a href="#conteudo">Ir para o conteúdo</a><a href="#provador">Ir para o provador</a><a href="#rodape">Ir para o rodapé</a></div>
+
+<nav aria-label="Principal" id="nav"><b>Ayanne Marília</b><div class="nl" id="nl"><a href="#provador">Provador</a><a href="#servicos">Serviços</a><a href="#cuidados">Cuidados</a><a href="#seguranca">Segurança</a><a href="#formacao">Formação</a><a href="#duvidas">Dúvidas</a><a href="#visita">Como chegar</a></div><div class="na"><a class="nav-loja" href="#colecoes"><svg class="gem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M2 9h20M9 3l3 18 3-18" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span>Loja</span></a><a class="nav-cta" href="https://ig.me/m/aybodypiercer" data-msg="Oi, Ayanne! Vim pelo site e quero marcar um horário." target="_blank" rel="noopener">Marcar</a><button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nl"><svg class="mi" viewBox="0 0 20 14" aria-hidden="true"><path d="M1 1h18M1 7h18M1 13h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="mt-t">Menu</span></button></div></nav>
+<main id="conteudo" tabindex="-1">
+<noscript><p style="padding:16px max(5vw,16px);background:#fbf3de;margin:0">O provador e a joia 3D precisam de JavaScript. Você ainda pode ler tudo abaixo e marcar pelo WhatsApp <a href="https://wa.me/558187387012">(81) 98738-7012</a> ou pelo Instagram <a href="https://www.instagram.com/aybodypiercer/">@aybodypiercer</a>.</p></noscript>
+<header class="hero">
+<svg class="orbita" viewBox="0 0 600 600" aria-hidden="true"><circle fill="none" cx="300" cy="300" r="250"/><circle fill="none" cx="300" cy="300" r="190" class="o2"/><ellipse fill="none" cx="300" cy="300" rx="285" ry="110" transform="rotate(-24 300 300)" class="o3"/><g class="st"><path d="M300 34l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M548 330l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M78 410l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5z"/><circle fill="none" cx="470" cy="120" r="2.4"/><circle fill="none" cx="130" cy="170" r="1.8"/><circle fill="none" cx="520" cy="470" r="2"/><circle fill="none" cx="230" cy="560" r="1.6"/></g></svg>
+<div id="cena" tabindex="0" role="group" aria-roledescription="visualizador 3D" aria-label="Joia em 3D. Arraste ou use as setas do teclado para girar."><div class="aro" id="aro"></div></div>
+<div class="ht"><p class="eyebrow"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/></svg> Body piercing · São Lourenço da Mata</p><h1>Piercing com <em>calma</em>, do primeiro furo à cicatrização</h1><p>Atendimento acolhedor em São Lourenço da Mata.<br>Gire a joia e prove na sua orelha.</p><div class="hb"><a class="btn" href="#provador">Provar agora</a><a class="btn-loja" href="#colecoes"><svg class="gem" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M2 9h20M9 3l3 18 3-18" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Ver a loja de joias</a></div></div>
+<div class="chips hc" id="pecas" role="group" aria-label="Peça da joia 3D"><button class="chip" data-p="0">Lua</button><button class="chip" data-p="1">Serpente</button><button class="chip" data-p="2">Estrela</button><button class="chip" data-p="3">Ponto de luz</button></div>
+</header>
+
+
 <section class="band" id="avaliacoes" aria-labelledby="av-t"><h2 class="sr" id="av-t">Avaliações</h2><div class="in ng"><div><div class="cinco">5,0</div><p>12 avaliações no Google,<br>em dezembro de 2026</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Ayanne%20Mar%C3%ADlia%20Piercing&query_place_id=ChIJV-h4s6AbqwcRHbozUS9Ddac" target="_blank" rel="noopener">Ver as avaliações no Google →</a></div>
 <div><blockquote>“Atendimento super humanizado”</blockquote><blockquote>“Já é minha segunda perfuração e as cicatrizações estão perfeitas”</blockquote><blockquote>“Ambiente confortável, e profissional super acolhedora e paciente”</blockquote></div></div></section>
 <section class="band" id="ayanne"><div class="in qa qa-f">
-<figure class="qa-foto"><img src="catalogo/ayanne.webp" width="464" height="580" alt="Ayanne Marília sentada no estúdio, de roupa clara, sorrindo para a câmera" loading="lazy" decoding="async"></figure>
+<figure class="qa-foto"><img src="catalogo/ayanne-titanio.webp" width="900" height="2344" alt="Ayanne Marília de blazer branco, cabelo longo e solto, olhando para a câmera" loading="lazy" decoding="async"></figure>
 <div><p class="eyebrow"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/></svg> Quem fura</p><h2>Ayanne Marília, <em>body piercer</em> e técnica de enfermagem</h2>
 <p>São mais de 5 anos de experiência e mais de 3.200 perfurações, numa trajetória construída com técnica, estética e confiança. A formação em enfermagem reforça o cuidado em cada detalhe: a conversa antes de furar, a higiene e o acompanhamento até a cicatrização.</p>
 <p>Cada atendimento é pensado de forma personalizada, respeitando a anatomia, o estilo e o momento de cada cliente. Porque aqui não é só sobre a joia. <em>É sobre como você se sente ao usá-la.</em></p>
 <dl class="qa-n"><div><dt>5+</dt><dd>anos de experiência</dd></div><div><dt>3.200+</dt><dd>perfurações</dd></div><div><dt>18k</dt><dd>joias em ouro e titânio</dd></div></dl>
 <ul class="qa-l"><li>Técnica de enfermagem</li><li>Body piercer</li><li>Forma novos profissionais</li></ul></div></div></section>
+<section class="band edit" aria-labelledby="ed-t"><div class="in">
+<div class="ed-txt"><p class="eyebrow">O atendimento</p><h2 id="ed-t">Experiência que se reflete em <em>cada detalhe</em></h2><p>Cada atendimento é pensado de forma personalizada, respeitando a anatomia, o estilo e a experiência de cada cliente.</p><p class="ed-q">Porque aqui não é apenas sobre a joia. É sobre como você se sente ao usá-la.</p></div>
+<div class="ed-fotos"><figure><img src="catalogo/ayanne-ouro.webp" width="900" height="2337" alt="Ayanne Marília sentada num pufe claro, de conjunto bege, com tatuagem no braço" loading="lazy" decoding="async"></figure><figure><img src="catalogo/ayanne-atendimento.webp" width="900" height="2037" alt="Ayanne mostrando opções no tablet para uma cliente sentada no estúdio" loading="lazy" decoding="async"></figure></div>
+</div></section>
 <section class="band esc"><div class="in ig"><h2>Veja os trabalhos no <em>Instagram</em></h2><a class="btn" href="https://www.instagram.com/aybodypiercer/" target="_blank" rel="noopener">Ver @aybodypiercer</a></div></section>
 <section class="band" id="provador"><div class="in pv">
 <div class="palco-w" id="palcow"><div class="palco" id="palco"><span class="selo" id="selo" aria-live="polite">Orelha de exemplo</span><div class="pz" id="pz">
@@ -252,19 +303,7 @@ nav b{white-space:nowrap}nav a{white-space:nowrap}
 </div></details></div></section>
 
 
-<style>
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px}.gal img{flex:0 0 min(78vw,360px);aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:start}
-.ouro{background:linear-gradient(115deg,#c99c3d,#f4dc98 38%,#d8ae4c 62%,#f0d68d)}
-.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}.tres p{margin-top:8px}
-.ig{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}.esc{background:var(--tinta);color:#f8e7b8}
-.ng{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,7vw,110px);align-items:center}
-.cinco{font:400 clamp(96px,14vw,180px)/1 Marcellus,serif;color:#a5781c}
-blockquote{margin:0;padding:20px 0;border-top:1px solid var(--fino);font:400 25px/1.3 Marcellus,serif}blockquote:first-child{border:0}
-.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 60px;margin-top:30px}.cg ul{margin:12px 0 0;padding-left:20px}.cg li{margin-bottom:8px}.cg li::marker{color:var(--ouro)}
-.vg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;align-items:end}.vg p{margin-top:14px}.vb{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}.vb a:not(.btn){min-height:44px;display:flex;align-items:center}
-footer{background:var(--tinta);color:#f0dda9;padding:24px max(5vw,16px);font-size:15px}
-@media(max-width:700px){.tres,.cg,.ng{grid-template-columns:minmax(0,1fr)}}
-</style>
+
 
 
 
@@ -278,27 +317,7 @@ footer{background:var(--tinta);color:#f0dda9;padding:24px max(5vw,16px);font-siz
 </main>
 <footer id="rodape"><div class="in fw"><p class="wm">Ayanne <em>Marília</em></p><p class="wm-s">body piercing com calma · luas, serpentes e estrelas em titânio</p></div><div class="in fg"><div><b>Ayanne Marília Piercing</b><br>R. Dr. Renato Cunha, 104, Capibaribe, São Lourenço da Mata, PE<br><a href="https://wa.me/558187387012" target="_blank" rel="noopener">WhatsApp (81) 98738-7012</a> · <a href="https://www.instagram.com/aybodypiercer/" target="_blank" rel="noopener">@aybodypiercer</a></div><p class="cred">Site e assistente virtual: <a href="https://corujacriativatech.com.br/?utm_source=ayanne&utm_medium=rodape&utm_campaign=case" target="_blank" rel="noopener">Coruja Criativa Tech</a></p></div></footer>
 
-<style>
-.sv-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}.tag{font-size:14px;font-weight:600;color:var(--texto);border:1px dashed var(--ouro);border-radius:20px;padding:4px 12px}
-.sv{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.sv li{border:1px solid var(--fino);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(180deg,#fffdf7,#fff)}
-.sv h3{font-size:22px}.sv p{flex:1}.sv a{font-weight:700;color:var(--texto);min-height:44px;display:flex;align-items:center}
-.imp{margin-top:18px;background:none;border:1px solid var(--ouro);border-radius:24px;min-height:44px;padding:6px 18px;font:600 16px Figtree,sans-serif;color:var(--tinta);cursor:pointer}
-@media print{body.so-cuidados>*:not(main),body.so-cuidados main>*:not(#cuidados){display:none!important}body.so-cuidados #cuidados{padding:0}.imp{display:none}}
-.eyebrow{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--texto);margin-bottom:10px}
-.qa,.fo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(22px,5vw,64px);align-items:start}.qa p,.fo p{max-width:62ch}.fo p+p{margin-top:12px}
-.qa-l{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}.qa-l li{border:1px solid var(--ouro);border-radius:24px;padding:6px 14px;font-weight:600;font-size:15px}
-.fo-b{align-self:center}@media(max-width:800px){.qa,.fo{grid-template-columns:minmax(0,1fr)}}
-.seg{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}.seg li{background:#fff;border:1px solid var(--fino);border-radius:18px;padding:20px;display:grid;gap:6px;counter-increment:s}.seg li::before{content:counter(s,decimal-leading-zero);font:400 22px Marcellus,serif;color:var(--texto)}.seg b{font-size:18px}
-.faq{display:grid;gap:10px;margin-top:26px;max-width:860px}.faq details{border:1px solid var(--fino);border-radius:16px;background:#fff}
-.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
-.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font:400 26px/1 Marcellus,serif;color:var(--texto)}.faq details[open] summary::after{content:"–"}
-.faq details p{padding:0 20px 18px;max-width:70ch}
-.sg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,64px)}.sg h3{margin:22px 0 6px}.sg h3:first-child{margin-top:0}.sg p{max-width:68ch}
-@media(max-width:800px){.sg{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--tinta);color:#f3e7c8;padding:36px max(5vw,16px) 110px;font-size:15px}footer a{color:#f6dfa0}
-.fg{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}.cred{opacity:.9}
-main:focus{outline:none}
-</style>
+
 <script>{
 const FOTOS=[]; // {src:'fotos/01.jpg',alt:'Hélix com argola dourada'}
 const $=i=>document.getElementById(i);
@@ -487,12 +506,7 @@ const cx=navigator.connection,poupa=cx&&(cx.saveData||/2g/.test(cx.effectiveType
 if(poupa){document.getElementById('cena').addEventListener('pointerdown',go,{once:true});document.querySelectorAll('[data-p]').forEach(x=>x.addEventListener('click',go,{once:true}))}
 else if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:2500});else if(document.readyState==='complete')setTimeout(go,400);else addEventListener('load',()=>setTimeout(go,400));
 }</script>
-<style>
-.pt[aria-pressed=true]::after,.solta::after{transition:width .25s,height .25s}
-</style>
-<link rel="stylesheet" href="ux.css">
-<link rel="stylesheet" href="tema.css">
-<link rel="stylesheet" href="estetica.css">
+
 <script>{
 const nav=document.getElementById('nav'),mb=document.getElementById('menu-btn'),nl=document.getElementById('nl');
 const fecha=(foco)=>{nav.classList.remove('aberto');mb.setAttribute('aria-expanded','false');if(foco)mb.focus()};
@@ -523,10 +537,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-msg]');if
 document.getElementById('igs-x').onclick=fecha;['igs-a','igs-w'].forEach(i=>document.getElementById(i).addEventListener('click',()=>setTimeout(fecha,400)));
 sh.addEventListener('click',e=>{if(e.target===sh)fecha()});document.addEventListener('keydown',e=>{if(!sh.hidden&&e.key==='Escape')fecha()});
 }</script>
-<style>.igs{position:fixed;inset:0;z-index:2147483000;background:rgba(36,24,14,.5);display:flex;align-items:flex-end;justify-content:center;padding:16px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
-.igs[hidden]{display:none}.igs-c{background:var(--card,#fff);color:var(--tinta);border-radius:24px;padding:24px;width:min(100%,460px);display:grid;gap:12px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.igs-c h2{font-size:26px}.igs-x{min-height:44px;border:0;background:none;color:var(--texto);font:600 15px Figtree,sans-serif;text-decoration:underline;cursor:pointer}.fone{margin-top:10px;font-weight:600}.fone a{color:var(--texto)}.igs-c ol{margin:0;padding-left:22px;display:grid;gap:6px}.igs-ok{font-weight:700;color:var(--texto)}.igs-c .btn,.igs-c .btn2{width:100%;text-align:center}
-@media(min-width:700px){.igs{align-items:center}}body.igs-on{overflow:hidden}</style>
+
 <script src="a11y.js" defer></script>
 <script src="charles.js" defer></script>
 <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
