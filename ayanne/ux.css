@@ -64,7 +64,7 @@ footer a{display:inline-block;padding:8px 0}
 /* topo no celular: escolha da peça acima da joia, longe dos botões fixos */
 @media(max-width:680px){.hc{order:3!important;margin:14px 16px 0!important}#cena{order:4!important}}
 
-@media(max-width:680px){.ht .btn{order:2!important;margin-top:16px!important}}
+@media(max-width:680px){.ht .btn{order:2!important;margin-top:16px!important}.ht .hb{order:2!important}}
 
 /* painel de especialistas */
 .sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}

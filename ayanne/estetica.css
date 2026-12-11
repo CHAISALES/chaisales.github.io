@@ -192,3 +192,17 @@ dialog.sac::backdrop{background:rgba(36,24,14,.55)}
 #sac-env{text-align:center}
 @media(max-width:520px){.jg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.jd b{font-size:15.5px}.ja{margin:8px 8px 10px;font-size:13.5px}}
 .jmais{display:block;margin:18px auto 0;min-height:48px}
+
+/* Loja em destaque */
+.gem{width:18px;height:18px;flex:none}
+.nav-loja{min-height:44px;display:inline-flex;align-items:center;gap:7px;padding:0 16px;border-radius:24px;background:var(--tinta);color:var(--chip-on);font-weight:700;text-decoration:none;letter-spacing:.01em;box-shadow:0 10px 22px -14px rgba(58,38,22,.7)}
+.nav-loja .gem{color:#e2c08a}
+.nav-loja:hover{filter:brightness(1.15)}
+.hb{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.hb .btn{margin:0!important}
+.btn-loja{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:30px;border:1.5px solid var(--tinta);color:var(--tinta);font-weight:700;text-decoration:none;background:rgba(253,248,243,.7)}
+.btn-loja .gem{color:var(--texto);width:20px;height:20px}
+.btn-loja:hover{background:var(--tinta);color:var(--chip-on)}
+.btn-loja:hover .gem{color:#e2c08a}
+@media(max-width:520px){.hb{margin-top:16px}.hb>*{width:100%;justify-content:center}.btn-loja{width:100%;justify-content:center}.nav-loja{padding:0 12px;gap:5px}}
+@media(max-width:360px){.nav-loja span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.ht .hb .btn{order:0!important}
