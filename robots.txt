@@ -3,5 +3,6 @@ Allow: /
 Disallow: /raio-x/questionario/
 Disallow: /painel/
 Disallow: /comercial/
+Disallow: /ayanne/
 
 Sitemap: https://corujacriativatech.com.br/sitemap.xml

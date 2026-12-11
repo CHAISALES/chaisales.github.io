@@ -1,0 +1,107 @@
+/* Temas de cor · Ayanne Marília Piercing. O tema ativo fica em <html data-tema="...">. */
+/* A · Rosé & Ouro: mantém o dourado, troca o branco por um rosé bem leve */
+html[data-tema=ouro]{--bg:#fdf6f4;--alt:#f8ebe8;--fino:#ecd3cc;--tinta:#2a1a17;--texto:#7d5a10;--ouro:#c69a3c;--chip-on:#f6dfa0;
+ --btn:linear-gradient(110deg,#d9b04e,#f5dd98 45%,#c3922f);--faixa:linear-gradient(115deg,#c99c3d,#f4dc98 38%,#d8ae4c 62%,#f0d68d);--faixa-txt:#1f1909;
+ --escuro:#2a1a17;--escuro-txt:#f8e7b8;--num:#a5781c;--cj-ink:#2a1a17;--cj-bg:#fffaf8;--cj-line:#ecd3cc}
+/* B · Rosé Nuvem (tendência 2026): branco nuvem + rosé + ouro rosé, texto cacau */
+html[data-tema=nuvem]{--bg:#fbf8f6;--alt:#f6e8e4;--fino:#ead2ca;--tinta:#3a2622;--texto:#8c4a3c;--ouro:#c9967f;--chip-on:#f6dcd1;
+ --btn:linear-gradient(110deg,#d9a792,#f6dcd1 45%,#c48a74);--faixa:linear-gradient(115deg,#f0d3c9,#fbebe5 40%,#ecc8bc 65%,#f7e1d9);--faixa-txt:#3a2622;
+ --escuro:#3a2622;--escuro-txt:#f6dcd1;--num:#a4604f;--cj-ink:#3a2622;--cj-acc:#8c4a3c;--cj-mut:#7a5a52;--cj-line:#ead2ca;--cj-bg:#fffaf8;--cj-gold:#c9967f}
+/* C · Rosé & Bordô: rosé com contraste vinho, mais marcante */
+html[data-tema=bordo]{--bg:#fcf5f4;--alt:#f6e6e6;--fino:#e8cfd2;--tinta:#2b1418;--texto:#7a2e3a;--ouro:#a8485a;--chip-on:#f7d6dc;
+ --btn:linear-gradient(110deg,#e9b7c0,#f8dde2 45%,#d99aa6);--faixa:linear-gradient(115deg,#6e2433,#8e3446 50%,#6a2230);--faixa-txt:#fbe7ea;
+ --escuro:#2b1418;--escuro-txt:#f7d6dc;--num:#8e3446;--cj-ink:#2b1418;--cj-acc:#7a2e3a;--cj-mut:#6d4a50;--cj-line:#e8cfd2;--cj-bg:#fffafa;--cj-gold:#a8485a}
+
+html[data-tema] body,html[data-tema] nav{background:var(--bg)}
+html[data-tema] .hero{background:radial-gradient(circle at 70% 46%,var(--bg) 0 18%,var(--alt) 75%)}
+html[data-tema] #visita,html[data-tema] #cuidados{background:var(--alt)!important}
+html[data-tema] #seguranca{background:var(--bg)!important}
+html[data-tema] #avaliacoes,html[data-tema] #duvidas{background:var(--card,var(--bg))}
+html[data-tema] #duvidas .faq details{background:var(--bg)}
+html[data-tema] .btn{background:var(--btn);background-size:180%;color:var(--tinta)}
+html[data-tema] .ouro{background:var(--faixa);color:var(--faixa-txt)}
+html[data-tema] .esc,html[data-tema] footer{background:var(--escuro);color:var(--escuro-txt)}
+html[data-tema] footer a{color:var(--escuro-txt)}
+html[data-tema] .cinco{color:var(--num)}
+html[data-tema] .chip{background:var(--bg)}html[data-tema] .chip:hover{background:var(--alt)}
+html[data-tema] .chip[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--chip-on)}
+html[data-tema] .faq details,html[data-tema] .seg li{background:var(--bg)}
+html[data-tema] .sv li{background:linear-gradient(180deg,var(--alt),var(--bg))}
+html[data-tema] .palco{background:radial-gradient(circle at 60% 40%,#fff,var(--alt))}
+html[data-tema] .aro{border-color:#f3d6cc var(--ouro) #8c4a3c #e3b8a8}
+html[data-tema=ouro] .aro{border-color:#f3d688 #c08f2c #8a6216 #dfb657}
+/* D · Titânio Rosé: cinza titânio quente com um toque de rosé, ouro rosé e cacau */
+html[data-tema=titanio]{--bg:#ebe7e6;--alt:#e2d8d6;--card:#f5f2f1;--fino:#d9cbc8;--tinta:#3a2622;--texto:#84453a;--ouro:#b98a78;--chip-on:#f6dcd1;
+ --btn:linear-gradient(110deg,#d9a792,#f3d8cd 45%,#c48a74);--faixa:linear-gradient(115deg,#d9c3bd,#eee2de 40%,#cfc4c2 62%,#e6d2cb);--faixa-txt:#3a2622;
+ --escuro:#3a2622;--escuro-txt:#f3dcd3;--num:#9b5a4a;--cj-ink:#3a2622;--cj-acc:#84453a;--cj-mut:#6f5651;--cj-line:#d9cbc8;--cj-bg:#f7f4f3;--cj-gold:#b98a78}
+html[data-tema=titanio] .hero{background:radial-gradient(circle at 70% 46%,#f4f1f0 0 16%,#e4dcda 72%)}
+html[data-tema=titanio] .chip,html[data-tema=titanio] .faq details,html[data-tema=titanio] .seg li{background:var(--card)}
+html[data-tema=titanio] .sv li{background:linear-gradient(180deg,var(--card),#efebea)}
+html[data-tema=titanio] .palco{background:radial-gradient(circle at 60% 40%,#f7f5f4,#ddd5d3)}
+html[data-tema=titanio] nav{background:rgba(235,231,230,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html[data-tema=titanio] .aro{border-color:#eceef0 #9ea3a9 #4b5056 #c9cdd1}
+
+@media(hover:none){html[data-tema] .chip:hover{background:var(--card,var(--bg))}html[data-tema] .chip[aria-pressed=true]:hover{background:var(--tinta)}}
+
+html[data-tema] #formacao{background:var(--alt)}html[data-tema] #ayanne{background:var(--bg)}
+
+/* E · Cacau Noturno: a paleta da capa do guia. Fundo cacau profundo, texto rosé claro, ouro rosé nos detalhes */
+html[data-tema=cacau]{color-scheme:dark;
+ --bg:#2e1d1a;--alt:#36231f;--card:#402924;--fino:#5c3f38;--tinta:#f6e4dc;--texto:#e7c2b2;--ouro:#c99a84;--chip-on:#2e1d1a;--perola:#3a2622;
+ --btn:linear-gradient(110deg,#d9a792,#f6dcd1 45%,#c48a74);--faixa:radial-gradient(ellipse at 80% 0%,#5a3a33 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#4a2c26 0,transparent 50%),#261714;--faixa-txt:#f3dcd3;
+ --escuro:#221412;--escuro-txt:#f3dcd3;--num:#e9c9b8;
+ --cj-ink:#2e1d1a;--cj-acc:#84453a;--cj-mut:#6f5651;--cj-line:#d9cbc8;--cj-bg:#f7f1ef;--cj-gold:#b98a78}
+html[data-tema=cacau] .hero{background:radial-gradient(ellipse at 80% 0%,#5a3a33 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#4a2c26 0,transparent 50%),#2e1d1a}
+html[data-tema=cacau] .hero h1{color:#fbeee6}
+html[data-tema=cacau] nav{background:rgba(46,29,26,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html[data-tema=cacau] .btn{color:#2e1d1a}
+html[data-tema=cacau] .chip{background:var(--card);border-color:#8a6458;color:var(--tinta)}
+html[data-tema=cacau] .chip:hover{background:#4a302a}
+html[data-tema=cacau] .chip[aria-pressed=true],html[data-tema=cacau] .chip[aria-pressed=true]:hover{background:#f3dcd3;border-color:#f3dcd3;color:#2e1d1a}
+html[data-tema=cacau] .faq details,html[data-tema=cacau] .seg li,html[data-tema=cacau] #duvidas .faq details{background:var(--card)}
+html[data-tema=cacau] .sv li{background:linear-gradient(180deg,#432b26,#36231f)}
+html[data-tema=cacau] #avaliacoes,html[data-tema=cacau] #duvidas,html[data-tema=cacau] #seguranca,html[data-tema=cacau] #ayanne{background:var(--bg)!important}
+html[data-tema=cacau] #visita,html[data-tema=cacau] #cuidados,html[data-tema=cacau] #formacao{background:var(--alt)!important}
+html[data-tema=cacau] .palco{background:radial-gradient(circle at 60% 38%,#5a3a33,#2a1916 78%)}
+html[data-tema=cacau] .aro{border-color:#f3d6cc var(--ouro) #6e3a2e #e3b8a8}
+html[data-tema=cacau] .joy-g button:active,html[data-tema=cacau] #lupa[aria-pressed=true],html[data-tema=cacau] .pronto,html[data-tema=cacau] .palco.foto .selo{background:#f3dcd3!important;color:#2e1d1a!important;border-color:#f3dcd3!important}
+html[data-tema=cacau] .selo{background:rgba(46,29,26,.85);color:#f6e4dc}
+html[data-tema=cacau] .pt::after{border-color:#f3dcd3;background:#2e1d1acc}
+html[data-tema=cacau] #dica.erro{background:#4a1c1c;color:#ffd9d3}
+html[data-tema=cacau] .pt.ativo::before{border-color:#f3dcd3}
+html[data-tema=cacau] ::selection{background:#c99a84;color:#2e1d1a}
+html[data-tema=cacau] :focus-visible{outline-color:#f3dcd3}
+html[data-tema=cacau] .nav-cta{color:#2e1d1a}
+html[data-tema=cacau] .ax-help{background:#f3dcd3!important;border-color:#f3dcd3!important;color:#2e1d1a!important}
+
+/* F · Cacau Rosé: a paleta da capa em versão clara. Fundo rosé leve, texto cacau, faixas de destaque no cacau da capa */
+html[data-tema=rosecacau]{color-scheme:light;
+ --bg:#fbf2ee;--alt:#f4e4dd;--card:#fffaf7;--fino:#e6cfc5;--tinta:#2e1d1a;--texto:#84453a;--ouro:#b98a78;--chip-on:#f6dcd1;--perola:#fbeee6;
+ --btn:linear-gradient(110deg,#d9a792,#f6dcd1 45%,#c48a74);
+ --escuro:radial-gradient(ellipse at 80% 0%,#5a3a33 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#4a2c26 0,transparent 50%),#2e1d1a;--escuro-txt:#f3dcd3;--num:#9b5a4a;
+ --cj-ink:#2e1d1a;--cj-acc:#84453a;--cj-mut:#6f5651;--cj-line:#e6cfc5;--cj-bg:#fdf6f3;--cj-gold:#b98a78}
+html[data-tema=rosecacau] .hero{background:radial-gradient(ellipse at 80% 0%,#ecd0c4 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#f0d9cf 0,transparent 50%),#f9ede7}
+html[data-tema=rosecacau] nav{background:rgba(251,242,238,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html[data-tema=rosecacau] .chip,html[data-tema=rosecacau] .faq details,html[data-tema=rosecacau] .seg li,html[data-tema=rosecacau] #duvidas .faq details{background:var(--card)}
+html[data-tema=rosecacau] .chip:hover{background:var(--alt)}
+html[data-tema=rosecacau] .sv li{background:linear-gradient(180deg,var(--card),#f6e9e3)}
+html[data-tema=rosecacau] #avaliacoes,html[data-tema=rosecacau] #duvidas,html[data-tema=rosecacau] #seguranca,html[data-tema=rosecacau] #ayanne{background:var(--bg)!important}
+html[data-tema=rosecacau] #visita,html[data-tema=rosecacau] #cuidados,html[data-tema=rosecacau] #formacao{background:var(--alt)!important}
+html[data-tema=rosecacau] .palco{background:radial-gradient(circle at 60% 40%,#fffaf7,#ead6cd)}
+html[data-tema=rosecacau] .aro{border-color:#f3d6cc var(--ouro) #6e3a2e #e3b8a8}
+html[data-tema=rosecacau] .nav-cta,html[data-tema=rosecacau] .btn{color:#2e1d1a}
+
+/* Toque místico (tema rosecacau): constelações, fases da lua e poeira de estrelas */
+html[data-tema=rosecacau]{--const:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 240'%3E%3Cg fill='none' stroke='%23a8786a' stroke-width='.7' stroke-dasharray='1 4' opacity='.7'%3E%3Cpath d='M40 60L120 40 M120 40L190 95 M190 95L250 70 M250 70L300 140 M300 140L220 190'/%3E%3C/g%3E%3Cg fill='%23a8786a'%3E%3Cpath d='M40 56l1.12 2.88 2.88 1.12-2.88 1.12-1.12 2.88-1.12-2.88-2.88-1.12 2.88-1.12z'/%3E%3Cpath d='M120 34l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002z'/%3E%3Cpath d='M190 91l1.12 2.88 2.88 1.12-2.88 1.12-1.12 2.88-1.12-2.88-2.88-1.12 2.88-1.12z'/%3E%3Cpath d='M250 64l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002z'/%3E%3Cpath d='M300 136l1.12 2.88 2.88 1.12-2.88 1.12-1.12 2.88-1.12-2.88-2.88-1.12 2.88-1.12z'/%3E%3Cpath d='M220 184l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002z'/%3E%3Ccircle cx='80' cy='150' r='1.4'/%3E%3Ccircle cx='160' cy='210' r='1'/%3E%3Ccircle cx='320' cy='30' r='1.2'/%3E%3Ccircle cx='20' cy='200' r='1'/%3E%3C/g%3E%3C/svg%3E");--fases:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 18'%3E%3Cg fill='%23a8786a' stroke='%23a8786a' stroke-width='1'%3E%3Ccircle cx='9' cy='9' r='6' fill='none'/%3E%3Cpath d='M39 3a6 6 0 0 1 0 12a3.5 6 0 0 0 0-12z'/%3E%3Ccircle cx='39' cy='9' r='6' fill='none'/%3E%3Ccircle cx='75' cy='9' r='7'/%3E%3Cpath d='M111 3a6 6 0 0 0 0 12a3.5 6 0 0 1 0-12z'/%3E%3Ccircle cx='111' cy='9' r='6' fill='none'/%3E%3Ccircle cx='141' cy='9' r='6' fill='none'/%3E%3C/g%3E%3C/svg%3E")}
+html[data-tema=rosecacau] .hero{background:radial-gradient(circle at 67% 48%,rgba(255,250,247,.95) 0 14%,rgba(236,208,196,.55) 30%,transparent 48%),radial-gradient(1.4px 1.4px at 8% 18%,#b98a78 99%,transparent),radial-gradient(1px 1px at 22% 82%,#b98a78 99%,transparent),radial-gradient(1.6px 1.6px at 44% 12%,#b98a78 99%,transparent),radial-gradient(1px 1px at 52% 90%,#b98a78 99%,transparent),radial-gradient(1.3px 1.3px at 90% 20%,#b98a78 99%,transparent),radial-gradient(1px 1px at 96% 70%,#b98a78 99%,transparent),radial-gradient(1.2px 1.2px at 34% 60%,#c9a35c 99%,transparent),radial-gradient(ellipse at 80% 0%,#ecd0c4 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#f0d9cf 0,transparent 50%),#f9ede7}
+html[data-tema=rosecacau] :is(#avaliacoes,#ayanne,#provador,#servicos,#cuidados,#seguranca,#duvidas,#visita){position:relative}
+html[data-tema=rosecacau] :is(#avaliacoes,#ayanne,#provador,#servicos,#cuidados,#seguranca,#duvidas,#visita)>*{position:relative;z-index:1}
+html[data-tema=rosecacau] :is(#ayanne,#servicos,#duvidas)::before,html[data-tema=rosecacau] :is(#avaliacoes,#cuidados,#visita)::before{content:"";position:absolute;top:8px;width:min(22vw,230px);aspect-ratio:340/240;background:var(--const) center/contain no-repeat;opacity:.5;pointer-events:none;z-index:0}
+html[data-tema=rosecacau] :is(#ayanne,#servicos,#duvidas,#cuidados)::before{right:max(2vw,8px)}
+html[data-tema=rosecacau] :is(#avaliacoes,#visita)::before{left:max(2vw,8px);transform:scaleX(-1);top:auto;bottom:8px}
+html[data-tema=rosecacau] #cuidados::before{top:auto;bottom:8px}
+html[data-tema=rosecacau] :is(#provador,#servicos,#seguranca,#duvidas)::after{content:"";position:absolute;left:50%;top:clamp(18px,2.6vw,34px);translate:-50% 0;width:132px;height:16px;background:var(--fases) center/contain no-repeat;opacity:.8;pointer-events:none;z-index:2}
+html[data-tema=rosecacau] .eyebrow .orn{color:#b98a78}
+@media (prefers-reduced-motion:no-preference){html[data-tema=rosecacau]:not(.ax-parado) .eyebrow .orn{animation:cintila 3.6s ease-in-out infinite}}
+@keyframes cintila{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.45;transform:scale(.78) rotate(45deg)}}
+@media(max-width:680px){html[data-tema=rosecacau] :is(#ayanne,#servicos,#duvidas,#avaliacoes,#cuidados,#visita)::before{width:150px;opacity:.38}}

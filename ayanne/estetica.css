@@ -1,0 +1,108 @@
+/* Camada estética · Ayanne Marília Piercing
+   Linguagem: celestial, editorial e elegante (boho-chique). Carregada por último. */
+
+:root{--it:'Cormorant Garamond',Georgia,serif;--ouro-v:#c9a35c}
+
+/* ---------- tipografia ---------- */
+h1 em,h2 em,.wm em{font-family:var(--it);font-style:italic;font-weight:500;color:var(--texto);letter-spacing:-.01em;font-size:1.08em;line-height:.9}
+h2{letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 Figtree,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--texto);margin-bottom:14px}
+.orn{width:13px;height:13px;fill:currentColor;flex:none}
+
+/* ---------- topo: órbitas e estrelas atrás da joia ---------- */
+.orbita{position:absolute;left:67%;top:50%;width:min(78vh,640px);aspect-ratio:1;translate:-50% -50%;pointer-events:none;z-index:0;overflow:visible}
+.orbita circle,.orbita ellipse{fill:none;stroke:var(--ouro);stroke-width:.8;opacity:.55}
+.orbita .o2{stroke-dasharray:2 7;opacity:.6}
+.orbita .o3{opacity:.35}
+.orbita .st path,.orbita .st circle{fill:var(--ouro);stroke:none;opacity:.9}
+#cena{z-index:1}
+.ht{z-index:2}
+.hero .eyebrow{margin-bottom:-6px}
+@media (prefers-reduced-motion:no-preference){
+ .orbita{animation:gira 120s linear infinite}
+ .orbita .st path{animation:brilho 4.5s ease-in-out infinite}
+ .orbita .st path:nth-child(2){animation-delay:1.5s}.orbita .st path:nth-child(3){animation-delay:3s}
+}
+html.ax-parado .orbita,html.ax-parado .orbita .st path{animation:none}
+@keyframes gira{to{rotate:360deg}}
+@keyframes brilho{0%,100%{opacity:.25}50%{opacity:1}}
+@media(max-width:680px){
+ .orbita{display:none}
+ .hero .eyebrow{order:0!important;margin:0 16px 10px}
+ #cena{background:radial-gradient(circle at 50% 50%,transparent 0 38%,color-mix(in srgb,var(--ouro) 35%,transparent) 38.3% 38.6%,transparent 39%,transparent 47%,color-mix(in srgb,var(--ouro) 22%,transparent) 47.3% 47.5%,transparent 48%)}
+}
+
+/* ---------- avaliações ---------- */
+.cinco{font-family:var(--it)!important;font-style:italic;font-weight:500;color:var(--texto)!important;letter-spacing:-.03em}
+#avaliacoes blockquote{font-family:var(--it);font-style:italic;font-size:clamp(24px,2.4vw,32px);line-height:1.25;border-top:1px solid var(--fino);padding:22px 0 22px 34px;position:relative}
+#avaliacoes blockquote::before{content:"✦";position:absolute;left:0;top:26px;font:normal 14px/1 Figtree,sans-serif;color:var(--ouro)}
+
+/* ---------- quem fura: monograma ---------- */
+.mono{width:92px;height:92px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;margin-bottom:22px;position:relative}
+.mono::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px dashed var(--ouro);opacity:.5}
+.mono span{font:italic 500 38px/1 var(--it);color:var(--texto);letter-spacing:.02em}
+
+/* ---------- Instagram: faixa noturna ---------- */
+.band.esc{position:relative;overflow:hidden}
+.band.esc::before,.band.ouro::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+ background-image:radial-gradient(1.2px 1.2px at 12% 30%,#f3dcd3 99%,transparent),radial-gradient(1px 1px at 28% 70%,#f3dcd3 99%,transparent),radial-gradient(1.4px 1.4px at 47% 22%,#f3dcd3 99%,transparent),radial-gradient(1px 1px at 63% 64%,#f3dcd3 99%,transparent),radial-gradient(1.3px 1.3px at 81% 35%,#f3dcd3 99%,transparent),radial-gradient(1px 1px at 92% 78%,#f3dcd3 99%,transparent),radial-gradient(1px 1px at 6% 86%,#f3dcd3 99%,transparent),radial-gradient(1.2px 1.2px at 38% 90%,#f3dcd3 99%,transparent)}
+.band.esc .in{position:relative}
+.band.esc h2 em{color:#e9c9b8}
+
+/* ---------- "Ter medo é normal": o clímax, céu noturno ---------- */
+html[data-tema] .band.ouro{background:radial-gradient(ellipse at 80% 0%,#5a3a33 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#4a2c26 0,transparent 50%),#2e1d1a!important;color:#f3dcd3!important;position:relative;overflow:hidden;text-align:center}
+.band.ouro .in{position:relative}
+.band.ouro .eyebrow{color:var(--ouro-v);justify-content:center}
+.band.ouro h2{font-size:clamp(36px,5vw,64px);line-height:1.12;color:#fbeee6}
+.band.ouro h2 em{color:var(--ouro-v)}
+.band.ouro .tres{counter-reset:p;text-align:left;margin-top:clamp(34px,5vw,64px);gap:clamp(22px,4vw,56px)}
+.band.ouro .tres>div{counter-increment:p;border-top:1px solid rgba(201,163,92,.45);padding-top:20px}
+.band.ouro .tres>div::before{content:"0" counter(p);display:block;font:italic 500 40px/1 var(--it);color:var(--ouro-v);margin-bottom:10px}
+.band.ouro .tres h3{color:#fbeee6}
+.band.ouro .tres p{color:#e8d3ca}
+.band.ouro::after{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-160px;border-radius:50%;box-shadow:-46px 34px 0 0 rgba(201,163,92,.16);pointer-events:none}
+
+/* ---------- serviços: lista editorial ---------- */
+html[data-tema] .sv{gap:0;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-top:1px solid var(--fino);margin-top:34px}
+html[data-tema] .sv li{background:none!important;border:0;border-radius:0;border-bottom:1px solid var(--fino);padding:28px 26px 26px 0;position:relative}
+.sv li::before{content:"";width:22px;height:22px;display:block;margin-bottom:4px;background:var(--ouro);
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M15.5 2.5a9.5 9.5 0 1 0 6.5 16.2A8.2 8.2 0 0 1 15.5 2.5z'/%3E%3C/svg%3E") center/contain no-repeat;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M15.5 2.5a9.5 9.5 0 1 0 6.5 16.2A8.2 8.2 0 0 1 15.5 2.5z'/%3E%3C/svg%3E") center/contain no-repeat}
+.sv h3{font-size:24px}
+
+/* ---------- segurança: numeração em itálico, sem caixas ---------- */
+html[data-tema] .seg{gap:0 clamp(18px,3vw,40px);margin-top:34px}
+html[data-tema] .seg li{background:none!important;border:0;border-top:1px solid var(--fino);border-radius:0;padding:22px 0 10px}
+html[data-tema] .seg li::before{font:italic 500 46px/1 var(--it)!important;color:var(--texto)}
+@media(max-width:680px){html[data-tema] .seg li{padding:16px 0 8px}html[data-tema] .seg li::before{font-size:34px!important}}
+
+/* ---------- dúvidas: acordeão com linhas finas ---------- */
+html[data-tema] .faq{gap:0;border-top:1px solid var(--fino)}
+html[data-tema] .faq details,html[data-tema] #duvidas .faq details{background:none!important;border:0;border-bottom:1px solid var(--fino);border-radius:0}
+.faq summary{padding:22px 0;font-size:18px}
+.faq summary::after{font-family:var(--it)!important;font-style:italic;font-size:30px!important}
+.faq details p{padding:0 0 22px}
+
+/* ---------- formação ---------- */
+#formacao .fo-b{justify-self:start}
+#formacao .fo{align-items:center}
+#formacao .fo>div:first-child{border-left:1px solid var(--ouro);padding-left:clamp(18px,3vw,36px)}
+
+/* ---------- botões: brilho de joia ---------- */
+.btn,.nav-cta{box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 10px 24px -14px rgba(58,38,34,.55);letter-spacing:.01em}
+@media (hover:hover){.btn:hover,.nav-cta:hover{filter:brightness(1.04);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 14px 28px -14px rgba(58,38,34,.6)}}
+
+/* ---------- rodapé: assinatura ---------- */
+footer{padding-top:clamp(56px,8vw,100px)!important}
+.fw{border-bottom:1px solid rgba(243,220,211,.2);padding-bottom:28px;margin-bottom:28px}
+.wm{font:400 clamp(44px,8vw,112px)/1 Marcellus,Georgia,serif;letter-spacing:-.02em;color:#fbeee6}
+.wm em{color:var(--ouro-v)}
+.wm-s{margin-top:14px;font:italic 400 clamp(18px,2vw,24px)/1.3 var(--it);color:#e8d3ca}
+
+/* ajustes de ritmo */
+.cinco{line-height:1!important;margin-bottom:14px}
+@media(min-width:1100px){html[data-tema] .sv{grid-template-columns:repeat(5,minmax(0,1fr))}html[data-tema] .seg{grid-template-columns:repeat(5,minmax(0,1fr))}html[data-tema] .seg li:last-child{grid-column:auto}}
+html[data-tema] .seg li{display:flex;flex-direction:column;gap:8px}
+#formacao h2+p{margin-top:16px}
+#ayanne .qa-l{margin-top:24px}
+@media(max-width:400px){.eyebrow{letter-spacing:.12em;font-size:12px}}
