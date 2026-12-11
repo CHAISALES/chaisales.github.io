@@ -49,8 +49,8 @@
     },
     joias: {
       q: 'Quais joias vocês têm?',
-      t: 'A Ayanne tem duas coleções: <b>titânio</b>, leve, hipoalergênico e com opção de cores por anodização, e <b>ouro 18k</b>, com garantia vitalícia. Tem de luas, serpentes e estrelas a cravejados, argolas e peças pra umbigo. Os catálogos com os valores estão na seção Joias, e no provador você testa os formatos. No furo novo, o topo vai numa haste reta; argolas e pingentes ficam para a orelha cicatrizada. Os modelos disponíveis no dia a Ayanne confirma direto com você.',
-      l: [['Ver os catálogos', '#colecoes'], ['Provar as joias', '#provador']],
+      t: 'A Ayanne tem duas coleções: <b>titânio</b>, leve, hipoalergênico e com opção de cores por anodização, e <b>ouro 18k</b>, com garantia vitalícia. Tem de luas, serpentes e estrelas a cravejados, argolas e peças pra umbigo. Na <b>Loja</b> do site você vê o valor de cada joia, monta a sua sacola e envia a reserva. O valor é só da joia: a perfuração a Ayanne orça à parte, e a reserva vale depois do pagamento combinado com ela. No furo novo, o topo vai numa haste reta; argolas e pingentes ficam para a orelha cicatrizada. Os modelos disponíveis no dia a Ayanne confirma direto com você.',
+      l: [['Ir para a loja', '#colecoes'], ['Provar as joias', '#provador']],
       w: 'Queria saber quais joias você tem disponíveis.',
       o: ['marcar', 'provar']
     },

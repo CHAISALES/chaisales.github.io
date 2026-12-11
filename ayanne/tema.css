@@ -105,3 +105,35 @@ html[data-tema=rosecacau] .eyebrow .orn{color:#b98a78}
 @media (prefers-reduced-motion:no-preference){html[data-tema=rosecacau]:not(.ax-parado) .eyebrow .orn{animation:cintila 3.6s ease-in-out infinite}}
 @keyframes cintila{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.45;transform:scale(.78) rotate(45deg)}}
 @media(max-width:680px){html[data-tema=rosecacau] :is(#ayanne,#servicos,#duvidas,#avaliacoes,#cuidados,#visita)::before{width:150px;opacity:.38}}
+
+/* G · Fine Gold: a paleta dos catálogos da Ayanne. Nude champanhe, cartões creme, títulos dourado-caramelo, cinza titânio como neutro */
+html[data-tema=finegold]{color-scheme:light;
+ --bg:#f9efe6;--alt:#f1dfcf;--card:#fdf8f3;--fino:#e4cbb6;--tinta:#3a2616;--texto:#7a4e1c;--ouro:#b08450;--chip-on:#fbeee0;--perola:#faeadc;
+ --btn:linear-gradient(110deg,#d8b07c,#f7e3c6 45%,#c4965c);
+ --escuro:radial-gradient(ellipse at 80% 0%,#7a5532 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#5c3d22 0,transparent 50%),#3a2616;--escuro-txt:#f6e6d4;--num:#8a5a22;
+ --cj-ink:#3a2616;--cj-acc:#7a4e1c;--cj-mut:#6e5640;--cj-line:#e4cbb6;--cj-bg:#fdf8f3;--cj-gold:#b08450}
+html[data-tema=finegold] .hero{background:radial-gradient(ellipse at 80% 0%,#f0d2b8 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#f3dfcc 0,transparent 50%),#f8ebdf}
+html[data-tema=finegold] nav{background:rgba(249,239,230,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html[data-tema=finegold] .chip,html[data-tema=finegold] .faq details,html[data-tema=finegold] .seg li,html[data-tema=finegold] #duvidas .faq details{background:var(--card)}
+html[data-tema=finegold] .chip:hover{background:var(--alt)}
+html[data-tema=finegold] .sv li{background:linear-gradient(180deg,var(--card),#f6e8db)}
+html[data-tema=finegold] #avaliacoes,html[data-tema=finegold] #duvidas,html[data-tema=finegold] #seguranca,html[data-tema=finegold] #ayanne{background:var(--bg)!important}
+html[data-tema=finegold] #visita,html[data-tema=finegold] #cuidados,html[data-tema=finegold] #formacao{background:var(--alt)!important}
+html[data-tema=finegold] .palco{background:radial-gradient(circle at 60% 40%,#fffaf7,#ecd6c3)}
+html[data-tema=finegold] .aro{border-color:#f6dfc4 var(--ouro) #6e4a24 #e2c09a}
+html[data-tema=finegold] .nav-cta,html[data-tema=finegold] .btn{color:#3a2616}
+
+/* Toque místico (tema finegold): constelações, fases da lua e poeira de estrelas */
+html[data-tema=finegold]{--const:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 240'%3E%3Cg fill='none' stroke='%23a8783e' stroke-width='.7' stroke-dasharray='1 4' opacity='.7'%3E%3Cpath d='M40 60L120 40 M120 40L190 95 M190 95L250 70 M250 70L300 140 M300 140L220 190'/%3E%3C/g%3E%3Cg fill='%23a8783e'%3E%3Cpath d='M40 56l1.12 2.88 2.88 1.12-2.88 1.12-1.12 2.88-1.12-2.88-2.88-1.12 2.88-1.12z'/%3E%3Cpath d='M120 34l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002z'/%3E%3Cpath d='M190 91l1.12 2.88 2.88 1.12-2.88 1.12-1.12 2.88-1.12-2.88-2.88-1.12 2.88-1.12z'/%3E%3Cpath d='M250 64l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002z'/%3E%3Cpath d='M300 136l1.12 2.88 2.88 1.12-2.88 1.12-1.12 2.88-1.12-2.88-2.88-1.12 2.88-1.12z'/%3E%3Cpath d='M220 184l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002z'/%3E%3Ccircle cx='80' cy='150' r='1.4'/%3E%3Ccircle cx='160' cy='210' r='1'/%3E%3Ccircle cx='320' cy='30' r='1.2'/%3E%3Ccircle cx='20' cy='200' r='1'/%3E%3C/g%3E%3C/svg%3E");--fases:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 18'%3E%3Cg fill='%23a8783e' stroke='%23a8783e' stroke-width='1'%3E%3Ccircle cx='9' cy='9' r='6' fill='none'/%3E%3Cpath d='M39 3a6 6 0 0 1 0 12a3.5 6 0 0 0 0-12z'/%3E%3Ccircle cx='39' cy='9' r='6' fill='none'/%3E%3Ccircle cx='75' cy='9' r='7'/%3E%3Cpath d='M111 3a6 6 0 0 0 0 12a3.5 6 0 0 1 0-12z'/%3E%3Ccircle cx='111' cy='9' r='6' fill='none'/%3E%3Ccircle cx='141' cy='9' r='6' fill='none'/%3E%3C/g%3E%3C/svg%3E")}
+html[data-tema=finegold] .hero{background:radial-gradient(circle at 67% 48%,rgba(255,250,247,.95) 0 14%,rgba(236,208,196,.55) 30%,transparent 48%),radial-gradient(1.4px 1.4px at 8% 18%,#b08450 99%,transparent),radial-gradient(1px 1px at 22% 82%,#b08450 99%,transparent),radial-gradient(1.6px 1.6px at 44% 12%,#b08450 99%,transparent),radial-gradient(1px 1px at 52% 90%,#b08450 99%,transparent),radial-gradient(1.3px 1.3px at 90% 20%,#b08450 99%,transparent),radial-gradient(1px 1px at 96% 70%,#b08450 99%,transparent),radial-gradient(1.2px 1.2px at 34% 60%,#c9a35c 99%,transparent),radial-gradient(ellipse at 80% 0%,#f0d2b8 0,transparent 55%),radial-gradient(ellipse at 0% 100%,#f3dfcc 0,transparent 50%),#f8ebdf}
+html[data-tema=finegold] :is(#avaliacoes,#ayanne,#provador,#servicos,#cuidados,#seguranca,#duvidas,#visita){position:relative}
+html[data-tema=finegold] :is(#avaliacoes,#ayanne,#provador,#servicos,#cuidados,#seguranca,#duvidas,#visita)>*{position:relative;z-index:1}
+html[data-tema=finegold] :is(#ayanne,#servicos,#duvidas)::before,html[data-tema=finegold] :is(#avaliacoes,#cuidados,#visita)::before{content:"";position:absolute;top:8px;width:min(22vw,230px);aspect-ratio:340/240;background:var(--const) center/contain no-repeat;opacity:.5;pointer-events:none;z-index:0}
+html[data-tema=finegold] :is(#ayanne,#servicos,#duvidas,#cuidados)::before{right:max(2vw,8px)}
+html[data-tema=finegold] :is(#avaliacoes,#visita)::before{left:max(2vw,8px);transform:scaleX(-1);top:auto;bottom:8px}
+html[data-tema=finegold] #cuidados::before{top:auto;bottom:8px}
+html[data-tema=finegold] :is(#provador,#servicos,#seguranca,#duvidas)::after{content:"";position:absolute;left:50%;top:clamp(18px,2.6vw,34px);translate:-50% 0;width:132px;height:16px;background:var(--fases) center/contain no-repeat;opacity:.8;pointer-events:none;z-index:2}
+html[data-tema=finegold] .eyebrow .orn{color:#b08450}
+@media (prefers-reduced-motion:no-preference){html[data-tema=finegold]:not(.ax-parado) .eyebrow .orn{animation:cintila 3.6s ease-in-out infinite}}
+@keyframes cintila{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.45;transform:scale(.78) rotate(45deg)}}
+@media(max-width:680px){html[data-tema=finegold] :is(#ayanne,#servicos,#duvidas,#avaliacoes,#cuidados,#visita)::before{width:150px;opacity:.38}}

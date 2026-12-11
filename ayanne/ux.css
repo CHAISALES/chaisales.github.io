@@ -73,7 +73,7 @@ footer a{display:inline-block;padding:8px 0}
 #provador{padding-bottom:110px}
 @media(max-width:800px){.palco{height:min(30vh,300px)}}
 .ax-panel{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);bottom:calc(84px + env(safe-area-inset-bottom))!important}
-.ax-panel .ax-help{background:var(--tinta,#3a2622)!important;border-color:var(--tinta,#3a2622)!important;color:#fff!important}
+.ax-panel .ax-help{background:var(--tinta,#3a2616)!important;border-color:var(--tinta,#3a2616)!important;color:#fff!important}
 .pt.solta{width:44px;height:44px;margin:-22px}
 
 @media(max-width:680px){main>.band{padding-bottom:max(clamp(52px,7vw,104px),88px)}}
