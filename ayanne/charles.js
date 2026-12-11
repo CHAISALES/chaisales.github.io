@@ -18,13 +18,13 @@
     provar: {
       q: 'Quero provar um piercing',
       t: 'Boa! No <b>provador</b> você toca nos pontos da orelha, escolhe a cor da joia e vê a previsão de cicatrização. Se quiser, use a sua própria foto: ela fica só no seu aparelho.<br><br>Quando gostar do resultado, o botão manda o projeto pronto para a Ayanne, no WhatsApp ou no Direct do Instagram, como você preferir.',
-      l: [['Abrir o provador', '#provador']],
+      l: [['Abrir o provador', 'provador.html']],
       o: ['cicatriza', 'joias', 'marcar']
     },
     primeiro: {
       q: 'É meu primeiro piercing',
       t: 'Que legal! Ter medo é normal, e aqui ninguém tem pressa: a Ayanne conversa antes, explica cada passo e vai no seu ritmo.<br><br>Muita gente começa pelo <b>lóbulo</b>, que costuma cicatrizar mais rápido. No provador tem o estilo "Primeiro furo" para você ver como fica.',
-      l: [['Ver o estilo Primeiro furo', '#provador']],
+      l: [['Ver o estilo Primeiro furo', 'provador.html']],
       w: 'É meu primeiro piercing e queria tirar umas dúvidas.',
       o: ['dor', 'cicatriza', 'marcar']
     },
@@ -37,27 +37,27 @@
     cicatriza: {
       q: 'Quanto tempo leva para cicatrizar?',
       t: 'São médias gerais, e cada corpo tem seu tempo:<br>• <b>Lóbulo:</b> cerca de 6 a 8 semanas.<br>• <b>Cartilagem</b> (hélix, flat, rook, daith, tragus, conch): de 6 a 12 meses.<br><br>A Ayanne acompanha você durante a cicatrização. No provador aparece a previsão para os pontos que você escolher.',
-      l: [['Ver previsão no provador', '#provador']],
+      l: [['Ver previsão no provador', 'provador.html']],
       o: ['cuidados', 'marcar']
     },
     cuidados: {
       q: 'Cuidados depois de furar',
       t: 'O básico: lave as mãos antes de tocar, limpe com soro fisiológico 0,9% <b>1 a 2 vezes ao dia</b> (ou como a Ayanne orientar) e seque sem esfregar. Evite girar a joia, dormir sobre o lado furado, mar e piscina no início, e álcool ou pomadas por conta própria.<br><br><b>É normal nos primeiros dias:</b> inchaço, vermelhidão leve, sensibilidade e secreção clara que forma casquinha.<br><br><b>Procure atendimento médico</b> se tiver febre, pus, dor forte ou vermelhidão que se espalha, e avise a Ayanne. Não retire a joia sem orientação.',
-      l: [['Ver todos os cuidados', '#cuidados']],
+      l: [['Ver todos os cuidados', 'cuidados.html#cuidados']],
       w: 'Furei aí e estou com uma dúvida sobre a cicatrização.',
       o: ['cicatriza', 'kit', 'pessoa']
     },
     joias: {
       q: 'Quais joias vocês têm?',
       t: 'A Ayanne tem duas coleções: <b>titânio</b>, leve, hipoalergênico e com opção de cores por anodização, e <b>ouro 18k</b>, com garantia vitalícia. Tem de luas, serpentes e estrelas a cravejados, argolas e peças pra umbigo. Na <b>Loja</b> do site você vê o valor de cada joia, monta a sua sacola e envia a reserva. O valor é só da joia: a perfuração a Ayanne orça à parte, e a reserva vale depois do pagamento combinado com ela. No furo novo, o topo vai numa haste reta; argolas e pingentes ficam para a orelha cicatrizada. Os modelos disponíveis no dia a Ayanne confirma direto com você.',
-      l: [['Ir para a loja', '#colecoes'], ['Provar as joias', '#provador']],
+      l: [['Ir para a loja', 'joias.html'], ['Provar as joias', 'provador.html']],
       w: 'Queria saber quais joias você tem disponíveis.',
       o: ['marcar', 'provar']
     },
     marcar: {
       q: 'Valores e horários',
       t: 'Valores e horários a Ayanne passa direto no WhatsApp ou no Direct do Instagram, porque dependem do furo e da joia que você escolher. O atendimento é com <b>hora marcada</b>, e o horário fica garantido com um <b>sinal pelo Pix</b>, descontado no valor do dia.',
-      l: [['Ver os serviços', '#servicos']],
+      l: [['Ver os serviços', 'cuidados.html#servicos']],
       w: 'Quero saber valores e horários.',
       o: ['endereco', 'provar']
     },
@@ -113,33 +113,33 @@
     quem: {
       q: 'Quem é a Ayanne?',
       t: 'A Ayanne Marília é <b>body piercer e técnica de enfermagem</b>, com mais de 5 anos de experiência e mais de 3.200 perfurações. Por isso o atendimento tem conversa antes, cuidado com a higiene e acompanhamento até a cicatrização.',
-      l: [['Conhecer a Ayanne', '#ayanne']],
+      l: [['Conhecer a Ayanne', 'index.html#ayanne']],
       o: ['seguro', 'primeiro']
     },
     formacao: {
       q: 'Quero aprender (formação)',
       t: 'A Ayanne também <b>forma profissionais</b> que querem aprender o método dela de body piercing. Conteúdo, turmas, datas e valores ela passa no WhatsApp ou no Direct.',
-      l: [['Ver a formação', '#formacao']],
+      l: [['Ver a formação', 'formacao.html']],
       w: 'Tenho interesse na formação para profissionais. Pode me passar os detalhes?',
       o: ['quem', 'pessoa']
     },
     retorno: {
       q: 'Retorno e troca de joia',
       t: 'Depois de furar, você pode marcar um <b>retorno de acompanhamento</b>: a Ayanne vê a cicatrização, troca a haste quando o inchaço baixar e ajuda a planejar os próximos furos.<br><br>Já cicatrizou? Dá para <b>trocar a joia</b> por outra do seu jeito.',
-      l: [['Ver os serviços', '#servicos'], ['Provar cores no provador', '#provador']],
+      l: [['Ver os serviços', 'cuidados.html#servicos'], ['Provar cores no provador', 'provador.html']],
       w: 'Quero marcar um retorno ou trocar minha joia.',
       o: ['cuidados', 'marcar']
     },
     kit: {
       q: 'Kit e guia de cuidados',
       t: 'Você sai do estúdio com o <b>kit de limpeza</b> e o guia de cuidados. O guia também está aqui no site, e dá para imprimir ou salvar em PDF.',
-      l: [['Abrir o guia de cuidados', '#cuidados']],
+      l: [['Abrir o guia de cuidados', 'cuidados.html#cuidados']],
       o: ['cicatriza', 'retorno']
     },
     seguro: {
       q: 'Como saber se é seguro?',
       t: 'Boa pergunta! Um estúdio sério esteriliza tudo em <b>autoclave</b>, usa <b>agulha nova e descartável</b>, não usa pistola e coloca joia de <b>titânio de grau implante ou ouro maciço</b> no furo novo.<br><br>Pode perguntar tudo isso à Ayanne antes de marcar.',
-      l: [['Ver o checklist de segurança', '#seguranca']],
+      l: [['Ver o checklist de segurança', 'cuidados.html#seguranca']],
       w: 'Queria saber sobre a biossegurança e as joias do estúdio.',
       o: ['joias', 'marcar']
     },
