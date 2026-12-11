@@ -49,8 +49,8 @@
     },
     joias: {
       q: 'Quais joias vocês têm?',
-      t: 'Sim! A Ayanne trabalha com <b>joias de titânio</b> de linha delicada e mística: <b>luas, serpentes, estrelas</b> e pontos de luz. No provador você testa os formatos em <b>titânio natural, dourado e rosé</b>. No furo novo, o topo vai numa haste reta; argolas e pingentes ficam para a orelha cicatrizada. Os modelos disponíveis no dia a Ayanne confirma direto com você.',
-      l: [['Provar as joias', '#provador']],
+      t: 'A Ayanne tem duas coleções: <b>titânio</b>, leve, hipoalergênico e com opção de cores por anodização, e <b>ouro 18k</b>, com garantia vitalícia. Tem de luas, serpentes e estrelas a cravejados, argolas e peças pra umbigo. Os catálogos com os valores estão na seção Joias, e no provador você testa os formatos. No furo novo, o topo vai numa haste reta; argolas e pingentes ficam para a orelha cicatrizada. Os modelos disponíveis no dia a Ayanne confirma direto com você.',
+      l: [['Ver os catálogos', '#colecoes'], ['Provar as joias', '#provador']],
       w: 'Queria saber quais joias você tem disponíveis.',
       o: ['marcar', 'provar']
     },
@@ -100,7 +100,7 @@
     },
     pagamento: {
       q: 'Formas de pagamento',
-      t: 'O horário é garantido com um <b>sinal pelo Pix</b>, descontado no valor do dia. As outras formas de pagamento a Ayanne confirma no WhatsApp ou no Direct.',
+      t: 'Nas joias, dá pra parcelar no <b>cartão de crédito em até 6x sem juros</b> ou ter <b>5% de desconto no Pix</b> à vista. O horário é garantido com um sinal pelo Pix, descontado no valor do dia.',
       w: 'Quero saber as formas de pagamento.',
       o: ['marcar', 'pessoa']
     },
@@ -112,7 +112,7 @@
     },
     quem: {
       q: 'Quem é a Ayanne?',
-      t: 'A Ayanne Marília é <b>body piercer e técnica de enfermagem</b>. Por isso o atendimento tem conversa antes, cuidado com a higiene e acompanhamento até a cicatrização.',
+      t: 'A Ayanne Marília é <b>body piercer e técnica de enfermagem</b>, com mais de 5 anos de experiência e mais de 3.200 perfurações. Por isso o atendimento tem conversa antes, cuidado com a higiene e acompanhamento até a cicatrização.',
       l: [['Conhecer a Ayanne', '#ayanne']],
       o: ['seguro', 'primeiro']
     },
@@ -173,7 +173,7 @@
     ['cicatriza', /(cicatriz|demora|quanto tempo|sarar|curar)/],
     ['marcar', /(pix|sinal|reserv|pre[cç]o|valor|quanto custa|custa|hor[aá]rio|agend|marcar|vaga|hoje|amanh)/],
     ['endereco', /(onde fica|onde [eé]|endere[cç]o|localiza|como chegar|chegar a[ií]|mapa)/],
-    ['joias', /(tit[aâ]nio|joia|j[oó]ia|ouro|dourad|prata|prateado|ros[eé]|argola|bolinha|pedra|material|lua|serpente|cobra|estrela|m[ií]stic|modelo)/],
+    ['joias', /(tit[aâ]nio|joia|j[oó]ia|ouro|dourad|prata|prateado|ros[eé]|argola|bolinha|pedra|material|lua|serpente|cobra|estrela|m[ií]stic|modelo|cat[aá]logo|18k|18 k|cole[cç][aã]o)/],
     ['primeiro', /(primeir|nunca furei|iniciante)/],
     ['outros', /(nariz|septo|umbigo|sobrancelha|l[aá]bio|l[ií]ngua|nostril|smile|labret de boca)/],
     ['provar', /(provar|provador|foto|simular|ver como fica|como fica|l[oó]bulo|h[eé]lix|tragus|conch|daith|rook|flat|orelha)/],
