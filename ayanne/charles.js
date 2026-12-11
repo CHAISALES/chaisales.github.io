@@ -98,6 +98,13 @@
       w: 'Quero saber os horários disponíveis.',
       o: ['marcar', 'endereco']
     },
+    frete: {
+      q: 'Vocês enviam para outra cidade?',
+      t: 'Sim! Dá pra comprar a joia de <b>qualquer lugar do Brasil</b>. Na <b>Loja</b>, monte a sacola, escolha <b>Em casa, para todo o Brasil</b> e coloque o CEP. O <b>frete é por sua conta</b>: a Ayanne te passa o valor do envio pelo WhatsApp e você paga joia + frete direto com ela. Pelo envio, a joia é para <b>troca em furo já cicatrizado</b>; furo novo é feito no estúdio.',
+      l: [['Ir para a loja', 'joias.html']],
+      w: 'Moro em outra cidade e queria comprar uma joia com envio.',
+      o: ['joias', 'pagamento']
+    },
     pagamento: {
       q: 'Formas de pagamento',
       t: 'Nas joias, dá pra parcelar no <b>cartão de crédito em até 6x sem juros</b> ou ter <b>5% de desconto no Pix</b> à vista. O horário é garantido com um sinal pelo Pix, descontado no valor do dia.',
@@ -160,6 +167,7 @@
     ['cuidados', /(pus|febre|inflam|infecc|incha|vermelh|sangr|limp|soro|cuidad|pomada)/],
     ['dor', /(d[oó]i|dor\b|medo|nervos|ansios|p[aâ]nico|desmai)/],
     ['seguro', /(segur|esteril|autoclave|higien|agulha|pistola|biossegur|alergi|f136)/],
+    ['frete', /(frete|entreg|correio|\bcep\b|envi(a|o|am|ar) (pra|para)|outra cidade|outro estado|todo o brasil|mora longe|moro longe|sedex)/],
     ['pagamento', /(cart[aã]o|parcel|cr[eé]dito|d[eé]bito|dinheiro|forma de pag|pagamento|pagar)/],
     ['tatuagem', /(tatua|tattoo|micropig|sobrancelha fio)/],
     ['formacao', /(curso|forma[cç][aã]o|aprender|ensina|aula|turma|mentoria|virar piercer|ser piercer|profissionali)/],

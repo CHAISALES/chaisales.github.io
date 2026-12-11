@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <title>Joias em titânio e ouro 18k · Ayanne Marília Piercing</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://vlibras.gov.br https://*.vlibras.gov.br; style-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; font-src 'self' data: https://vlibras.gov.br https://*.vlibras.gov.br; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br; media-src 'self' blob: https://*.vlibras.gov.br; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://vlibras.gov.br https://*.vlibras.gov.br; style-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; font-src 'self' data: https://vlibras.gov.br https://*.vlibras.gov.br; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br; media-src 'self' blob: https://*.vlibras.gov.br; connect-src 'self' https://viacep.com.br https://vlibras.gov.br https://*.vlibras.gov.br; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Joias de piercing em titânio e ouro 18k com valor de cada peça. Monte a sacola e reserve com a Ayanne.">
@@ -148,7 +148,7 @@ main:focus{outline:none}
 <li><button type="button" class="mat-c" data-mat="au"><span class="mat-f"><img src="loja/au0807.webp" alt="" width="560" height="560"></span><span class="mat-t">Ouro 18k</span><span class="mat-d">Garantia vitalícia: não descasca e mantém o brilho por muitos anos.</span><span class="mat-p">a partir de R$ 400</span><span class="mat-a">Ver joias em ouro →</span></button></li>
 </ul><p class="fine esc-n">Parcele em até 6x sem juros no cartão ou ganhe 5% de desconto no Pix.</p></div></section><section class="band" id="colecoes" hidden aria-labelledby="joias-t"><div class="in">
 <h2 id="joias-t" class="sr">Loja de joias</h2>
-<div class="aviso-j">O valor é <b>só da joia</b>. A perfuração é orçada à parte pela Ayanne, e a reserva vale depois do pagamento combinado com ela.</div>
+<div class="aviso-j"><b>Enviamos para todo o Brasil</b>, com frete por conta de quem compra. O valor é <b>só da joia</b>. A perfuração é orçada à parte pela Ayanne, e a reserva vale depois do pagamento combinado com ela.</div>
 <div class="jt" role="tablist" aria-label="Material">
 <button type="button" role="tab" id="jt-ti" aria-controls="jp" aria-selected="true">Titânio</button>
 <button type="button" role="tab" id="jt-au" aria-controls="jp" aria-selected="false" tabindex="-1">Ouro 18k</button></div>
@@ -176,6 +176,19 @@ main:focus{outline:none}
 <ul class="sac-l" id="sac-l"></ul>
 <p class="sac-tot"><span>Total em joias</span><b id="sac-v"></b></p><p class="sac-6" id="sac-6"></p>
 <p class="fine sac-n">A perfuração é orçada à parte pela Ayanne. Pagamento direto com ela: Pix com 5% de desconto ou cartão em até 6x sem juros. A reserva vale depois do pagamento.</p>
+<fieldset class="sac-f sac-r"><legend>Como você quer receber?</legend>
+<label><input type="radio" name="sac-rec" value="estudio" checked> No estúdio, com a Ayanne</label><label><input type="radio" name="sac-rec" value="envio"> Em casa, para todo o Brasil</label></fieldset>
+<div class="sac-e" id="sac-e" hidden>
+<p class="sac-en">O <b>frete é por sua conta</b> e entra no mesmo pagamento. A Ayanne te passa o valor do envio pelo WhatsApp antes de você pagar.</p>
+<p class="sac-en">Pelo envio, a joia é para <b>troca em furo já cicatrizado</b>. Furo novo é feito no estúdio.</p>
+<div class="sac-g2"><label class="sac-o">CEP<input id="sac-cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000"></label><label class="sac-o">Número<input id="sac-num" maxlength="12" autocomplete="off"></label></div>
+<p class="sac-cs" id="sac-cs" aria-live="polite"></p>
+<label class="sac-o">Rua e bairro<input id="sac-rua" maxlength="120" autocomplete="street-address"></label>
+<label class="sac-o">Cidade e estado<input id="sac-cid" maxlength="60" autocomplete="address-level2" placeholder="Ex.: Recife/PE"></label>
+<label class="sac-o">Complemento <span>(opcional)</span><input id="sac-comp" maxlength="60" autocomplete="off"></label>
+<label class="sac-o">Nome de quem recebe<input id="sac-nome" maxlength="60" autocomplete="name"></label>
+<p class="sac-er" id="sac-er" role="alert"></p>
+</div>
 <fieldset class="sac-f"><legend>Para que é a joia?</legend>
 <label><input type="radio" name="sac-uso" value="furo novo"> Furo novo</label><label><input type="radio" name="sac-uso" value="troca de joia (furo cicatrizado)"> Troca, furo já cicatrizado</label><label><input type="radio" name="sac-uso" value="ainda não sei" checked> Ainda não sei</label></fieldset>
 <label class="sac-o">Onde vai usar? <span>(opcional)</span><input type="text" id="sac-loc" maxlength="80" placeholder="Ex.: hélix, tragus, umbigo" autocomplete="off"></label>
@@ -251,14 +264,25 @@ const paginas=()=>{const jb=document.getElementById('jb');jb.innerHTML='';const 
 const sb=document.getElementById('sacola-b'),sc=document.getElementById('sac'),sl=document.getElementById('sac-l'),env=document.getElementById('sac-env');
 const total=()=>sac.reduce((t,c)=>t+P(c)[3],0);
 const barra=()=>{sb.hidden=!sac.length;document.getElementById('sb-t').innerHTML='Sacola ('+sac.length+')<span class="sb-v"> · '+brl(total())+'</span>'};
+const V=id=>document.getElementById(id).value.trim();const envio=()=>(document.querySelector('[name=sac-rec]:checked')||{}).value==='envio';
+const entrega=()=>envio()?'\nEntrega: envio pelos Correios para\n'+V('sac-nome')+'\n'+V('sac-rua')+', '+V('sac-num')+(V('sac-comp')?' ('+V('sac-comp')+')':'')+'\n'+V('sac-cid')+' · CEP '+V('sac-cep')+'\nO frete é por minha conta. Pode me passar o valor do frete e como faço o pagamento da joia + frete?':'\nEntrega: no estúdio.\nSei que a perfuração é orçada à parte. Como faço o pagamento para confirmar a reserva?';
+const valida=()=>{if(!envio())return true;const er=document.getElementById('sac-er');const f=[['sac-cep',V('sac-cep').replace(/\D/g,'').length===8,'o CEP'],['sac-num',!!V('sac-num'),'o número'],['sac-rua',!!V('sac-rua'),'a rua e o bairro'],['sac-cid',!!V('sac-cid'),'a cidade e o estado'],['sac-nome',!!V('sac-nome'),'o nome de quem recebe']];
+const r=f.filter(x=>!x[1]);f.forEach(x=>document.getElementById(x[0]).setAttribute('aria-invalid',!x[1]));if(!r.length){er.textContent='';return true}er.textContent='Para enviar, falta preencher '+r.map(x=>x[2]).join(', ')+'.';document.getElementById(r[0][0]).focus();return false};
+const recebe=()=>{const e=envio();document.getElementById('sac-e').hidden=!e;const fn=document.querySelector('[name=sac-uso][value="furo novo"]');fn.disabled=e;fn.parentElement.classList.toggle('off',e);if(e&&fn.checked){document.querySelector('[name=sac-uso][value^="troca"]').checked=true}env.textContent=e?'Pedir o frete e reservar':'Enviar reserva para a Ayanne';document.getElementById('sac-v').textContent=brl(total())+(e?' + frete':'');document.getElementById('sac-6').textContent='ou 6x de '+brl(total()/6)+' sem juros'+(e?', mais o frete':'')};
+document.querySelectorAll('[name=sac-rec]').forEach(r=>r.addEventListener('change',recebe));document.getElementById('sac-e').addEventListener('input',e=>{if(e.target.value.trim())e.target.removeAttribute('aria-invalid')});
+const cepI=document.getElementById('sac-cep'),cs=document.getElementById('sac-cs');let cepU='';
+cepI.addEventListener('input',()=>{let d=cepI.value.replace(/\D/g,'').slice(0,8);cepI.value=d.length>5?d.slice(0,5)+'-'+d.slice(5):d;if(d.length===8&&d!==cepU){cepU=d;cs.textContent='Buscando o endereço…';
+ fetch('https://viacep.com.br/ws/'+d+'/json/').then(r=>r.json()).then(j=>{if(j.erro){cs.textContent='Não achamos esse CEP. Confira os números ou preencha o endereço abaixo.';return}
+  const rua=[j.logradouro,j.bairro].filter(Boolean).join(', ');if(rua)document.getElementById('sac-rua').value=rua;document.getElementById('sac-cid').value=j.localidade+'/'+j.uf;cs.textContent='Endereço encontrado: '+(rua?rua+' · ':'')+j.localidade+'/'+j.uf+'. Confira e coloque o número.';env.dataset.msg=msg();document.getElementById('sac-num').focus()})
+ .catch(()=>{cs.textContent='Não deu para buscar o endereço agora. Preencha abaixo, por favor.'})}});
 const msg=()=>{const uso=(document.querySelector('[name=sac-uso]:checked')||{}).value||'ainda não sei';const loc=document.getElementById('sac-loc').value.trim();
-return 'Oi, Ayanne! Escolhi estas joias na loja do site e quero reservar:\n'+sac.map(c=>{const p=P(c);return '• '+cod(c)+' ('+NOME[p[1]]+') · '+brl(p[3])}).join('\n')+'\nTotal em joias: '+brl(total())+'\nPara: '+uso+(loc?'\nOnde: '+loc:'')+'\nSei que a perfuração é orçada à parte. Como faço o pagamento para confirmar a reserva?'};
-const pinta=()=>{sl.innerHTML='';sac.forEach(c=>{const p=P(c),li=document.createElement('li');li.innerHTML='<img src="loja/'+c.toLowerCase()+'.webp" alt="" width="56" height="56"><span class="sac-i"><b>'+cod(c)+'</b> <span>'+NOME[p[1]]+'</span><b class="sac-p">'+brl(p[3])+'</b></span><button type="button" class="sac-rm" aria-label="Tirar '+cod(c)+' da sacola">×</button>';li.querySelector('button').addEventListener('click',()=>{alterna(c);if(!sac.length)fecha(sc)});sl.appendChild(li)});document.getElementById('sac-v').textContent=brl(total());document.getElementById('sac-6').textContent='ou 6x de '+brl(total()/6)+' sem juros';env.dataset.msg=msg()};
+return 'Oi, Ayanne! Escolhi estas joias na loja do site e quero reservar:\n'+sac.map(c=>{const p=P(c);return '• '+cod(c)+' ('+NOME[p[1]]+') · '+brl(p[3])}).join('\n')+'\nTotal em joias: '+brl(total())+'\nPara: '+uso+(loc?'\nOnde: '+loc:'')+entrega()};
+const pinta=()=>{sl.innerHTML='';sac.forEach(c=>{const p=P(c),li=document.createElement('li');li.innerHTML='<img src="loja/'+c.toLowerCase()+'.webp" alt="" width="56" height="56"><span class="sac-i"><b>'+cod(c)+'</b> <span>'+NOME[p[1]]+'</span><b class="sac-p">'+brl(p[3])+'</b></span><button type="button" class="sac-rm" aria-label="Tirar '+cod(c)+' da sacola">×</button>';li.querySelector('button').addEventListener('click',()=>{alterna(c);if(!sac.length)fecha(sc)});sl.appendChild(li)});document.getElementById('sac-v').textContent=brl(total());document.getElementById('sac-6').textContent='ou 6x de '+brl(total()/6)+' sem juros'+(envio()?', mais o frete':'');recebe();env.dataset.msg=msg()};
 sb.addEventListener('click',()=>{pinta();sc.showModal?sc.showModal():sc.setAttribute('open','')});
 document.getElementById('sac-x').addEventListener('click',()=>fecha(sc));sc.addEventListener('close',()=>sb.focus());sc.addEventListener('click',e=>{if(e.target===sc)fecha(sc)});
 sc.addEventListener('input',()=>{env.dataset.msg=msg()});sc.addEventListener('change',()=>{env.dataset.msg=msg()});
 document.getElementById('sac-limpa').addEventListener('click',()=>{sac=[];salva();grade();barra();fecha(sc)});
-window.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#sac-env')){env.dataset.msg=msg();fecha(sc)}},true);
+window.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#sac-env')){if(!valida()){e.preventDefault();e.stopImmediatePropagation();return}env.dataset.msg=msg();fecha(sc)}},true);
 const t0=tipo;if(col==='au'){document.getElementById('jt-au').click();tipo=t0}const CL=document.getElementById('colecoes');if(QP.get('mat')||QP.get('tipo')){CL.hidden=false}document.querySelectorAll('.mat-c').forEach(b=>b.addEventListener('click',()=>{CL.hidden=false;document.getElementById('jt-'+b.dataset.mat).click();CL.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});setTimeout(()=>{const t=document.querySelector('.jt [aria-selected=true]');t&&t.focus({preventScroll:true})},400)}));if(!LOJA.some(p=>p[1]===col&&p[2]===tipo))tipo='todas';chips();grade();barra();paginas();
 })();
 </script>

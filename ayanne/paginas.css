@@ -203,3 +203,15 @@ dialog.lbx.j3d .lb-n{display:grid;grid-template-columns:48px max-content 48px;gr
 dialog.lbx.j3d #lb-p{grid-area:p}dialog.lbx.j3d #lb-q{grid-area:q;white-space:nowrap;width:auto;min-width:0;padding:0 20px}dialog.lbx.j3d #lb-s{grid-area:s}dialog.lbx.j3d #lb-pv{grid-area:pv;justify-self:center}
 dialog.lbx.j3d .lb-t{padding:0 58px;text-align:center}
 @media(max-width:400px){dialog.lbx.j3d #lb-q{padding:0 14px;font-size:13px}dialog.lbx.j3d .lb-n{gap:8px}}
+/* Envio para todo o Brasil */
+.sac-e{display:flex;flex-direction:column;gap:10px;border:1px solid var(--ouro);border-radius:14px;padding:12px 14px;background:var(--bg)}
+.sac-e[hidden]{display:none}
+.sac-en{margin:0;font-size:14.5px;line-height:1.5}
+.sac-g2{display:grid;grid-template-columns:1.3fr 1fr;gap:10px}
+.sac-cs{margin:0;font-size:13.5px;color:var(--texto);min-height:1.2em}
+.sac-cs:empty{display:none}
+.sac-er{margin:0;color:#8a2c14;font-weight:600;font-size:14px}
+.sac-er:empty{display:none}
+.sac-o input[aria-invalid=true]{border-color:#8a2c14;border-width:2px}
+.sac-f label.off{opacity:.5}
+dialog.lbx.j3d .lb-c{background:#1e140c}
