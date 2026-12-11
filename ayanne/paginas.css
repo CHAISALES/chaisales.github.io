@@ -170,3 +170,36 @@ nav .marca{letter-spacing:.01em}
 .pv-foto p{margin:0}
 .lb-n{flex-wrap:wrap;justify-content:center}
 .lb-pv{min-height:48px;display:inline-flex;align-items:center;color:#fffaf3!important;border-color:#fffaf3!important}
+/* Joia flutuando (zoom da loja) */
+.j3,.j3-c{display:none}
+dialog.lbx.j3d #lb-img{display:none}
+dialog.lbx.j3d .j3{display:block}
+dialog.lbx.j3d .j3-c{display:flex}
+.j3{position:relative;flex-shrink:0;width:min(68vw,340px,calc(100dvh - 340px));aspect-ratio:1;perspective:1100px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.j3.arr{cursor:grabbing}
+.j3-luz{position:absolute;inset:-12%;border-radius:50%;background:radial-gradient(closest-side,rgba(251,238,224,.16),rgba(226,192,138,.06) 55%,transparent 75%);pointer-events:none}
+.j3-fl,.j3-bal,.j3-rot{position:absolute;inset:0;transform-style:preserve-3d}
+.j3-fl{animation:j3f 4.2s ease-in-out infinite}
+.j3-bal{animation:j3b 7s ease-in-out infinite}
+.j3.arr .j3-bal,.j3.arr .j3-fl{animation-play-state:paused}
+.j3-f,.j3-v{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;backface-visibility:hidden;-webkit-backface-visibility:hidden;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35)) drop-shadow(0 2px 3px rgba(0,0,0,.25));opacity:0;transition:opacity .35s}
+.j3.ok .j3-f,.j3.ok .j3-v{opacity:1}
+.j3-v{transform:rotateY(180deg)}
+.j3-sh{position:absolute;left:24%;right:24%;bottom:-4%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);animation:j3s 4.2s ease-in-out infinite;pointer-events:none}
+@keyframes j3f{0%,100%{transform:translateY(-4%)}50%{transform:translateY(3%)}}
+@keyframes j3s{0%,100%{transform:scale(.72);opacity:.55}50%{transform:scale(1);opacity:.9}}
+@keyframes j3b{0%,100%{transform:rotateY(-16deg) rotateX(4deg)}50%{transform:rotateY(16deg) rotateX(-3deg)}}
+@media(prefers-reduced-motion:reduce){.j3-fl,.j3-bal,.j3-sh{animation:none}}
+.j3-c{flex-direction:column;align-items:center;gap:6px;max-width:min(92vw,460px)}
+.j3-seg{display:inline-flex;border:1px solid rgba(246,228,220,.55);border-radius:24px;padding:3px;gap:3px}
+.j3-seg button{min-height:40px;min-width:92px;padding:0 16px;border:0;border-radius:20px;background:none;color:#f8ecdf;font:600 14.5px Figtree,sans-serif;cursor:pointer}
+.j3-seg button[aria-pressed=true]{background:#f8ecdf;color:#3a2616}
+.j3-d{margin:0;color:#f1dfcf;font-size:13px;line-height:1.45;text-align:center;min-height:2.9em}
+
+dialog.lbx.j3d::backdrop{background:rgba(30,20,12,.97)}
+dialog.lbx.j3d .lb-c{gap:14px}
+dialog.lbx.j3d .j3{margin:6px 0 22px}
+dialog.lbx.j3d .lb-n{display:grid;grid-template-columns:48px max-content 48px;grid-template-areas:"p q s" "pv pv pv";gap:10px;justify-content:center;align-items:center}
+dialog.lbx.j3d #lb-p{grid-area:p}dialog.lbx.j3d #lb-q{grid-area:q;white-space:nowrap;width:auto;min-width:0;padding:0 20px}dialog.lbx.j3d #lb-s{grid-area:s}dialog.lbx.j3d #lb-pv{grid-area:pv;justify-self:center}
+dialog.lbx.j3d .lb-t{padding:0 58px;text-align:center}
+@media(max-width:400px){dialog.lbx.j3d #lb-q{padding:0 14px;font-size:13px}dialog.lbx.j3d .lb-n{gap:8px}}
