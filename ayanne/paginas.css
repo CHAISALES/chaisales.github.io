@@ -103,3 +103,47 @@ nav .marca{letter-spacing:.01em}
 .prova-b .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
 .prova-b p{max-width:48ch}
 @media(max-width:520px){.eyebrow::before{display:none!important}.prova-b .btn{width:100%;justify-content:center}}
+
+/* ---- provador em 4 passos ---- */
+.pv-rap{font:italic 500 clamp(19px,2vw,23px)/1.4 var(--it);color:var(--texto);margin:6px 0 4px;max-width:44ch}
+.pv-passos{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pv-passos>li{background:var(--card);border:1px solid var(--fino);border-radius:4px;padding:18px 18px 16px;display:grid;gap:10px}
+.ps-t{display:flex;align-items:center;gap:12px;margin:0;font-size:clamp(18px,1.8vw,21px)!important;letter-spacing:.06em}
+.ps-t span{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;font:italic 500 18px/1 var(--it);color:var(--texto);letter-spacing:0}
+.pv-passos .chips{margin:0}
+.chip-f{display:inline-flex!important;align-items:center;background:var(--tinta)!important;color:var(--chip-on)!important;border-color:var(--tinta)!important}
+.pv-passos .lb{margin:4px 0 0}
+#enviar-look{width:100%}
+.pv-conf{margin:-2px 0 0}
+.pv-alt{display:flex;flex-wrap:wrap;gap:10px}
+.pv-alt>*{flex:1 1 160px;min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+.ajustes{border:1px solid var(--fino);border-radius:4px;padding:0 18px;background:var(--card)}
+.ajustes summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+.ajustes[open]{padding-bottom:16px}
+.ajustes .chips{margin:6px 0 12px}
+
+/* ---- joias: escolha do material ---- */
+.escolha{padding-top:clamp(20px,3vw,34px)!important}
+.esc-t{margin:0 0 18px}
+.mat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:900px}
+.mat-c{width:100%;height:100%;display:grid;grid-template-columns:140px 1fr;grid-template-areas:"f t" "f d" "f p" "f a";column-gap:18px;row-gap:4px;align-items:start;text-align:left;padding:16px;border:1px solid var(--fino);border-radius:4px;background:var(--card);color:var(--tinta);cursor:pointer;font:inherit;transition:border-color .25s,transform .25s}
+.mat-c:hover{border-color:var(--ouro);transform:translateY(-2px)}
+.mat-f{grid-area:f;display:block;border-radius:2px;overflow:hidden}
+.mat-f img{display:block;width:100%;height:auto}
+.mat-t{grid-area:t;font:400 24px/1.2 Marcellus,serif;text-transform:uppercase;letter-spacing:.05em;margin-top:6px}
+.mat-d{grid-area:d;font-size:15.5px;line-height:1.45}
+.mat-p{grid-area:p;font:italic 500 21px/1.3 var(--it);color:var(--texto);margin-top:4px}
+.mat-a{grid-area:a;font-weight:700;color:var(--texto);margin-top:6px}
+.esc-n{margin-top:14px}
+@media(max-width:700px){.mat{grid-template-columns:1fr}.mat-c{grid-template-columns:104px 1fr}}
+.jp6{display:block;width:100%;font-size:12.5px;opacity:.8}
+.sac-6{margin:-6px 0 0;text-align:right;font-size:14px;opacity:.85}
+
+/* ---- prova social e acolhimento ---- */
+.hh-prova{margin:14px 0 0;font-size:15px;letter-spacing:.02em}
+.cf-q{margin:0;max-width:420px}
+.cf-q blockquote{margin:0;font:italic 500 clamp(19px,1.9vw,22px)/1.4 var(--it);color:var(--texto)}
+.cf-q figcaption{font-size:13.5px;margin-top:6px}
+.cf-q a{color:var(--texto);font-weight:600}
+.fi-conf{font-weight:600}
+.fh-cta{margin-top:20px}
