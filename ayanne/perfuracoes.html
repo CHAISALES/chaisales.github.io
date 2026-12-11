@@ -245,7 +245,7 @@ $('fi-m').dataset.msg='Oi, Ayanne! Vim pelo site e quero fazer um piercing no '+
 const p=$('fi-p');if(f[3]===null){p.hidden=true}else{p.hidden=false;p.href='provador.html?ponto='+f[3]}
 $('fi-j').href='joias.html?tipo='+f[4];
 document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===k));
-if(foca)$('ficha').focus({preventScroll:true});if(foca&&!matchMedia('(min-width:821px)').matches)$('ficha').scrollIntoView({block:'center',behavior:'smooth'})};
+if(foca)$('ficha').focus({preventScroll:true});if(foca&&!matchMedia('(min-width:821px)').matches)$('ficha').scrollIntoView({block:'start',behavior:'smooth'})};
 document.querySelectorAll('[data-k]').forEach(b=>{b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>mostra(+b.dataset.k,!matchMedia('(min-width:821px)').matches))});
 const q=new URLSearchParams(location.search).get('furo');if(q!==null&&F[+q])mostra(+q);
 }</script>
