@@ -99,7 +99,7 @@
     grade.appendChild(restaurar);
     p.appendChild(grade);
 
-    var ajuda = el('a', { 'class': 'ax-help', href: 'https://ig.me/m/aybodypiercer', 'data-msg': 'Oi, Ayanne! Estou com dificuldade para usar o site e preciso de ajuda.', target: '_blank', rel: 'noopener' }, 'Precisa de ajuda? Fale com uma pessoa no Instagram');
+    var ajuda = el('a', { 'class': 'ax-help', href: 'https://wa.me/558187387012', 'data-msg': 'Oi, Ayanne! Estou com dificuldade para usar o site e preciso de ajuda.', target: '_blank', rel: 'noopener' }, 'Precisa de ajuda? Fale com a Ayanne');
     p.appendChild(ajuda);
     var rod = el('div', { 'class': 'ax-foot' });
     rod.appendChild(el('a', { href: '#sobre-site' }, 'Sobre a acessibilidade do site'));

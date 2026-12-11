@@ -17,7 +17,7 @@
     },
     provar: {
       q: 'Quero provar um piercing',
-      t: 'Boa! No <b>provador</b> você toca nos pontos da orelha, escolhe a cor da joia e vê a previsão de cicatrização. Se quiser, use a sua própria foto: ela fica só no seu aparelho.<br><br>Quando gostar do resultado, o botão copia o projeto e abre o Direct da Ayanne no Instagram: é só colar.',
+      t: 'Boa! No <b>provador</b> você toca nos pontos da orelha, escolhe a cor da joia e vê a previsão de cicatrização. Se quiser, use a sua própria foto: ela fica só no seu aparelho.<br><br>Quando gostar do resultado, o botão manda o projeto pronto para a Ayanne, no WhatsApp ou no Direct do Instagram, como você preferir.',
       l: [['Abrir o provador', '#provador']],
       o: ['cicatriza', 'joias', 'marcar']
     },
@@ -56,7 +56,7 @@
     },
     marcar: {
       q: 'Valores e horários',
-      t: 'Valores e horários a Ayanne passa direto no Direct do Instagram, porque dependem do furo e da joia que você escolher. O atendimento é com <b>hora marcada</b>, e o horário fica garantido com um <b>sinal pelo Pix</b>, descontado no valor do dia.',
+      t: 'Valores e horários a Ayanne passa direto no WhatsApp ou no Direct do Instagram, porque dependem do furo e da joia que você escolher. O atendimento é com <b>hora marcada</b>, e o horário fica garantido com um <b>sinal pelo Pix</b>, descontado no valor do dia.',
       l: [['Ver os serviços', '#servicos']],
       w: 'Quero saber valores e horários.',
       o: ['endereco', 'provar']
@@ -70,7 +70,7 @@
     },
     menor: {
       q: 'Sou menor de idade',
-      t: 'Menores de 18 anos só furam com o <b>responsável legal presente</b> e com documento. Idade mínima e quais furos podem ser feitos, a Ayanne explica antes. Peça para o seu responsável chamar a Ayanne no Direct.',
+      t: 'Menores de 18 anos só furam com o <b>responsável legal presente</b> e com documento. Idade mínima e quais furos podem ser feitos, a Ayanne explica antes. Peça para o seu responsável chamar a Ayanne no WhatsApp ou no WhatsApp ou no Direct.',
       w: 'Sou responsável por uma pessoa menor de idade e queria saber como funciona.',
       o: ['primeiro', 'pessoa']
     },
@@ -82,31 +82,31 @@
     },
     duracao: {
       q: 'Quanto tempo leva o atendimento?',
-      t: 'Depende de quantos furos e de quanto tempo você precisar para ficar tranquila: aqui ninguém tem pressa. Tem a conversa antes, a escolha da joia e a perfuração. A Ayanne te diz uma estimativa no Direct.',
+      t: 'Depende de quantos furos e de quanto tempo você precisar para ficar tranquila: aqui ninguém tem pressa. Tem a conversa antes, a escolha da joia e a perfuração. A Ayanne te diz uma estimativa no WhatsApp ou no Direct.',
       w: 'Quanto tempo dura o atendimento?',
       o: ['dor', 'marcar']
     },
     acompanhante: {
       q: 'Posso ir acompanhada?',
-      t: 'Ir com alguém de confiança ajuda a ficar tranquila. Se quem vai furar for <b>menor de idade</b>, o responsável legal precisa estar presente. Quantas pessoas podem entrar, a Ayanne confirma no Direct.',
+      t: 'Ir com alguém de confiança ajuda a ficar tranquila. Se quem vai furar for <b>menor de idade</b>, o responsável legal precisa estar presente. Quantas pessoas podem entrar, a Ayanne confirma no WhatsApp ou no Direct.',
       w: 'Queria saber se posso ir acompanhada.',
       o: ['menor', 'primeiro']
     },
     horario: {
       q: 'Horário de atendimento',
-      t: 'O atendimento é com <b>hora marcada</b>. Os horários livres a Ayanne confirma no Direct do Instagram.',
+      t: 'O atendimento é com <b>hora marcada</b>. Os horários livres a Ayanne confirma no WhatsApp ou no Direct do Instagram.',
       w: 'Quero saber os horários disponíveis.',
       o: ['marcar', 'endereco']
     },
     pagamento: {
       q: 'Formas de pagamento',
-      t: 'O horário é garantido com um <b>sinal pelo Pix</b>, descontado no valor do dia. As outras formas de pagamento a Ayanne confirma no Direct.',
+      t: 'O horário é garantido com um <b>sinal pelo Pix</b>, descontado no valor do dia. As outras formas de pagamento a Ayanne confirma no WhatsApp ou no Direct.',
       w: 'Quero saber as formas de pagamento.',
       o: ['marcar', 'pessoa']
     },
     tatuagem: {
       q: 'Vocês fazem tatuagem?',
-      t: 'Aqui o foco é <b>body piercing</b>. Para outros serviços, pergunte à Ayanne no Direct.',
+      t: 'Aqui o foco é <b>body piercing</b>. Para outros serviços, pergunte à Ayanne no WhatsApp ou no WhatsApp ou no Direct.',
       w: 'Queria saber se você faz outros serviços além de piercing.',
       o: ['primeiro', 'pessoa']
     },
@@ -118,7 +118,7 @@
     },
     formacao: {
       q: 'Quero aprender (formação)',
-      t: 'A Ayanne também <b>forma profissionais</b> que querem aprender o método dela de body piercing. Conteúdo, turmas, datas e valores ela passa no Direct.',
+      t: 'A Ayanne também <b>forma profissionais</b> que querem aprender o método dela de body piercing. Conteúdo, turmas, datas e valores ela passa no WhatsApp ou no Direct.',
       l: [['Ver a formação', '#formacao']],
       w: 'Tenho interesse na formação para profissionais. Pode me passar os detalhes?',
       o: ['quem', 'pessoa']
@@ -145,7 +145,7 @@
     },
     pessoa: {
       q: 'Falar com a Ayanne',
-      t: 'Claro! A Ayanne responde pessoalmente pelo Direct do Instagram: <b>@aybodypiercer</b>. Ao tocar no botão, sua mensagem fica copiada: é só colar.',
+      t: 'Claro! A Ayanne responde pessoalmente no <b>WhatsApp (81) 98738-7012</b> ou no Direct do Instagram <b>@aybodypiercer</b>. Ao tocar no botão, você escolhe por onde e a mensagem já vai pronta.',
       w: 'Queria conversar sobre piercing.',
       o: ['provar', 'cicatriza']
     },
@@ -273,7 +273,7 @@
       if (r.l || r.w) {
         h += '<div class="cj-links">';
         (r.l || []).forEach(function (x) { h += '<a href="' + x[1] + '">' + x[0] + ' →</a>'; });
-        if (r.w) h += '<a class="cj-wa" href="' + IG + '" data-msg="' + esc(wa(r.w)) + '" target="_blank" rel="noopener">Falar com a Ayanne no Instagram ↗</a>';
+        if (r.w) h += '<a class="cj-wa" href="' + IG + '" data-msg="' + esc(wa(r.w)) + '" target="_blank" rel="noopener">Falar com a Ayanne ↗</a>';
         h += '</div>';
       }
       dots.innerHTML = h;
