@@ -169,7 +169,7 @@ main:focus{outline:none}
 <p class="lb-t" id="lb-t" aria-live="polite"></p>
 <button type="button" class="lb-x" id="lb-x" aria-label="Fechar">×</button>
 <img id="lb-img" alt="">
-<div class="lb-n"><button type="button" id="lb-p" aria-label="Anterior">‹</button><button type="button" class="btn" id="lb-q">Adicionar à sacola</button><button type="button" id="lb-s" aria-label="Próxima">›</button></div>
+<div class="lb-n"><button type="button" id="lb-p" aria-label="Anterior">‹</button><button type="button" class="btn" id="lb-q">Adicionar à sacola</button><a class="btn2 lb-pv" id="lb-pv" href="provador.html">Provar na orelha</a><button type="button" id="lb-s" aria-label="Próxima">›</button></div>
 </div></dialog>
 <dialog class="sac" id="sac" aria-labelledby="sac-t"><div class="sac-c">
 <div class="sac-h"><h2 id="sac-t">Sua sacola</h2><button type="button" class="lb-x" id="sac-x" aria-label="Fechar sacola">×</button></div>
@@ -236,8 +236,8 @@ document.getElementById('jord').addEventListener('change',e=>{ord=e.target.value
 document.getElementById('jmais').addEventListener('click',()=>{const n=lim;lim+=12;grade();const f=g.children[n]&&g.children[n].querySelector('.jz');f&&f.focus()});
 /* zoom */
 const lb=document.getElementById('lb'),im=document.getElementById('lb-img'),tt=document.getElementById('lb-t'),q=document.getElementById('lb-q');let k=0,ult=null,modo='joia',pk=1;
-const mostra=()=>{if(modo==='joia'){const p=lista[k];im.src='loja/'+p[0].toLowerCase()+'.webp';im.alt='Joia '+cod(p[0])+' em '+NOME[p[1]];tt.textContent=cod(p[0])+' · '+brl(p[3])+' ou 6x de '+brl(p[3]/6)+' · só a joia';const on=sac.includes(p[0]);q.textContent=on?'Na sacola ✓':'Adicionar à sacola';q.setAttribute('aria-pressed',on);q.hidden=false}
-else{const pad=String(pk).padStart(2,'0');im.src='catalogo/'+col+'-'+pad+'.webp';im.alt='Catálogo de '+NOME[col]+', página '+pk+' de '+PAGS[col];tt.textContent='Catálogo de '+NOME[col]+' · página '+pk+' de '+PAGS[col];q.hidden=true}};
+const mostra=()=>{if(modo==='joia'){const p=lista[k];im.src='loja/'+p[0].toLowerCase()+'.webp';im.alt='Joia '+cod(p[0])+' em '+NOME[p[1]];tt.textContent=cod(p[0])+' · '+brl(p[3])+' ou 6x de '+brl(p[3]/6)+' · só a joia';const on=sac.includes(p[0]);q.textContent=on?'Na sacola ✓':'Adicionar à sacola';q.setAttribute('aria-pressed',on);q.hidden=false;const pv=document.getElementById('lb-pv');pv.hidden=false;pv.href='provador.html?joia='+p[0]}
+else{const pad=String(pk).padStart(2,'0');im.src='catalogo/'+col+'-'+pad+'.webp';im.alt='Catálogo de '+NOME[col]+', página '+pk+' de '+PAGS[col];tt.textContent='Catálogo de '+NOME[col]+' · página '+pk+' de '+PAGS[col];q.hidden=true;document.getElementById('lb-pv').hidden=true}};
 const abre=(i,b)=>{modo='joia';k=i;ult=b;mostra();lb.showModal?lb.showModal():lb.setAttribute('open','')};
 const vai=d=>{if(modo==='joia')k=(k+d+lista.length)%lista.length;else pk=(pk-1+d+PAGS[col])%PAGS[col]+1;mostra()};
 document.getElementById('lb-p').addEventListener('click',()=>vai(-1));document.getElementById('lb-s').addEventListener('click',()=>vai(1));
