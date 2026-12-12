@@ -191,3 +191,6 @@ footer p,footer .credito{color:var(--mid)}footer .ig{color:var(--ink);text-decor
 .say select,.say input{background:transparent}
 .aj{border-color:var(--line)}
 .tile-w .ti-d{color:#fff!important}
+.opc{grid-template-columns:1.3fr 1fr 1fr 1fr}
+@media(max-width:1000px){.opc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.opc{grid-template-columns:1fr}}
