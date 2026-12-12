@@ -354,3 +354,7 @@ html[data-tema=finegold] .tile-w{background:var(--ouro18)!important;background-s
 html[data-tema=finegold] .tile-w:hover{background-position:100% 100%!important;transform:translateY(-1px)}
 html[data-tema=finegold] .tile-w .ti-t,html[data-tema=finegold] .tile-w .ti-d,html[data-tema=finegold] .tile-w .ti-i,html[data-tema=finegold] .tile-w .ti-i svg,html[data-tema=finegold] .tile-w svg{color:#2b1d07!important}
 html[data-tema=finegold] .tile-w > *:last-child,html[data-tema=finegold] .tile-w [class*="ti-a"],html[data-tema=finegold] .tile-w .ti-s{color:#2b1d07!important;opacity:1!important}
+/* foto principal inteira, sem corte; "Quem fura" em close do busto */
+.home-hero .hh-foto img{object-fit:contain!important}
+@media(max-width:800px){.home-hero .hh-foto img{height:auto!important;max-height:none!important;object-fit:contain!important}}
+.q-busto img{width:100%!important;max-width:520px!important;height:auto!important;max-height:none!important;border-radius:18px!important}
