@@ -321,3 +321,31 @@ html[data-tema=finegold] .tile:not(.tile-w),html[data-tema=finegold] .jg li,html
 .lista-e h3{margin:0;font-size:clamp(22px,3vw,28px);font-weight:400}
 .lista-e p{margin:0}
 .le-l{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+
+/* ===== Ouro branco (fundo) + ouro 18k (botões e letreiros) ===== */
+html[data-tema=finegold]{--bg:#f7f6f3;--alt:#efede9;--card:#fdfdfc;--fino:#ddd6ca;--chip-on:#fbf7ee;--perola:#f4f2ee;
+ --ouro18:linear-gradient(135deg,#a9802e 0%,#d9b85e 28%,#f3e2a6 46%,#d4ae52 62%,#b08530 100%);
+ --ouro18-txt:#7d5a14;
+ background:radial-gradient(ellipse at 12% 0%,rgba(255,255,255,.95),transparent 45%),radial-gradient(ellipse at 88% 25%,rgba(222,226,232,.7),transparent 50%),radial-gradient(ellipse at 30% 100%,rgba(236,229,214,.55),transparent 55%),linear-gradient(160deg,#faf9f7,#eeedea);background-attachment:fixed}
+html[data-tema=finegold] #visita,html[data-tema=finegold] #cuidados,html[data-tema=finegold] #formacao,html[data-tema=finegold] .estudio,html[data-tema=finegold] .fm-v{background:rgba(233,231,227,.45)!important}
+html[data-tema=finegold] nav{background:rgba(248,247,244,.9)!important}
+html[data-tema=finegold] footer,html[data-tema=finegold] .pe{background:rgba(233,231,226,.6)!important}
+/* botões principais em ouro 18k */
+html[data-tema=finegold] .btn,html[data-tema=finegold] .nav-cta,html[data-tema=finegold] .chip-f,html[data-tema=finegold] .j3-seg button[aria-pressed=true]{background:var(--ouro18)!important;background-size:160% 160%!important;background-position:0 0!important;color:#2b1d07!important;border:1px solid #a47a28!important;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 6px 16px -8px rgba(130,95,25,.55)!important;transition:background-position .5s,transform .2s,box-shadow .2s}
+html[data-tema=finegold] .btn:hover,html[data-tema=finegold] .nav-cta:hover,html[data-tema=finegold] .chip-f:hover{background-position:100% 100%!important;transform:translateY(-1px)}
+/* botões secundários: contorno de ouro */
+html[data-tema=finegold] .btn2,html[data-tema=finegold] .ja{border:1.5px solid #a47a28!important;color:var(--ouro18-txt)!important;background:rgba(255,255,255,.7)!important}
+html[data-tema=finegold] .btn2:hover,html[data-tema=finegold] .ja:hover{background:#fbf3df!important}
+/* seleção (chips, abas, "na sacola") em ouro */
+html[data-tema=finegold] .chip[aria-pressed=true],html[data-tema=finegold] .ja[aria-pressed=true],html[data-tema=finegold] .rg-l button[aria-pressed=true],html[data-tema=finegold] [role=tab][aria-selected=true]{background:var(--ouro18)!important;color:#2b1d07!important;border-color:#a47a28!important}
+/* letreiros em ouro 18k */
+html[data-tema=finegold] h1,html[data-tema=finegold] h2,html[data-tema=finegold] .marca,html[data-tema=finegold] .wm{color:var(--ouro18-txt);background:linear-gradient(120deg,#6f4f10 0%,#9c7420 30%,#c49a3e 48%,#8a6418 66%,#6a4a0e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+html[data-tema=finegold] h1 em,html[data-tema=finegold] h2 em,html[data-tema=finegold] .wm em{-webkit-text-fill-color:transparent}
+html[data-tema=finegold] .eyebrow{color:var(--ouro18-txt)}
+html[data-tema=finegold] .eyebrow::before{background:linear-gradient(90deg,#b08530,#e6cc82)!important}
+/* cartão escuro dos cursos: letra em ouro */
+html[data-tema=finegold] .tile-w .ti-t{color:#f1d98f}
+html[data-tema=finegold] .tile-w .ti-i svg{color:#e3c26c}
+@media(forced-colors:active){html[data-tema=finegold] h1,html[data-tema=finegold] h2,html[data-tema=finegold] .marca,html[data-tema=finegold] .wm{-webkit-text-fill-color:currentColor;background:none}}
+html[data-tema=finegold] #sacola-b{background:var(--ouro18)!important;color:#2b1d07!important;border:1px solid #a47a28!important;box-shadow:0 10px 24px -10px rgba(130,95,25,.7)!important}
+html[data-tema=finegold] input[type=radio],html[data-tema=finegold] input[type=checkbox]{accent-color:#a47a28}
