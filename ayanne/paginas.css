@@ -215,3 +215,34 @@ dialog.lbx.j3d .lb-t{padding:0 58px;text-align:center}
 .sac-o input[aria-invalid=true]{border-color:#8a2c14;border-width:2px}
 .sac-f label.off{opacity:.5}
 dialog.lbx.j3d .lb-c{background:#1e140c}
+/* Indicação, medida e observação */
+.jcic,.sac-cic{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:10px;background:#f3e2cc;color:#5c3a14;font-size:12px;font-weight:600;line-height:1.5}
+.sac-cic{display:block;width:max-content;max-width:100%}
+.lb-inf{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;color:#f1dfcf;font-size:13.5px;text-align:center;max-width:min(92vw,460px)}
+.lb-inf .cic{color:#f8d9a8;font-weight:600}
+.lb-inf[hidden]{display:none}
+.sac-ob{margin:0;padding:10px 12px;border-radius:12px;background:#f6e9d9;border:1px solid var(--fino);font-size:14px;line-height:1.5;color:var(--tinta)}
+.sac-ob.alerta{background:#fbe3d6;border:2px solid #8a2c14}
+.sac-ob[hidden]{display:none}
+/* Provador: regiões do corpo */
+.rg{margin:6px 0 18px}
+.rg-t{margin:0 0 8px;font-weight:600;color:var(--tinta)}
+.rg-l{display:flex;flex-wrap:wrap;gap:8px}
+.rg-l button{min-height:44px;padding:0 16px;border:1px solid var(--fino);border-radius:22px;background:var(--card);color:var(--tinta);font:600 15px Figtree,sans-serif;cursor:pointer}
+.rg-l button[aria-pressed=true]{background:#7a5328;border-color:#7a5328;color:#fff}
+.palco.corpo #pz,.palco.corpo ~ .joy{display:none!important}
+.cp-img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:inherit}
+.cp-img[hidden]{display:none}
+.cp{margin-bottom:22px}
+.cp-d,.cp-n{margin:6px 0 12px;font-size:14.5px;line-height:1.5}
+.cp-n{font-size:13px;opacity:.85}
+.cp-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;max-height:min(62vh,560px);overflow:auto;padding:2px}
+.cp-b{width:100%;display:flex;align-items:center;gap:10px;padding:8px;border:1px solid var(--fino);border-radius:14px;background:var(--card);color:var(--tinta);font:14px Figtree,sans-serif;text-align:left;cursor:pointer;min-height:80px}
+.cp-b img{width:56px;height:56px;object-fit:contain;flex-shrink:0}
+.cp-b span{display:flex;flex-direction:column;gap:1px;line-height:1.3}
+.cp-b small{font-size:12.5px;opacity:.85}
+.cp-b small.cic{opacity:1;color:#5c3a14;font-weight:600}
+.cp-b[aria-pressed=true]{border:2px solid #7a5328;background:#fbeee0;box-shadow:0 0 0 2px rgba(122,83,40,.15)}
+.cp-ok{margin:12px 0 8px;font-weight:600;font-size:14.5px}
+.palco.corpo{aspect-ratio:1;height:auto;width:min(100%,460px)}
+@media(max-width:800px){.palco.corpo{height:min(44vh,380px);width:auto;max-width:92vw}}

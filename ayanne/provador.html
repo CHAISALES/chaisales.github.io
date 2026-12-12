@@ -192,7 +192,7 @@ main:focus{outline:none}
 <g clip-path="url(#o-ear)" style="mix-blend-mode:multiply" opacity=".35"><ellipse cx="204" cy="282" rx="34" ry="40" style="fill:var(--sd)" filter="url(#o-b10)"/></g>
 <rect width="400" height="540" fill="#fff" filter="url(#o-tex)" opacity=".22" style="mix-blend-mode:multiply"/>
 </svg>
-<img id="foto" alt="Sua foto" hidden></div></div><div class="joy" id="joy" role="group" aria-label="Ajuste fino da joia selecionada" hidden>
+<img id="foto" alt="Sua foto" hidden></div><img class="cp-img" id="cp-img" alt="" hidden></div><div class="joy" id="joy" role="group" aria-label="Ajuste fino da joia selecionada" hidden>
 <p class="joy-t" id="joy-t">Ajuste fino</p>
 <div class="joy-g"><button type="button" data-rot="-1" aria-label="Girar para a esquerda">↺</button><button type="button" data-mv="0,-1" aria-label="Mover para cima">▲</button><button type="button" data-rot="1" aria-label="Girar para a direita">↻</button>
 <button type="button" data-mv="-1,0" aria-label="Mover para a esquerda">◀</button><button type="button" id="lupa" aria-pressed="false" aria-label="Ampliar a orelha"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><button type="button" data-mv="1,0" aria-label="Mover para a direita">▶</button>
@@ -200,7 +200,17 @@ main:focus{outline:none}
 <p class="joy-d">Setas movem, ↺ ↻ giram, ⇋ espelha. Segure para ir mais rápido. A lupa amplia.</p></div></div>
 <div class="mt">
 <p class="eyebrow">Provador</p><h1>Prove antes de <em>furar</em></h1>
-<p class="pv-rap">Mostre para a Ayanne o que você imaginou. São 4 passos, e ela te responde com a sugestão certa para a sua orelha.</p>
+<p class="pv-rap">Mostre para a Ayanne o que você imaginou. São 4 passos, e ela te responde com a sugestão certa para você.</p>
+<div class="rg" role="group" aria-labelledby="rg-t"><p class="rg-t" id="rg-t">Onde você quer provar?</p><div class="rg-l">
+<button type="button" data-rg="orelha" aria-pressed="true">Orelha</button><button type="button" data-rg="narina" aria-pressed="false">Narina</button><button type="button" data-rg="septo" aria-pressed="false">Septo</button><button type="button" data-rg="umbigo" aria-pressed="false">Umbigo</button><button type="button" data-rg="mamilo" aria-pressed="false">Mamilo</button></div></div>
+<section class="cp" id="cp" hidden aria-labelledby="cp-t">
+<h2 class="ps-t" id="cp-t"><span>1</span> Escolha a joia da loja</h2>
+<p class="cp-d" id="cp-d"></p>
+<ul class="cp-l" id="cp-l"></ul>
+<p class="cp-ok" id="cp-ok" aria-live="polite"></p>
+<button type="button" class="btn2" id="cp-tira" hidden>Tirar essa joia do look</button>
+<p class="cp-n">Imagem de exemplo com a joia real da loja aplicada no lugar. O tamanho exato a Ayanne confirma com você.</p>
+</section>
 <ol class="pv-passos">
 <li><h2 class="ps-t"><span>1</span> Sua orelha</h2>
 <div class="chips"><label class="chip chip-f" for="arq">Usar foto da minha orelha</label><input id="arq" type="file" accept="image/*" style="position:absolute;width:1px;height:1px;opacity:0"><button class="chip" id="volta" hidden>Voltar à orelha de exemplo</button></div>
@@ -261,6 +271,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-msg]');if
 document.getElementById('igs-x').onclick=fecha;['igs-a','igs-w'].forEach(i=>document.getElementById(i).addEventListener('click',()=>setTimeout(fecha,400)));
 sh.addEventListener('click',e=>{if(e.target===sh)fecha()});document.addEventListener('keydown',e=>{if(!sh.hidden&&e.key==='Escape')fecha()});
 }</script>
+<script src="joias-info.js"></script>
 <script>window.LOJA=[["TI0301","ti","tops",210.0,3],["TI0302","ti","tops",195.0,3],["TI0303","ti","tops",220.0,3],["TI0304","ti","tops",165.0,3],["TI0305","ti","tops",140.0,3],["TI0306","ti","tops",140.0,3],["TI0307","ti","tops",120.0,3],["TI0308","ti","tops",110.0,3],["TI0309","ti","tops",150.0,3],["TI0310","ti","tops",115.0,3],["TI0311","ti","tops",120.0,3],["TI0312","ti","tops",145.0,3],["TI0401","ti","tops",150.0,4],["TI0402","ti","tops",220.0,4],["TI0403","ti","tops",125.0,4],["TI0404","ti","tops",145.0,4],["TI0405","ti","tops",150.0,4],["TI0406","ti","tops",115.0,4],["TI0407","ti","tops",125.0,4],["TI0408","ti","tops",165.0,4],["TI0409","ti","tops",120.0,4],["TI0410","ti","tops",195.0,4],["TI0411","ti","tops",110.0,4],["TI0412","ti","tops",120.0,4],["TI0501","ti","umbigo",165.0,5],["TI0502","ti","umbigo",185.0,5],["TI0503","ti","umbigo",165.0,5],["TI0504","ti","umbigo",220.0,5],["TI0505","ti","umbigo",190.0,5],["TI0506","ti","umbigo",165.0,5],["TI0507","ti","umbigo",120.0,5],["TI0508","ti","umbigo",180.0,5],["TI0509","ti","umbigo",185.0,5],["TI0510","ti","umbigo",125.0,5],["TI0511","ti","umbigo",180.0,5],["TI0512","ti","umbigo",165.0,5],["TI0601","ti","argolas",290.0,6],["TI0602","ti","argolas",250.0,6],["TI0603","ti","argolas",300.0,6],["TI0604","ti","argolas",420.0,6],["TI0605","ti","argolas",270.0,6],["TI0606","ti","argolas",225.0,6],["TI0607","ti","argolas",225.0,6],["TI0608","ti","argolas",255.0,6],["TI0609","ti","argolas",180.0,6],["TI0610","ti","argolas",210.0,6],["TI0611","ti","argolas",90.0,6],["TI0612","ti","argolas",210.0,6],["TI0701","ti","argolas",210.0,7],["TI0702","ti","argolas",125.0,7],["TI0703","ti","argolas",165.0,7],["TI0704","ti","argolas",120.0,7],["TI0705","ti","argolas",120.0,7],["TI0706","ti","argolas",195.0,7],["TI0801","ti","argolas",180.0,8],["TI0802","ti","argolas",230.0,8],["TI0803","ti","argolas",225.0,8],["TI0804","ti","argolas",220.0,8],["TI0805","ti","argolas",195.0,8],["TI0806","ti","argolas",200.0,8],["TI0807","ti","argolas",90.0,8],["TI0901","ti","mamilo",125.0,9],["TI0902","ti","mamilo",220.0,9],["TI0903","ti","mamilo",260.0,9],["TI0904","ti","mamilo",180.0,9],["TI0905","ti","mamilo",150.0,9],["TI0906","ti","mamilo",185.0,9],["TI0907","ti","mamilo",180.0,9],["TI0908","ti","mamilo",185.0,9],["AU0401","au","tops",1380.0,4],["AU0402","au","tops",560.0,4],["AU0403","au","tops",480.0,4],["AU0404","au","tops",2170.0,4],["AU0405","au","tops",680.0,4],["AU0406","au","tops",600.0,4],["AU0407","au","tops",680.0,4],["AU0408","au","tops",1180.0,4],["AU0409","au","tops",3950.0,4],["AU0501","au","tops",752.0,5],["AU0502","au","tops",680.0,5],["AU0503","au","tops",1720.0,5],["AU0504","au","tops",2640.0,5],["AU0505","au","tops",2200.0,5],["AU0506","au","tops",1080.0,5],["AU0507","au","tops",2280.0,5],["AU0508","au","tops",1200.0,5],["AU0509","au","tops",2076.0,5],["AU0510","au","tops",2160.0,5],["AU0601","au","tops",2170.0,6],["AU0602","au","tops",1680.0,6],["AU0603","au","tops",2390.0,6],["AU0604","au","tops",920.0,6],["AU0605","au","tops",880.0,6],["AU0606","au","tops",1720.0,6],["AU0607","au","tops",1040.0,6],["AU0608","au","tops",2050.0,6],["AU0609","au","tops",880.0,6],["AU0610","au","tops",560.0,6],["AU0701","au","tops",4040.0,7],["AU0702","au","tops",4120.0,7],["AU0703","au","tops",3820.0,7],["AU0704","au","tops",2680.0,7],["AU0705","au","tops",2700.0,7],["AU0706","au","tops",2200.0,7],["AU0801","au","tops",1040.0,8],["AU0802","au","tops",930.0,8],["AU0803","au","tops",1360.0,8],["AU0804","au","tops",400.0,8],["AU0805","au","tops",1180.0,8],["AU0806","au","tops",1640.0,8],["AU0807","au","tops",880.0,8],["AU0808","au","tops",920.0,8],["AU0809","au","tops",1760.0,8],["AU0810","au","tops",1760.0,8],["AU0901","au","tops",640.0,9],["AU0902","au","tops",640.0,9],["AU0903","au","tops",830.0,9],["AU0904","au","tops",700.0,9],["AU0905","au","tops",1360.0,9],["AU0906","au","tops",1040.0,9],["AU0907","au","tops",890.0,9],["AU0908","au","tops",1360.0,9],["AU0909","au","tops",630.0,9],["AU0910","au","tops",720.0,9],["AU1001","au","tops",1200.0,10],["AU1002","au","tops",600.0,10],["AU1003","au","tops",1200.0,10],["AU1004","au","tops",2160.0,10],["AU1005","au","tops",1500.0,10],["AU1006","au","tops",1160.0,10],["AU1007","au","tops",1500.0,10],["AU1008","au","tops",1620.0,10],["AU1009","au","tops",1160.0,10],["AU1010","au","tops",1250.0,10],["AU1101","au","tops",640.0,11],["AU1102","au","tops",790.0,11],["AU1103","au","tops",550.0,11],["AU1104","au","tops",1240.0,11],["AU1105","au","tops",720.0,11],["AU1106","au","tops",640.0,11],["AU1107","au","tops",940.0,11],["AU1108","au","tops",1920.0,11],["AU1109","au","tops",970.0,11],["AU1110","au","tops",640.0,11],["AU1201","au","tops",980.0,12],["AU1202","au","tops",980.0,12],["AU1203","au","tops",892.0,12],["AU1204","au","tops",1400.0,12],["AU1205","au","tops",600.0,12],["AU1206","au","tops",640.0,12],["AU1207","au","tops",520.0,12],["AU1208","au","tops",720.0,12],["AU1209","au","tops",650.0,12],["AU1210","au","tops",730.0,12],["AU1301","au","tops",1780.0,13],["AU1302","au","tops",750.0,13],["AU1303","au","tops",451.0,13],["AU1304","au","tops",850.0,13],["AU1305","au","tops",2436.72,13],["AU1306","au","tops",725.0,13],["AU1307","au","tops",850.0,13],["AU1308","au","tops",1150.0,13],["AU1309","au","tops",865.0,13],["AU1310","au","tops",1370.0,13],["AU1401","au","tops",1250.0,14],["AU1402","au","tops",1440.0,14],["AU1403","au","tops",860.0,14],["AU1404","au","tops",860.0,14],["AU1405","au","tops",1480.0,14],["AU1406","au","tops",1230.0,14],["AU1407","au","tops",1500.0,14],["AU1408","au","tops",880.0,14],["AU1409","au","tops",1040.0,14],["AU1410","au","tops",1190.0,14],["AU1501","au","tops",1160.0,15],["AU1601","au","argolas",2140.0,16],["AU1602","au","argolas",2670.0,16],["AU1603","au","argolas",4190.0,16],["AU1604","au","argolas",2200.0,16],["AU1605","au","argolas",2120.0,16],["AU1606","au","argolas",3540.0,16],["AU1607","au","argolas",2400.0,16],["AU1608","au","argolas",3660.0,16],["AU1609","au","argolas",3410.0,16],["AU1701","au","argolas",2190.0,17],["AU1702","au","argolas",2950.0,17],["AU1703","au","argolas",2360.0,17],["AU1704","au","argolas",2580.0,17],["AU1705","au","argolas",3300.0,17],["AU1706","au","argolas",2140.0,17],["AU1801","au","umbigo",10000.0,18],["AU1802","au","umbigo",3640.0,18],["AU1803","au","umbigo",3490.0,18],["AU1804","au","umbigo",4800.0,18],["AU1805","au","umbigo",5200.0,18],["AU1901","au","nariz",3080.0,19],["AU1902","au","nariz",1120.0,19],["AU1903","au","nariz",1160.0,19],["AU1904","au","nariz",1160.0,19]];</script>
 <script>{
 const FOTOS=[]; // {src:'fotos/01.jpg',alt:'Hélix com argola dourada'}
@@ -302,12 +313,13 @@ function draw(){
  $('editando').textContent=edit&&ativo?`Editando: joia do ${nome(ativo)}`.replace('joia do Joia','Joia'):`Próxima joia: ${desc({f,j,c:pc})}`;$('pronto').hidden=!(edit&&ativo);$('ed-dica').textContent=edit&&ativo?'Escolha abaixo a joia para este furo. Para colocar outra, toque em Pronto.':(modo?'Escolha a joia abaixo e toque num lugar da sua orelha. Repita para cada joia.':'Toque num ponto da orelha e escolha a joia abaixo. Repita para cada furo.');
  $('lista').innerHTML=ks.map(k=>{const p=pecas.get(k);return `<li><button type="button" class="pc" data-ed="${k}" aria-pressed="${edit&&k===ativo}"><img src="${imgP(p)}" alt="" width="28" height="28"><span><b>${nome(k)}</b> ${desc(p)}</span></button><button type="button" class="pcx" data-rm="${k}" aria-label="Tirar a joia do ${nome(k)}">×</button></li>`}).join('');
  $('lista-t').hidden=!ks.length;{const temAlvo=!!(ativo&&pecas.has(ativo));$('joy').hidden=!(temAlvo&&modo);if(temAlvo){const pp=pecas.get(ativo);$('joy-t').textContent=nome(ativo)+(pp.r?` · ${pp.r>0?'+':''}${Math.round(pp.r)}°`:'');$('endireita').disabled=!pp.r}if(!temAlvo&&zoom){zoom=false;$('palco').classList.remove('zoom');$('lupa').setAttribute('aria-pressed',false)}}
- const n=ks.length,tot=ks.reduce((a,k)=>{const d=pecas.get(k).c&&PD(pecas.get(k).c);return a+(d?d[3]:0)},0);let t,d,m='Oi, Ayanne! Quero saber sobre piercing.';
- const itens=ks.map(k=>'• '+nome(k)+': '+desc(pecas.get(k))).join('\n');
+ const CB=Object.entries(window.CORPO||{}).filter(e=>e[1]&&PD(e[1])),n=ks.length+CB.length,tot=CB.reduce((a,e)=>a+PD(e[1])[3],0)+ks.reduce((a,k)=>{const d=pecas.get(k).c&&PD(pecas.get(k).c);return a+(d?d[3]:0)},0);let t,d,m='Oi, Ayanne! Quero saber sobre piercing.';
+ const itens=[...ks.map(k=>'• '+nome(k)+': '+desc(pecas.get(k))),...CB.map(e=>'• '+(window.RG_NOME||{})[e[0]]+': '+desc({c:e[1]}))].join('\n');
  if(!n){t='Seu look está vazio';d=modo?'Toque na sua orelha para colocar a primeira joia.':'Toque num ponto da orelha para começar.'}
  else{t=`${n} ${pl(n)} · ${brl(tot)} em joias`;
-  const c=!modo&&ks.some(k=>k[0]==='i'&&L[+k.slice(1)][3]);d=`Ou 6x de ${brl(tot/6)} sem juros. A perfuração é orçada à parte.`+(modo?'':` Cicatrização média: ${c?'6 a 12 meses':'6 a 8 semanas'}.`);
-  m=`Oi, Ayanne! Montei meu look no provador do site${modo?', na foto da minha orelha':''}:\n${itens}\nTotal em joias: ${brl(tot)} (ou 6x de ${brl(tot/6)} sem juros)\nSei que a perfuração é orçada à parte. Vou te mandar a imagem do look em seguida. Pode me passar valores e horários?`}
+  const c=!modo&&ks.some(k=>k[0]==='i'&&L[+k.slice(1)][3]);d=`Ou 6x de ${brl(tot/6)} sem juros. A perfuração é orçada à parte.`+(modo||CB.length?'':` Cicatrização média: ${c?'6 a 12 meses':'6 a 8 semanas'}.`);
+  const cl=[...new Set([...ks.map(k=>pecas.get(k).c),...CB.map(e=>e[1])].filter(c=>c&&window.infoJ&&infoJ(c).cic))].map(cod),ob=cl.length?(cl.length===1?'A joia '+cl[0]+' é indicada':'As joias '+cl.join(', ')+' são indicadas')+' apenas para perfuração cicatrizada.':'';if(ob)d+=' '+ob;
+  m=`Oi, Ayanne! Montei meu look no provador do site${modo&&ks.length?', na foto da minha orelha':''}:\n${itens}\nTotal em joias: ${brl(tot)} (ou 6x de ${brl(tot/6)} sem juros)${ob?'\nObservação: '+ob+' Estou ciente.':''}\nSei que a perfuração é orçada à parte. Vou te mandar a imagem do look em seguida. Pode me passar valores e horários?`}
  $('rt').textContent=t;$('rd').textContent=d;$('zap').dataset.msg=m;window.__msgLook=m;typeof window.__pinta==='function'&&window.__pinta();
 }
 const tocaPonto=i=>{const k='i'+i;if(!pecas.has(k)){pecas.set(k,{f,j,r:0,m:1,c:pc,s:1});ativo=k;edit=false}else if(ativo!==k||!edit){ativo=k;edit=true;const p=pecas.get(k);f=p.f;j=p.j;if(p.c)pc=p.c}else{pecas.delete(k);ativo=null;edit=false;const el=elDe(k);if(el){el.style.left=el.dataset.x+'%';el.style.top=el.dataset.y+'%'}}};
@@ -411,6 +423,42 @@ if($('imprimir'))$('imprimir').onclick=()=>{document.body.classList.add('so-cuid
 <script>{const b=document.getElementById('enviar-look');if(b)b.addEventListener('click',()=>{const m=window.__msgLook||'Oi, Ayanne! Montei meu look no provador do site.';const u='https://wa.me/558187387012?text='+encodeURIComponent(m);const w=window.open(u,'_blank');if(w){try{w.opener=null}catch(e){}}else{location.href=u}const pf=document.getElementById('pv-foto');pf.hidden=false;setTimeout(()=>document.getElementById('enviar-foto').focus(),300)});
 const ef=document.getElementById('enviar-foto');if(ef)ef.addEventListener('click',()=>{window.__envia=true;document.getElementById('look').click()});
 const p=new URLSearchParams(location.search).get('ponto');if(p!==null){const t=document.querySelector('#lugares [data-i="'+(+p)+'"]');if(t){setTimeout(()=>{t.click();document.getElementById('palco').scrollIntoView({block:'start'})},300)}}}</script>
+<script>(()=>{
+const $=i=>document.getElementById(i),QP=new URLSearchParams(location.search);
+const L=window.LOJA||[],PD=c=>L.find(p=>p[0]===c),brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),cod=c=>c.slice(0,2)+'-'+c.slice(2);
+const MAT={ti:'titânio',au:'ouro 18k'};
+const RG={narina:{n:'Narina',b:'nariz',f:p=>['AU1902','AU1903','AU1904'].includes(p[0]),d:'Joias de ouro 18k para a narina. São para perfuração já cicatrizada.'},
+ septo:{n:'Septo',b:'nariz',f:p=>p[0]==='AU1901',d:'Clicker de septo em ouro 18k, para perfuração já cicatrizada.'},
+ umbigo:{n:'Umbigo',b:'umbigo',f:p=>p[2]==='umbigo',d:'Joias de umbigo em titânio e ouro 18k. Toque para ver no lugar.'},
+ mamilo:{n:'Mamilo',b:'mamilo',f:p=>p[2]==='mamilo',d:'Barras de mamilo em titânio. Toque para ver no lugar.'}};
+window.CORPO=window.CORPO||{};window.RG_NOME=Object.fromEntries(Object.entries(RG).map(([k,v])=>[k,v.n]));
+let rg='orelha';
+const passos=[...document.querySelectorAll('.pv-passos > li')].slice(0,3);
+const img=$('cp-img'),palco=$('palco'),selo=$('selo');
+const redesenha=()=>{try{typeof draw==='function'&&draw()}catch(e){}};
+const quadro=()=>{const c=CORPO[rg];img.src='corpo/'+(c?c.toLowerCase():RG[rg].b)+'.webp';
+ img.alt=c?'Exemplo de '+RG[rg].n.toLowerCase()+' com a joia '+cod(c):'Exemplo de '+RG[rg].n.toLowerCase()+' sem joia';
+ selo.textContent=RG[rg].b==='nariz'?'Foto de exemplo':'Ilustração de exemplo'};
+const lista=()=>{const ul=$('cp-l');ul.innerHTML='';L.filter(RG[rg].f).forEach(p=>{const li=document.createElement('li'),on=CORPO[rg]===p[0];
+ const inf=window.infoJ?infoJ(p[0]):{cic:false};
+ li.innerHTML='<button type="button" class="cp-b" aria-pressed="'+on+'"><img src="loja/cut/'+p[0].toLowerCase()+'.webp" alt="" width="64" height="64" loading="lazy"><span><b>'+cod(p[0])+'</b><small>'+MAT[p[1]]+'</small><b>'+brl(p[3])+'</b>'+(inf.cic?'<small class="cic">Só cicatrizado</small>':'')+'</span></button>';
+ li.firstChild.addEventListener('click',()=>{CORPO[rg]=on?null:p[0];atual()});ul.appendChild(li)})};
+const atual=()=>{redesenha();lista();quadro();const c=CORPO[rg];$('cp-tira').hidden=!c;
+ $('cp-ok').textContent=c?RG[rg].n+': '+cod(c)+' em '+MAT[PD(c)[1]]+' · '+brl(PD(c)[3])+'. Já está no seu look.':'Nenhuma joia escolhida para '+RG[rg].n.toLowerCase()+' ainda.'};
+const vai=k=>{rg=k;document.querySelectorAll('[data-rg]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.rg===k));
+ const corpo=k!=='orelha';palco.classList.toggle('corpo',corpo);img.hidden=!corpo;$('cp').hidden=!corpo;passos.forEach(li=>li.hidden=corpo);
+ if(corpo){$('cp-d').textContent=RG[k].d;atual()}else{selo.textContent=$('foto').hidden?'Orelha de exemplo':'Sua foto';redesenha()}};
+document.querySelectorAll('[data-rg]').forEach(b=>b.addEventListener('click',()=>vai(b.dataset.rg)));
+$('cp-tira').addEventListener('click',()=>{CORPO[rg]=null;atual()});
+/* foto do look: nas regiões do corpo, manda a imagem da joia no lugar */
+document.addEventListener('click',e=>{if(rg==='orelha'||!CORPO[rg])return;const b=e.target.closest('#enviar-foto,#look');if(!b)return;e.preventDefault();e.stopImmediatePropagation();
+ fetch(img.src).then(r=>r.blob()).then(bl=>{const nome='look-'+rg+'-'+cod(CORPO[rg])+'.webp',f=new File([bl],nome,{type:bl.type});
+  if(b.id==='enviar-foto'&&navigator.canShare&&navigator.canShare({files:[f]}))return navigator.share({files:[f],text:'Foto do meu look, montado no provador do site.'}).catch(()=>{});
+  const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=nome;document.body.append(a);a.click();a.remove()})},true);
+const q=QP.get('regiao'),j=QP.get('joia');
+if(j){const p=PD(j);const k=p&&Object.keys(RG).find(k=>RG[k].f(p));if(k){CORPO[k]=j;vai(k)}}
+else if(q&&RG[q])vai(q);
+})();</script>
 <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
 <script src="a11y.js" defer></script>
 <script src="charles.js" defer></script>

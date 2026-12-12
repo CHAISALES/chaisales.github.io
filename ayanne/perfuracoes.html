@@ -242,7 +242,7 @@ sh.addEventListener('click',e=>{if(e.target===sh)fecha()});document.addEventList
 const $=i=>document.getElementById(i);let at=null;
 const mostra=(k,foca)=>{const f=F[k];at=k;$('fi-vazio').hidden=true;$('fi').hidden=false;$('fi-n').textContent=f[0];$('fi-o').textContent=f[1];$('fi-c').textContent='Em média, '+f[2];
 $('fi-m').dataset.msg='Oi, Ayanne! Vim pelo site e quero fazer um piercing no '+f[0].toLowerCase()+' ('+f[1].replace(/\.$/,'').toLowerCase()+'). Pode me passar valores e horários?';
-const p=$('fi-p');if(f[3]===null){p.hidden=true}else{p.hidden=false;p.href='provador.html?ponto='+f[3]}
+const p=$('fi-p'),RGM={Narina:'narina',Septo:'septo',Umbigo:'umbigo',Mamilo:'mamilo'};if(f[3]===null){const r=RGM[f[0]];p.hidden=!r;if(r){p.href='provador.html?regiao='+r;p.textContent='Provar no provador'}}else{p.hidden=false;p.href='provador.html?ponto='+f[3];p.textContent='Ver na minha orelha'}
 $('fi-j').href='joias.html?tipo='+f[4];
 document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===k));
 if(foca)$('ficha').focus({preventScroll:true});if(foca&&!matchMedia('(min-width:821px)').matches)$('ficha').scrollIntoView({block:'start',behavior:'smooth'})};
