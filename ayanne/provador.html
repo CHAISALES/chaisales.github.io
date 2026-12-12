@@ -514,12 +514,12 @@ $('look').onclick=async()=>{const bt=$('look'),tx=bt.textContent;bt.textContent=
  else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=arq.name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000)}
 }catch(e){erro('Não consegui gerar a imagem neste navegador. Tire um print da tela.')}finally{bt.textContent=tx;bt.disabled=false}};
 const TPN={tops:'Tops e pins',argolas:'Argolas e clickers',umbigo:'Umbigo',mamilo:'Mamilo',nariz:'Nariz'};let pmat='ti',ptp='tops';
-const pinta=()=>{const PK=$('produtos');if(!PK)return;const tps=[...new Set(LJ.filter(p=>p[1]===pmat).map(p=>p[2]))];if(!tps.includes(ptp))ptp=tps[0];
+const pinta=()=>{const PK=$('produtos');if(!PK)return;const tps=[...new Set(LJ.filter(p=>p[1]===pmat&&(p[2]==='tops'||p[2]==='argolas')).map(p=>p[2]))];if(!tps.includes(ptp))ptp=tps[0];
  const cur=ativo&&pecas.get(ativo)?pecas.get(ativo).c:pc;
  $('pk-mat').innerHTML=['ti','au'].map(x=>`<button type="button" class="chip" data-pm="${x}" aria-pressed="${x===pmat}">${x==='ti'?'Titânio':'Ouro 18k'}</button>`).join('');
  $('pk-tp').innerHTML=tps.map(x=>`<button type="button" class="chip" data-pt="${x}" aria-pressed="${x===ptp}">${TPN[x]}</button>`).join('');
  PK.innerHTML=LJ.filter(p=>p[1]===pmat&&p[2]===ptp).map(p=>`<li><button type="button" class="pk" data-pc="${p[0]}" aria-pressed="${p[0]===cur}" aria-label="${cod(p[0])}, ${NM[p[1]]}, ${brl(p[3])}"><img src="loja/${p[0].toLowerCase()}.webp" alt="" width="96" height="96" loading="lazy"><span>${brl(p[3])}</span>${window.infoJ&&infoJ(p[0]).curto?`<small class="pk-mm">${infoJ(p[0]).curto}</small>`:''}</button></li>`).join('')};
-{const qj=new URLSearchParams(location.search).get('joia'),dj=qj&&PD(qj);if(dj){pc=qj;pmat=dj[1];ptp=dj[2];const a0=pecas.get('i0');if(a0)a0.c=qj}}
+{const qj=new URLSearchParams(location.search).get('joia'),dj=qj&&PD(qj);if(dj&&(dj[2]==='tops'||dj[2]==='argolas')){pc=qj;pmat=dj[1];ptp=dj[2];const a0=pecas.get('i0');if(a0)a0.c=qj}}
 window.__pinta=pinta;
 document.addEventListener('click',e=>{const a=e.target.closest('[data-pm],[data-pt],[data-pc],[data-sz]');if(!a)return;const s=a.dataset,alvo=ativo&&pecas.get(ativo);
  if(s.pm){pmat=s.pm}else if(s.pt){ptp=s.pt}else if(s.pc){pc=s.pc;if(alvo)alvo.c=pc}else if(s.sz&&alvo){alvo.s=Math.min(2.2,Math.max(.5,(alvo.s||1)*(+s.sz>0?1.15:1/1.15)))}
