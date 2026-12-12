@@ -230,3 +230,6 @@ footer p,footer .credito{color:var(--mid)}footer .ig{color:var(--ink);text-decor
 .eq-l li:before{content:'';position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;background:var(--terra)}
 .eq-a{margin-bottom:20px}
 @media(max-width:800px){.eq-g{grid-template-columns:1fr;gap:28px}.eq-f{max-width:440px}}
+.eq-g{grid-template-columns:1fr}.eq-t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;align-items:start}
+.eq-t .eb,.eq-t h2,.eq-t>p:not(.eq-a){grid-column:1}.eq-t .eq-l{grid-column:2;grid-row:1/span 4;margin-top:0}.eq-t .eq-a,.eq-t .cta-l{grid-column:1}
+@media(max-width:800px){.eq-t{grid-template-columns:1fr}.eq-t .eq-l{grid-column:1;grid-row:auto;margin:22px 0}}
