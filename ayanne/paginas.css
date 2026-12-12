@@ -358,3 +358,6 @@ html[data-tema=finegold] .tile-w > *:last-child,html[data-tema=finegold] .tile-w
 .home-hero .hh-foto img{object-fit:contain!important}
 @media(max-width:800px){.home-hero .hh-foto img{height:auto!important;max-height:none!important;object-fit:contain!important}}
 .q-busto img{width:100%!important;max-width:520px!important;height:auto!important;max-height:none!important;border-radius:18px!important}
+/* foto principal: close com zoom, menor, sem tomar a página */
+.home-hero .hh-zoom img{width:100%!important;max-width:440px!important;height:auto!important;max-height:none!important;object-fit:cover!important;border-radius:18px!important}
+@media(max-width:800px){.home-hero .hh-zoom img{max-width:100%!important;height:min(38vh,330px)!important;object-fit:cover!important;object-position:40% 35%!important}}
