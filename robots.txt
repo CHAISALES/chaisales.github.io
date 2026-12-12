@@ -4,6 +4,6 @@ Disallow: /raio-x/questionario/
 Disallow: /painel/
 Disallow: /comercial/
 Disallow: /ayanne/
+Disallow: /everton/
 
 Sitemap: https://corujacriativatech.com.br/sitemap.xml
-Disallow: /everton/
