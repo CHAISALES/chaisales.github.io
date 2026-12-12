@@ -194,3 +194,10 @@ footer p,footer .credito{color:var(--mid)}footer .ig{color:var(--ink);text-decor
 .opc{grid-template-columns:1.3fr 1fr 1fr 1fr}
 @media(max-width:1000px){.opc{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.opc{grid-template-columns:1fr}}
+/* logo */
+.marca{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}
+.mk-i{width:38px;height:auto;flex:none}
+.mk-t{display:flex;flex-direction:column;line-height:1}
+.mk-n{font-size:22px;font-weight:400;letter-spacing:-.02em}
+.mk-s{font-size:9.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--terra-esc);margin-top:4px}
+@media(max-width:480px){.mk-i{width:32px}.mk-n{font-size:19px}.mk-s{font-size:8.5px;letter-spacing:.18em}}
