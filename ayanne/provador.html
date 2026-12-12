@@ -518,7 +518,7 @@ const pinta=()=>{const PK=$('produtos');if(!PK)return;const tps=[...new Set(LJ.f
  const cur=ativo&&pecas.get(ativo)?pecas.get(ativo).c:pc;
  $('pk-mat').innerHTML=['ti','au'].map(x=>`<button type="button" class="chip" data-pm="${x}" aria-pressed="${x===pmat}">${x==='ti'?'Titânio':'Ouro 18k'}</button>`).join('');
  $('pk-tp').innerHTML=tps.map(x=>`<button type="button" class="chip" data-pt="${x}" aria-pressed="${x===ptp}">${TPN[x]}</button>`).join('');
- PK.innerHTML=LJ.filter(p=>p[1]===pmat&&p[2]===ptp).map(p=>`<li><button type="button" class="pk" data-pc="${p[0]}" aria-pressed="${p[0]===cur}" aria-label="${cod(p[0])}, ${NM[p[1]]}, ${brl(p[3])}"><img src="loja/${p[0].toLowerCase()}.webp" alt="" width="96" height="96" loading="lazy"><span>${brl(p[3])}</span></button></li>`).join('')};
+ PK.innerHTML=LJ.filter(p=>p[1]===pmat&&p[2]===ptp).map(p=>`<li><button type="button" class="pk" data-pc="${p[0]}" aria-pressed="${p[0]===cur}" aria-label="${cod(p[0])}, ${NM[p[1]]}, ${brl(p[3])}"><img src="loja/${p[0].toLowerCase()}.webp" alt="" width="96" height="96" loading="lazy"><span>${brl(p[3])}</span>${window.infoJ&&infoJ(p[0]).curto?`<small class="pk-mm">${infoJ(p[0]).curto}</small>`:''}</button></li>`).join('')};
 {const qj=new URLSearchParams(location.search).get('joia'),dj=qj&&PD(qj);if(dj){pc=qj;pmat=dj[1];ptp=dj[2];const a0=pecas.get('i0');if(a0)a0.c=qj}}
 window.__pinta=pinta;
 document.addEventListener('click',e=>{const a=e.target.closest('[data-pm],[data-pt],[data-pc],[data-sz]');if(!a)return;const s=a.dataset,alvo=ativo&&pecas.get(ativo);
@@ -564,7 +564,7 @@ const quadro=()=>{pele();const s=SV[rg];document.querySelectorAll('.cp-svg').for
 new MutationObserver(()=>{if(rg!=='orelha')pele()}).observe($('orelha'),{attributes:true,attributeFilter:['style']});
 const lista=()=>{const ul=$('cp-l');ul.innerHTML='';L.filter(RG[rg].f).forEach(p=>{const li=document.createElement('li'),on=CORPO[rg]===p[0];
  const inf=window.infoJ?infoJ(p[0]):{cic:false};
- li.innerHTML='<button type="button" class="cp-b" aria-pressed="'+on+'"><img src="loja/cut/'+p[0].toLowerCase()+'.webp" alt="" width="64" height="64" loading="lazy"><span><b>'+cod(p[0])+'</b><small>'+MAT[p[1]]+'</small><b>'+brl(p[3])+'</b>'+(inf.cic?'<small class="cic">Só cicatrizado</small>':'')+'</span></button>';
+ li.innerHTML='<button type="button" class="cp-b" aria-pressed="'+on+'"><img src="loja/cut/'+p[0].toLowerCase()+'.webp" alt="" width="64" height="64" loading="lazy"><span><b>'+cod(p[0])+'</b><small>'+MAT[p[1]]+'</small><b>'+brl(p[3])+'</b>'+(inf.curto?'<small>'+inf.curto+'</small>':'')+(inf.cic?'<small class="cic">Só cicatrizado</small>':'')+'</span></button>';
  li.firstChild.addEventListener('click',()=>{CORPO[rg]=on?null:p[0];atual()});ul.appendChild(li)})};
 const atual=()=>{redesenha();lista();quadro();const c=CORPO[rg];$('cp-tira').hidden=!c;
  $('cp-ok').textContent=c?RG[rg].n+': '+cod(c)+' em '+MAT[PD(c)[1]]+' · '+brl(PD(c)[3])+'. Já está no seu look.':'Nenhuma joia escolhida para '+RG[rg].n.toLowerCase()+' ainda.'};
