@@ -415,3 +415,13 @@ a.ja-av{display:flex;align-items:center;justify-content:center;text-decoration:n
 .lem-ck{display:flex;gap:10px;align-items:flex-start;line-height:1.45;font-size:15px}
 .lem-ck input{width:22px;height:22px;flex:none;margin-top:1px}
 .sac-lem .btn2{margin-top:4px}
+/* lista de joias em texto e tabela de furos */
+.jlt summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:48px}
+.jlt summary::-webkit-details-marker{display:none}
+.jlt summary::after{content:"+";font-size:26px;line-height:1;margin-left:auto}
+.jlt[open] summary::after{content:"–"}
+.jlt summary h2{margin:0;font-size:clamp(20px,2.4vw,26px)}
+.jlt h3{margin:28px 0 8px}
+.pv-pag .pv-txt,.pf-tab .pv-txt,.jl-txt .pv-txt{display:block;max-width:860px;margin:0 auto}
+.band.jl-txt .in.pv-txt,.band.pf-tab .in.pv-txt{display:block!important;width:100%;max-width:860px;margin:0 auto;grid-template-columns:none}
+.pv-tab[tabindex]:focus-visible{outline:2px solid currentColor;outline-offset:3px}
