@@ -24,7 +24,7 @@
     document.querySelectorAll('main, footer').forEach(function (el) { el.style.zoom = z === 1 ? '' : String(z); });
     if (est.legivel && !d.getElementById('ax-font')) {
       var l = d.createElement('link'); l.id = 'ax-font'; l.rel = 'stylesheet';
-      l.href = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap';
+      l.href = 'fontes/atkinson.css';
       d.head.appendChild(l);
     }
     try { window.dispatchEvent(new CustomEvent('ax:mudou', { detail: est })); } catch (e) {}

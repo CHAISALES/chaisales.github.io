@@ -364,3 +364,18 @@ html[data-tema=finegold] .tile-w > *:last-child,html[data-tema=finegold] .tile-w
 
 .pk-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .pk{position:relative}
+
+/* ===== Política de Privacidade (LGPD) ===== */
+.pv-pag .in.pv-txt{display:block;max-width:760px;margin:0 auto}
+.pv-txt h1{margin-bottom:14px}.pv-txt h2{font-size:clamp(22px,2.6vw,28px);margin:38px 0 12px}
+.pv-txt p,.pv-txt li{line-height:1.65;max-width:68ch}.pv-txt ul{padding-left:1.2em;display:grid;gap:8px}
+.pv-lead{font-size:1.08em}
+.pv-res{background:rgba(255,255,255,.6);border:1px solid var(--rule,#e4ddd2);border-radius:14px;padding:18px 18px 18px 2.2em}
+.pv-tab{overflow-x:auto;margin:8px 0}.pv-tab table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+.pv-tab th,.pv-tab td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--rule,#e4ddd2);line-height:1.5}
+.pv-tab thead th{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.sac-lgpd{margin:10px 0 4px;font-size:13px;line-height:1.5}
+@media(max-width:640px){.pv-tab table{min-width:0}.pv-tab thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pv-tab tr{display:block;border:1px solid var(--rule,#e4ddd2);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:rgba(255,255,255,.55)}
+.pv-tab th,.pv-tab td{display:block;border:0;padding:4px 0}.pv-tab th[scope=row]{font-size:16px}
+.pv-tab td::before{content:attr(data-l);display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin-top:6px}}
