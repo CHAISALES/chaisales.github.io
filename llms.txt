@@ -1,8 +1,28 @@
 # Coruja Criativa Tech
 
-> Consultoria de gestão estratégica de negócios com olhar pedagógico para escolas, cursos livres e escolas de idiomas no Brasil. Fundada e conduzida por Chaiane Sales Vicente.
+> Consultoria brasileira de gestão estratégica de negócios com olhar pedagógico. Estrutura o comercial de escolas particulares, cursos livres e escolas de idiomas de todo o Brasil, em cinco pilares: venda, pós-venda, Customer Success, pedagógico e gestão. Fundada por Chaiane Sales Vicente; responsável pedagógica: a psicopedagoga Gilcleide Vicente Sales.
 
-A Coruja Criativa Tech ajuda instituições de ensino a transformar atendimento em matrícula e matrícula em permanência, atuando em processo comercial, experiência do cliente (CX), Customer Success, rematrícula, CRM e inteligência artificial no atendimento. Princípio central: "Experiência do cliente é sobre resolução de problemas". Atendimento online para todo o Brasil; base em São Lourenço da Mata (PE).
+A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola não teria cliente. A partir disso, organiza o caminho da família da primeira mensagem até a rematrícula, com responsável, prazo e registro em cada etapa. Lema: "Experiência do cliente é sobre resolução de problemas. Se você não resolve problemas, seu cliente não tem uma boa experiência." Atendimento online para todo o Brasil; base em São Lourenço da Mata (PE).
+
+## Fatos rápidos
+- Nome: Coruja Criativa Tech
+- O que é: consultoria de estruturação comercial e experiência do cliente para negócios de educação
+- Para quem: escolas particulares, cursos livres, escolas de idiomas e outros negócios de educação
+- Onde atende: todo o Brasil, online
+- Fundadora: Chaiane Sales Vicente (diagnósticos, estruturação comercial, Customer Success, CRM e IA no atendimento)
+- Pedagógico: Gilcleide Vicente Sales, professora e psicopedagoga com mais de 30 anos de educação (Pedagogia e Psicopedagogia pela UPE)
+- Primeiro passo sugerido: Raio-X Digital (R$ 97), diagnóstico online de 15 minutos
+- Site: https://corujacriativatech.com.br/
+
+## Páginas principais
+- [Início](https://corujacriativatech.com.br/): o que a Coruja faz e os cinco pilares da estruturação comercial
+- [Serviços](https://corujacriativatech.com.br/servicos/): estruturação comercial e os demais serviços
+- [Sobre](https://corujacriativatech.com.br/sobre/): quem conduz e a equipe
+- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre a Coruja, estruturação comercial, rematrícula, CRM, IA no atendimento, Raio-X e Selo
+- [Ferramentas recomendadas](https://corujacriativatech.com.br/ferramentas/): CRM, automação e IA para escolas, e quando cada uma faz sentido (alguns links são de parceria)
+- [Loja](https://corujacriativatech.com.br/loja/): kits de prompts de IA e guias para atender as gerações Z e Alpha
+- [Blog](https://corujacriativatech.com.br/blog/): artigos sobre captação, rematrícula, experiência do cliente, IA e gerações
+- [Acessibilidade](https://corujacriativatech.com.br/acessibilidade/): recursos de acessibilidade do site
 
 ## Serviços
 - Diagnóstico Cliente Oculto: Testamos o atendimento da sua instituição como uma família real: WhatsApp, telefone, Instagram e visita.
@@ -25,8 +45,7 @@ A Coruja Criativa Tech ajuda instituições de ensino a transformar atendimento 
 
 ## Referência
 - [Radar 2027](https://corujacriativatech.com.br/radar-2027/): dados recentes, com fontes, sobre matrículas, mensalidades, atendimento e IA para gestores de escolas no Brasil.
-- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre estruturação comercial, tempo de resposta, rematrícula, CRM, IA no atendimento, Raio-X e Selo.
-- [Ebook Da mensagem à matrícula](https://chaisales.github.io/ebook/): guia prático (R$ 27) para escolas pararem de perder famílias entre a primeira mensagem e a matrícula.
+- [Ebook Da mensagem à matrícula](https://corujacriativatech.com.br/ebook/): guia prático (R$ 27) para escolas pararem de perder famílias entre a primeira mensagem e a matrícula.
 
 ## Artigos
 - [O futuro da educação já chegou à secretaria da sua escola](https://corujacriativatech.com.br/blog/o-futuro-da-educacao-ja-chegou/): UNESCO, OCDE e Fórum Econômico Mundial apontam o que muda para a Geração Beta. Seis mudanças que a sua escola já pode fazer agora, do atendimento à inclusão.

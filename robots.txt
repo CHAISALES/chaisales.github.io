@@ -1,4 +1,77 @@
+# Buscadores e buscas com IA são bem-vindos nas páginas públicas.
 User-agent: *
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /raio-x/questionario/
+Disallow: /painel/
+Disallow: /comercial/
+Disallow: /ayanne/
+Disallow: /everton/
+Disallow: /thomas/
+
+User-agent: Googlebot
 Allow: /
 Disallow: /raio-x/questionario/
 Disallow: /painel/
