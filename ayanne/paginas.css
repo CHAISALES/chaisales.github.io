@@ -394,3 +394,17 @@ html[data-tema=finegold] .tile-w > *:last-child,html[data-tema=finegold] .tile-w
 .ck-b button:focus-visible{outline:3px solid #2b2218;outline-offset:2px}
 @media(max-width:600px){.ck{left:8px;right:8px;bottom:8px}.ck-in{padding:14px}.ck-b .ck-cf{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){.ck{transition:none}}
+/* guia de medidas, trocas, termos, avise-me */
+.md-fig{margin:22px 0 8px;padding:18px;background:var(--card);border:1px solid var(--fino);border-radius:4px;color:var(--texto)}
+.md-fig svg{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
+.pv-tab{overflow-x:auto}.pv-tab table{width:100%;border-collapse:collapse;margin:6px 0 8px}
+.pv-tab th,.pv-tab td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--fino);vertical-align:top}
+.pv-tab thead th{font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pv-cta{margin-top:30px;font-weight:600}.pv-cta a{min-height:44px;display:inline-flex;align-items:center}
+.aviso-j a{white-space:nowrap}
+.jesg{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#7a2e1c}
+li.esg .jz img{filter:grayscale(.7)}
+a.ja-av{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.lb-av{display:inline-flex;align-items:center;justify-content:center;min-height:48px;text-decoration:none}
+@media (max-width:640px){.pv-tab thead{display:none}.pv-tab tr{display:grid;padding:10px 0;border-bottom:1px solid var(--fino)}.pv-tab th,.pv-tab td{border:0;padding:3px 0}.pv-tab td[data-l]::before{content:attr(data-l) ": ";font-weight:600}}
