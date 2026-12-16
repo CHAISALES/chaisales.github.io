@@ -1,0 +1,44 @@
+name: Avisa o Bing (IndexNow)
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['ayanne/**', 'everton/**', 'thomas/**', 'painel/**', 'comercial/**', '.github/**']
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Envia ao IndexNow as páginas que mudaram
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          KEY = '868c4884add07f94e0dc3f2d33ceeb0e'
+          BASE = 'https://corujacriativatech.com.br/'
+          antes = os.environ.get('BEFORE', '')
+          try:
+              mud = subprocess.check_output(['git', 'diff', '--name-only', antes, 'HEAD'], text=True).split()
+          except Exception:
+              mud = []
+          no_mapa = set(re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml', encoding='utf-8').read()))
+          urls = []
+          for f in mud:
+              if f.endswith('.html'):
+                  u = BASE + (f[:-len('index.html')] if f.endswith('index.html') else f)
+                  if u in no_mapa:
+                      urls.append(u)
+          if 'sitemap.xml' in mud or 'llms.txt' in mud:
+              urls.append(BASE)
+          urls = sorted(set(urls))[:1000]
+          print('Páginas para avisar:', urls or 'nenhuma')
+          if urls:
+              corpo = json.dumps({'host': 'corujacriativatech.com.br', 'key': KEY, 'keyLocation': BASE + KEY + '.txt', 'urlList': urls}).encode()
+              req = urllib.request.Request('https://api.indexnow.org/indexnow', data=corpo, headers={'Content-Type': 'application/json; charset=utf-8'})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print('IndexNow respondeu', r.status)
+          PY
