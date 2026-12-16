@@ -408,3 +408,10 @@ li.esg .jz img{filter:grayscale(.7)}
 a.ja-av{display:flex;align-items:center;justify-content:center;text-decoration:none}
 .lb-av{display:inline-flex;align-items:center;justify-content:center;min-height:48px;text-decoration:none}
 @media (max-width:640px){.pv-tab thead{display:none}.pv-tab tr{display:grid;padding:10px 0;border-bottom:1px solid var(--fino)}.pv-tab th,.pv-tab td{border:0;padding:3px 0}.pv-tab td[data-l]::before{content:attr(data-l) ": ";font-weight:600}}
+/* lembrete da sacola */
+.sac-lem{border:1px solid var(--fino);border-radius:4px;padding:12px 14px;margin:14px 0 6px;background:var(--card)}
+.sac-lem summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.sac-lem #lem-f{display:grid;gap:10px;margin-top:6px}
+.lem-ck{display:flex;gap:10px;align-items:flex-start;line-height:1.45;font-size:15px}
+.lem-ck input{width:22px;height:22px;flex:none;margin-top:1px}
+.sac-lem .btn2{margin-top:4px}
