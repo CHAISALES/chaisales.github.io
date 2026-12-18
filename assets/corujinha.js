@@ -37,9 +37,9 @@
       o: ['comercial', 'produtos']
     },
     produtos: {
-      q: 'Raio-X Digital e Selo',
-      t: 'O <b>Raio-X Digital</b> é um diagnóstico de como a sua escola atende e acompanha as famílias. O <b>Selo Escola que Resolve</b> certifica escolas que resolvem o problema da família, com critérios públicos.',
-      l: [['Raio-X Digital', '/raio-x/'], ['Selo Escola que Resolve', '/selo/'], ['Loja', '/loja/']],
+      q: 'Raio-X Digital e Loja',
+      t: 'O <b>Raio-X Digital</b> é um diagnóstico de como a sua escola atende e acompanha as famílias. Na <b>Loja</b> ficam o guia Da mensagem à matrícula e os kits de prompts para a equipe.',
+      l: [['Raio-X Digital', '/raio-x/'], ['Loja', '/loja/']],
       o: ['comercial', 'pessoa']
     },
     crm: {
@@ -93,7 +93,7 @@
     ['rematricula', /(rematr[ií]cula|evas[aã]o|perd(er|endo)|cancel|reten[cç][aã]o|sa[ií]ram|transfer)/],
     ['inclusao', /(at[ií]pic|autis|inclus|neuro|tdah|defici|psicopedag)/],
     ['ia', /(\bia\b|intelig[eê]ncia artificial|chatgpt|rob[oô]|agente|automa)/],
-    ['produtos', /(raio|selo|certifica|diagn[oó]stico)/],
+    ['produtos', /(raio|diagn[oó]stico|loja|kit|produto)/],
     ['conteudo', /(ebook|e-book|livro|artigo|blog|conte[uú]do|material|guia)/],
     ['comercial', /(comercial|vend|matr[ií]cula|capta|funil|atendimento|secretaria|estrutur|consultoria|processo)/],
     ['pessoa', /(whats|falar|contato|telefone|e-?mail|humano|pessoa|chaiane|ligar)/]

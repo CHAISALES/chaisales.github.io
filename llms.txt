@@ -18,7 +18,7 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 - [Início](https://corujacriativatech.com.br/): o que a Coruja faz e os cinco pilares da estruturação comercial
 - [Serviços](https://corujacriativatech.com.br/servicos/): estruturação comercial e os demais serviços
 - [Sobre](https://corujacriativatech.com.br/sobre/): quem conduz e a equipe
-- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre a Coruja, estruturação comercial, rematrícula, CRM, IA no atendimento, Raio-X e Selo
+- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre a Coruja, estruturação comercial, rematrícula, CRM, IA no atendimento e Raio-X
 - [Ferramentas recomendadas](https://corujacriativatech.com.br/ferramentas/): CRM, automação e IA para escolas, e quando cada uma faz sentido (alguns links são de parceria)
 - [Loja](https://corujacriativatech.com.br/loja/): kits de prompts de IA e guias para atender as gerações Z e Alpha
 - [Blog](https://corujacriativatech.com.br/blog/): artigos sobre captação, rematrícula, experiência do cliente, IA e gerações
@@ -37,8 +37,7 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 ## Produtos
 - [Atendimento a famílias atípicas](https://corujacriativatech.com.br/familias-atipicas/): prepara secretaria, comercial, coordenação e professores para acolher famílias de crianças neurodivergentes ou com dificuldades de aprendizagem, do primeiro contato ao acompanhamento; conduzido com a responsável pedagógica, psicopedagoga.
 - [Política de IA para escolas](https://corujacriativatech.com.br/politica-de-ia/): política de uso de inteligência artificial em uma página, escrita com a equipe da escola, para publicar no site (onde a IA é usada, passagem para humano, dados das crianças, uso pelos alunos, papel do professor e acessibilidade).
-- [Selo Escola que Resolve](https://corujacriativatech.com.br/selo/): certificação por cliente oculto e revisão pedagógica, em 5 critérios (tempo de resposta, resolução, seguimento, visita e primeiro mês). Não se compra: a escola pode reprovar. Vale 12 meses. R$ 1.990 (até 300 alunos) ou R$ 2.990. Turma piloto 2027: avaliação gratuita para 5 escolas. Resultado de quem não passa é confidencial. Escolas em processo podem usar o status "Em certificação". Redes e franqueadoras podem certificar todas as unidades com relatório consolidado.
-- [Raio-X Digital](https://corujacriativatech.com.br/raio-x/): diagnóstico online do atendimento e da rematrícula em 5 áreas, com relatório por e-mail, 5 ações escolhidas pelas respostas e comparação de antes e depois ao refazer; perguntas ajustadas para escolas, cursos livres e escolas de idiomas (R$ 97). É o primeiro passo para o Selo.
+- [Raio-X Digital](https://corujacriativatech.com.br/raio-x/): diagnóstico online do atendimento e da rematrícula em 5 áreas, com relatório por e-mail, 5 ações escolhidas pelas respostas e comparação de antes e depois ao refazer; perguntas ajustadas para escolas, cursos livres e escolas de idiomas (R$ 97).
 
 ## Case
 - [Antes e depois: estruturação comercial e de CS em 90 dias](https://corujacriativatech.com.br/casos/estruturacao-comercial-e-cs/): case real e anonimizado de um negócio de educação que só tinha WhatsApp, site e Instagram. Entregas: funil comercial no CRM, ciclo de Customer Success com NPS, plano de carreira, gestão por setor e assistente digital de matrículas.
@@ -49,7 +48,6 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 
 ## Artigos
 - [O futuro da educação já chegou à secretaria da sua escola](https://corujacriativatech.com.br/blog/o-futuro-da-educacao-ja-chegou/): UNESCO, OCDE e Fórum Econômico Mundial apontam o que muda para a Geração Beta. Seis mudanças que a sua escola já pode fazer agora, do atendimento à inclusão.
-- [Testamos o Selo antes de lançar: as objeções que apareceram e o que mudamos](https://corujacriativatech.com.br/blog/testamos-o-selo-antes-de-lancar/): Antes de abrir a turma piloto, colocamos 60 perfis de escola simulados com IA para ler nossas páginas e e-mails. As objeções mudaram regras do Selo, do Raio-X e o jeito de abordar as escolas.
 - [Rematrícula é a nova captação: o que a queda de matrículas diz para escolas particulares](https://corujacriativatech.com.br/blog/rematricula-e-a-nova-captacao/): O Censo Escolar 2025 mostrou menos alunos na educação básica privada. Para quem gere escola, isso muda a conta: cada família que fica vale mais do que nunca.
 - [Como estruturar o comercial da escola sem mudar o que já funciona](https://corujacriativatech.com.br/blog/como-estruturar-o-comercial-da-escola/): Se a sua escola tem alunos, o comercial já funciona. Veja como organizar venda, pós-venda, Customer Success, pedagógico e gestão, com dono, prazo e registro, sem trocar a equipe.
 - [Sua escola aparece quando a família pergunta para a IA?](https://corujacriativatech.com.br/blog/sua-escola-aparece-na-ia/): As famílias já pesquisam escola no Instagram, no TikTok e em assistentes de IA. Entenda o que é GEO e como preparar a presença digital da sua instituição.
