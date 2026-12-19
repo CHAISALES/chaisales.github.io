@@ -12,24 +12,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f1e8;--card:#fffdf8;--ink:#161412;--muted:#5c544a;--gold:#7a5c1c;--gold-l:#d6bd7f;--dark:#111;--line:#e4d9c6}
+:root{--bg:#f4eee2;--card:#fffdf8;--ink:#161412;--muted:#5c544a;--gold:#7a5c1c;--gold-l:#d6c490;--dark:#111;--line:#e4d9c6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Jost",system-ui,sans-serif}
 a{color:inherit}
 .w{width:min(1040px,100% - 40px);margin-inline:auto}
-.top{background:var(--dark);color:#f3ead7}
+.top{background:linear-gradient(180deg,#ece2cc 0%,#f4eee2 100%);color:var(--ink);border-bottom:1px solid var(--line)}
 header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{text-decoration:none;color:var(--gold-l);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;letter-spacing:.32em;font-weight:500}
+.logo{text-decoration:none;display:inline-flex}.logo img{width:52px;height:52px;display:block}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--gold-l);color:#111;text-decoration:none;font-weight:500;letter-spacing:.02em;border:0;font:inherit;font-weight:500;cursor:pointer}
 .btn:hover{filter:brightness(1.06)}
 .btn.sm{min-height:42px;padding:0 18px;font-size:.95rem}
+.btn{box-shadow:0 6px 18px rgba(120,95,30,.18)}
 .btn.dk{background:var(--dark);color:var(--gold-l)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold-l);outline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .hero{border:0;text-align:center;padding:clamp(56px,10vw,110px) 0 clamp(64px,10vw,110px)}
 .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;color:var(--gold-l);font-size:clamp(3.2rem,11vw,6.4rem);letter-spacing:.28em;margin:0;line-height:1;padding-left:.28em}
-.tag{font-family:"Cormorant Garamond",Georgia,serif;color:var(--gold-l);font-size:clamp(1.25rem,3vw,1.6rem);margin:.4em 0 1.4em}
-.hero p.lead{max-width:32em;margin:0 auto 2em;color:#d9cfbd}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hlogo{width:clamp(180px,40vw,250px);height:auto;margin:0 auto 28px;display:block;filter:drop-shadow(0 14px 30px rgba(60,45,15,.25))}
+.tag{font-family:"Cormorant Garamond",Georgia,serif;color:var(--gold);font-size:clamp(1.25rem,3vw,1.6rem);margin:.4em 0 1.4em}
+.hero p.lead{max-width:32em;margin:0 auto 2em;color:var(--muted)}
 .kicker{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;margin:0 0 .5em;text-align:center}
 section{padding:clamp(52px,8vw,92px) 0}
 section+section{border-top:1px solid var(--line)}
@@ -60,10 +63,20 @@ details li span:last-child{white-space:nowrap;font-weight:500}
 .ig a{color:var(--gold)}
 .pro{text-align:center;display:flex;flex-direction:column;align-items:center}
 .pro .btn{margin-top:1.2em}
+.foto{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--gold-l);margin-bottom:14px}
 .mono{width:76px;height:76px;border-radius:50%;background:var(--dark);color:var(--gold-l);display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:2.2rem;margin-bottom:14px}
 .oficial{text-align:center;margin-top:34px}
 .oficial p{margin:0 0 12px;color:var(--muted)}
 .oficial .num{margin:10px 0 0;font-size:.95rem}
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:8px}
+.vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#ddd2bb;box-shadow:0 14px 34px rgba(60,45,15,.18);display:block}
+.fotos-t{margin-top:44px}
+@media (max-width:720px){.vids{grid-template-columns:repeat(2,1fr)}}
+.lead-c{max-width:36em;margin:0 auto 2.2em;text-align:center;color:var(--muted)}
+sup a{color:var(--gold);text-decoration:none;font-weight:500;padding:0 2px}
+.fontes{max-width:720px;margin:28px auto 0;padding-left:1.2em;font-size:.82rem;color:var(--muted)}
+.fontes a{color:var(--muted)}
+.nota{font-size:.82rem;color:var(--muted);margin:14px 0 0;text-align:center}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -81,9 +94,9 @@ details li span:last-child{white-space:nowrap;font-weight:500}
 .local p{margin:0;color:var(--muted)}
 .local .end{font-size:1.15rem;color:var(--ink)}
 .local .btn{margin-top:18px}
-footer{background:var(--dark);color:#cfc4ae;text-align:center;padding:36px 0 44px;font-size:.9rem}
+footer{background:#ece2cc;color:var(--muted);border-top:1px solid var(--line);text-align:center;padding:36px 0 44px;font-size:.9rem}
 footer .logo{font-size:1.4rem;display:inline-block;margin-bottom:6px}
-footer a{color:var(--gold-l)}
+footer a{color:var(--gold)}
 @media (max-width:520px){header .btn{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -92,12 +105,12 @@ footer a{color:var(--gold-l)}
 <div class="top">
 <div class="w">
 <header>
-  <a class="logo" href="#topo" aria-label="Loireê, início">LOIREÊ</a>
+  <a class="logo" href="#topo"><img src="fotos/logo.png" alt="Loireê, início" width="52" height="52"></a>
   <a class="btn sm" href="#agendar">Agendar</a>
 </header>
 <section class="hero" id="topo" aria-label="Apresentação">
-  <h1 class="brand">LOIREÊ</h1>
-  <p class="tag">Sua Beleza · Seu Poder</p>
+  <h1 class="vh">Loireê, salão de beleza no Butantã</h1>
+  <img class="hlogo" src="fotos/logo.png" alt="Logo Loireê: Sua Beleza, Seu Poder" width="474" height="474">
   <p class="lead">Salão de beleza no Butantã, especialista em loiros, mechas e correção de cor. Qualidade e preços acessíveis.</p>
   <a class="btn" href="#agendar">Agendar meu horário</a>
 </section>
@@ -109,8 +122,8 @@ footer a{color:var(--gold-l)}
   <p class="kicker">Quem faz</p>
   <h2 id="t-eq">Nossos profissionais</h2>
   <div class="grid eq">
-    <div class="card pro"><div class="mono" aria-hidden="true">V</div><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><a class="btn" href="https://wa.me/5511918586600?text=Oi%2C%20Vine%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com o Vine</a><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt</a></p></div>
-    <div class="card pro"><div class="mono" aria-hidden="true">J</div><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><a class="btn" href="https://wa.me/5511982283487?text=Oi%2C%20Jacqueline%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com a Jacqueline</a><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair</a></p></div>
+    <div class="card pro"><img class="foto" src="fotos/vine.jpg" alt="Vine Bittencourt" width="240" height="240"><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><a class="btn" href="https://wa.me/5511918586600?text=Oi%2C%20Vine%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com o Vine</a><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt</a></p></div>
+    <div class="card pro"><img class="foto" src="fotos/jacqueline.jpg" alt="Jacqueline Carla" width="240" height="240"><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><a class="btn" href="https://wa.me/5511982283487?text=Oi%2C%20Jacqueline%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com a Jacqueline</a><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair</a></p></div>
   </div>
   <div class="oficial">
     <p>Prefere falar com o salão?</p>
@@ -148,6 +161,14 @@ footer a{color:var(--gold-l)}
 <section id="resultados" aria-labelledby="t-res">
   <p class="kicker">Resultados</p>
   <h2 id="t-res">Feito no Loireê</h2>
+  <h3 class="t3">Vídeos</h3>
+  <div class="vids">
+    <video src="videos/v1.mp4" poster="videos/v1.jpg" muted loop playsinline preload="none" controls aria-label="Vídeo de resultado 1 do Loireê"></video>
+    <video src="videos/v2.mp4" poster="videos/v2.jpg" muted loop playsinline preload="none" controls aria-label="Vídeo de resultado 2 do Loireê"></video>
+    <video src="videos/v3.mp4" poster="videos/v3.jpg" muted loop playsinline preload="none" controls aria-label="Vídeo de resultado 3 do Loireê"></video>
+    <video src="videos/v4.mp4" poster="videos/v4.jpg" muted loop playsinline preload="none" controls aria-label="Vídeo de resultado 4 do Loireê"></video>
+  </div>
+  <h3 class="t3 fotos-t">Fotos</h3>
   <div class="gal">
     <img src="fotos/iluminado-1.jpg" alt="Cliente sorrindo com cabelo castanho iluminado e ondas" width="720" height="900" loading="lazy">
     <img src="fotos/ondas-1.jpg" alt="Cabelo longo de costas, com degradê do castanho ao loiro e ondas marcadas" width="720" height="900" loading="lazy">
@@ -155,6 +176,23 @@ footer a{color:var(--gold-l)}
     <img src="fotos/mechas-1.jpg" alt="Mechas douradas em cabelo longo ondulado, de perto" width="720" height="900" loading="lazy">
   </div>
   <p class="center more"><a href="https://www.instagram.com/loireebutanta/" target="_blank" rel="noopener">Ver mais no Instagram</a></p>
+</section>
+
+<section id="autocuidado" aria-labelledby="t-auto">
+  <p class="kicker">Autocuidado</p>
+  <h2 id="t-auto">Cuidar de si também é cuidar da mente</h2>
+  <p class="lead-c">No Loireê, o tempo na cadeira é seu. Uma pausa da rotina, nas mãos de quem entende de cor, para você sair se reconhecendo no espelho.</p>
+  <div class="grid">
+    <div class="card"><h3>Uma pausa que acalma</h3><p>Atividades que aliviam o estresse ajudam a aquietar a mente e a baixar o cortisol, o hormônio do estresse<sup><a href="#f1" aria-label="fonte 1">1</a></sup>.</p></div>
+    <div class="card"><h3>Mais confiança no espelho</h3><p>Em um estudo publicado no Japanese Journal of Health Psychology, usar cosméticos deixou as participantes mais autoconfiantes e mais felizes<sup><a href="#f2" aria-label="fonte 2">2</a></sup>.</p></div>
+    <div class="card"><h3>Autocuidado não é luxo</h3><p>Para médicos da Cleveland Clinic, autocuidado é reconhecer e atender as próprias necessidades, algo que muitas mulheres deixam para depois<sup><a href="#f3" aria-label="fonte 3">3</a></sup>.</p></div>
+  </div>
+  <ol class="fontes">
+    <li id="f1">Cleveland Clinic, <a href="https://health.clevelandclinic.org/try-these-small-powerful-ways-to-celebrate-you/" target="_blank" rel="noopener">Small, powerful ways to celebrate you</a>.</li>
+    <li id="f2">Yogo, M. et al. (1990). <a href="https://www.jstage.jst.go.jp/article/jahp/3/1/3_28/_article" target="_blank" rel="noopener">Effects of use of cosmetics on women’s psychological well-being</a>. Japanese Journal of Health Psychology, 3(1).</li>
+    <li id="f3">Cleveland Clinic, <a href="https://health.clevelandclinic.org/why-self-care-isnt-selfish-advice-for-women" target="_blank" rel="noopener">Self-care isn’t selfish</a>.</li>
+  </ol>
+  <p class="nota">Os serviços são estéticos e não substituem acompanhamento médico ou psicológico.</p>
 </section>
 
 <section id="agendar" aria-labelledby="t-ag">
@@ -207,7 +245,7 @@ footer a{color:var(--gold-l)}
 </main>
 
 <footer>
-  <span class="logo">LOIREÊ</span>
+  <img src="fotos/logo.png" alt="Loireê" width="72" height="72" style="display:block;margin:0 auto 8px">
   <p>Sua Beleza · Seu Poder</p>
   <p><a href="https://www.instagram.com/loireebutanta/" target="_blank" rel="noopener">@loireebutanta</a></p>
 </footer>
@@ -223,6 +261,10 @@ if(c)txt+='Meu cabelo: '+c+'\n';
 txt+='\nPosso mandar uma foto do meu cabelo para vocês avaliarem. Quais horários e valores vocês têm?';
 out.textContent=txt;go.href='https://wa.me/'+(pr==='Jacqueline'?'5511982283487':'5511918586600')+'?text='+encodeURIComponent(txt)}
 f.addEventListener('change',upd);upd()})();
+</script>
+<script>
+(function(){var v=document.querySelectorAll('.vids video');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();p&&p.catch(function(){})}else x.pause()})},{threshold:.5});v.forEach(function(x){io.observe(x)})})();
 </script>
 <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
 <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
