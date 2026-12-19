@@ -167,6 +167,12 @@ body.com-ck .som{display:none}
 @keyframes eq{0%,100%{height:5px}50%{height:16px}}
 @media (prefers-reduced-motion:reduce){.eq i{animation:none;height:10px}}
 .som-player.mini{position:fixed;left:-9999px;bottom:0;width:300px;height:152px;opacity:0;pointer-events:none}
+.fontes-d{max-width:720px;margin:24px auto 0;background:none;border:0}
+.fontes-d summary{min-height:44px;font-family:"Jost",sans-serif;font-size:.9rem;font-weight:500;color:var(--gold);justify-content:center;padding:0}
+.fontes-d summary::after{margin-left:8px}
+.fontes-d .fontes{margin-top:6px}
+.ck a{display:inline-block;padding:10px 2px;margin:-10px 0}
+#vp-abre[hidden],.vp[hidden]{display:none}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -289,21 +295,12 @@ footer a{color:var(--gold)}
     <div class="card"><h3>Mais confiança no espelho</h3><p>Em um estudo publicado no Japanese Journal of Health Psychology, usar cosméticos deixou as participantes mais autoconfiantes e mais felizes<sup><a href="#f2" aria-label="fonte 2">2</a></sup>.</p></div>
     <div class="card"><h3>Autocuidado não é luxo</h3><p>Para médicos da Cleveland Clinic, autocuidado é reconhecer e atender as próprias necessidades, algo que muitas mulheres deixam para depois<sup><a href="#f3" aria-label="fonte 3">3</a></sup>.</p></div>
   </div>
-  <ol class="fontes">
+  <details class="fontes-d"><summary>Ver as fontes</summary><ol class="fontes">
     <li id="f1">Cleveland Clinic, <a href="https://health.clevelandclinic.org/try-these-small-powerful-ways-to-celebrate-you/" target="_blank" rel="noopener">Small, powerful ways to celebrate you<span class="vh"> (abre em nova aba)</span></a>.</li>
     <li id="f2">Yogo, M. et al. (1990). <a href="https://www.jstage.jst.go.jp/article/jahp/3/1/3_28/_article" target="_blank" rel="noopener">Effects of use of cosmetics on women’s psychological well-being<span class="vh"> (abre em nova aba)</span></a>. Japanese Journal of Health Psychology, 3(1).</li>
     <li id="f3">Cleveland Clinic, <a href="https://health.clevelandclinic.org/why-self-care-isnt-selfish-advice-for-women" target="_blank" rel="noopener">Self-care isn’t selfish<span class="vh"> (abre em nova aba)</span></a>.</li>
-  </ol>
+  </ol></details>
   <p class="nota">Os serviços são estéticos e não substituem acompanhamento médico ou psicológico.</p>
-</section>
-
-<section id="playlist" aria-labelledby="t-play">
-  <a class="spot" href="https://open.spotify.com/playlist/4onKFMLocxm0P4RWG4C0V2" target="_blank" rel="noopener">
-    <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><path d="M6.2 9.3c3.9-1.2 8.3-.8 11.6 1.1M6.8 12.5c3.2-.9 6.6-.5 9.4 1M7.4 15.4c2.4-.6 4.9-.3 7 .8" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg>
-    <span class="spot-t"><span class="spot-k">Playlist do Loireê</span><span class="spot-h" id="t-play">Ouça a trilha do salão no Spotify</span></span>
-    <svg class="spot-a" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    <span class="vh"> (abre o Spotify em nova aba)</span>
-  </a>
 </section>
 
 <section id="agendar" aria-labelledby="t-ag">
@@ -343,7 +340,8 @@ footer a{color:var(--gold)}
     <p class="kicker">Natal, aniversário ou sem motivo</p>
     <h2 id="t-vale">Vale-presente Loireê</h2>
     <p>Presenteie alguém com um momento de cuidado. Diga para quem é, escolha um serviço ou um valor e escreva a mensagem do cartão. A gente prepara o cartão e avisa a pessoa que ela ganhou.</p>
-    <form class="vp" id="vp" onsubmit="return false">
+    <button type="button" class="btn dk" id="vp-abre" aria-expanded="false" aria-controls="vp">Quero dar um vale-presente</button>
+    <form class="vp" id="vp" onsubmit="return false" hidden>
       <label for="vp-para">Para quem é</label>
       <input id="vp-para" name="para" type="text" autocomplete="off" placeholder="Ex.: minha mãe, Ana">
       <label for="vp-tel">WhatsApp de quem vai ganhar</label>
@@ -459,7 +457,7 @@ if(pref()===null){c.hidden=false;document.body.classList.add('com-ck');
 })();
 </script>
 <script>
-(function(){var f=document.getElementById('vp');if(!f)return;var go=document.getElementById('vp-go');
+(function(){var f=document.getElementById('vp');if(!f)return;var go=document.getElementById('vp-go'),ab=document.getElementById('vp-abre');ab.addEventListener('click',function(){f.hidden=false;ab.hidden=true;ab.setAttribute('aria-expanded','true');document.getElementById('vp-para').focus()});
 function u(){var t='Oi! Quero dar um vale-presente do Loireê para alguém especial.\n\nPara quem é: '+f.para.value.trim()+'\nWhatsApp de quem vai ganhar: '+f.tel.value.trim()+'\nServiço ou valor: '+f.serv.value.trim()+'\nMensagem para o cartão: '+f.msg.value.trim()+'\nAssinado por: '+f.de.value.trim();
 go.href='https://wa.me/5511918586600?text='+encodeURIComponent(t)}
 f.addEventListener('input',u);u()})();
