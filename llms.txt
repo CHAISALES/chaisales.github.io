@@ -1,6 +1,6 @@
 # Coruja Criativa Tech
 
-> Consultoria brasileira de gestão estratégica de negócios com olhar pedagógico. Estrutura o comercial de escolas particulares, cursos livres e escolas de idiomas de todo o Brasil, em cinco pilares: venda, pós-venda, Customer Success, pedagógico e gestão. Fundada por Chaiane Sales Vicente; responsável pedagógica: a psicopedagoga Gilcleide Vicente Sales.
+> Consultoria brasileira de gestão estratégica de negócios com olhar pedagógico. Estrutura o comercial de escolas particulares, cursos livres e escolas de idiomas de todo o Brasil, em cinco pilares: venda, pós-venda, Customer Success, pedagógico e gestão. Fundada por Chaiane Sales Vicente, também responsável pedagógica.
 
 A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola não teria cliente. A partir disso, organiza o caminho da família da primeira mensagem até a rematrícula, com responsável, prazo e registro em cada etapa. Lema: "Experiência do cliente é sobre resolução de problemas. Se você não resolve problemas, seu cliente não tem uma boa experiência." Atendimento online para todo o Brasil; base em São Lourenço da Mata (PE).
 
@@ -9,8 +9,7 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 - O que é: consultoria de estruturação comercial e experiência do cliente para negócios de educação
 - Para quem: escolas particulares, cursos livres, escolas de idiomas e outros negócios de educação
 - Onde atende: todo o Brasil, online
-- Fundadora: Chaiane Sales Vicente (diagnósticos, estruturação comercial, Customer Success, CRM e IA no atendimento)
-- Pedagógico: Gilcleide Vicente Sales, professora e psicopedagoga com mais de 30 anos de educação (Pedagogia e Psicopedagogia pela UPE)
+- Fundadora e responsável pedagógica: Chaiane Sales Vicente (diagnósticos, estruturação comercial, Customer Success, CRM e IA no atendimento)
 - Reconhecimento: Hall da Fama da Crazy University (Datacrazy), dez/2026, por concluir 100% das trilhas
 - Primeiro passo sugerido: Raio-X Digital (R$ 97), diagnóstico online de 15 minutos
 - Site: https://corujacriativatech.com.br/
@@ -31,12 +30,9 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 - Customer Success e rematrícula: Transformamos retenção em rotina: acompanhamento das famílias, radar de risco e campanha de rematrícula.
 - IA, CRM e automação no atendimento: Implantamos CRM e automações no WhatsApp com inteligência artificial, sem perder o toque humano.
 - Treinamento de equipes: Formação prática para secretaria, comercial e coordenação, com olhar pedagógico e foco em resolver, não só responder.
-- Formação de professores em práticas inclusivas: Formação conduzida por psicopedagoga com mais de 30 anos de educação, para equipes que querem incluir de verdade, com método e acolhimento.
-- Atendimento à família com olhar psicopedagógico: Preparamos secretaria, comercial e coordenação para acolher famílias de alunos com dificuldades de aprendizagem, do primeiro contato ao acompanhamento.
 - Mentoria para gestores: Acompanhamento estratégico para diretores e mantenedores que querem decidir com dados e método.
 
 ## Produtos
-- [Atendimento a famílias atípicas](https://corujacriativatech.com.br/familias-atipicas/): prepara secretaria, comercial, coordenação e professores para acolher famílias de crianças neurodivergentes ou com dificuldades de aprendizagem, do primeiro contato ao acompanhamento; conduzido com a responsável pedagógica, psicopedagoga.
 - [Política de IA para escolas](https://corujacriativatech.com.br/politica-de-ia/): política de uso de inteligência artificial em uma página, escrita com a equipe da escola, para publicar no site (onde a IA é usada, passagem para humano, dados das crianças, uso pelos alunos, papel do professor e acessibilidade).
 - [Raio-X Digital](https://corujacriativatech.com.br/raio-x/): diagnóstico online do atendimento e da rematrícula em 5 áreas, com relatório por e-mail, 5 ações escolhidas pelas respostas e comparação de antes e depois ao refazer; perguntas ajustadas para escolas, cursos livres e escolas de idiomas (R$ 97).
 

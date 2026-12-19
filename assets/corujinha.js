@@ -60,13 +60,6 @@
       w: 'Quero saber o investimento da estruturação comercial.',
       o: ['comercial', 'produtos']
     },
-    inclusao: {
-      q: 'Famílias atípicas e inclusão',
-      t: 'A responsável pedagógica da Coruja, Gilcleide Vicente Sales, é psicopedagoga e prepara equipes para acolher famílias de alunos com dificuldades de aprendizagem, do primeiro contato ao acompanhamento.',
-      l: [['Famílias atípicas', '/familias-atipicas/']],
-      w: 'Quero conversar sobre acolhimento de famílias atípicas.',
-      o: ['comercial', 'pessoa']
-    },
     ia: {
       q: 'IA no atendimento',
       t: 'Dá para usar IA no atendimento às famílias, com cuidado: ela ajuda a responder rápido, mas não substitui quem resolve. E as famílias precisam saber quando estão falando com uma máquina. Eu mesmo sou um assistente automático, com respostas prontas. 😉',
@@ -91,7 +84,6 @@
     ['crm', /\bcrm\b|planilha|sistema/],
     ['tempo', /(quanto tempo|prazo|demora|dura)/],
     ['rematricula', /(rematr[ií]cula|evas[aã]o|perd(er|endo)|cancel|reten[cç][aã]o|sa[ií]ram|transfer)/],
-    ['inclusao', /(at[ií]pic|autis|inclus|neuro|tdah|defici|psicopedag)/],
     ['ia', /(\bia\b|intelig[eê]ncia artificial|chatgpt|rob[oô]|agente|automa)/],
     ['produtos', /(raio|diagn[oó]stico|loja|kit|produto)/],
     ['conteudo', /(ebook|e-book|livro|artigo|blog|conte[uú]do|material|guia)/],
