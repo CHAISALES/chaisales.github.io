@@ -148,7 +148,7 @@ body.com-ck .barra{display:none!important}
 .spbtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;margin-right:6px}
 .spbtn:hover{background:#e9dec6}
 .som[hidden]{display:none!important}
-.som{position:fixed;left:14px;bottom:14px;z-index:55;display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:min(340px,calc(100vw - 28px))}
+.som{position:fixed;left:8px;bottom:14px;z-index:55;display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:min(340px,calc(100vw - 28px))}
 .som-player{width:min(340px,calc(100vw - 28px));border-radius:12px;background:#121212;overflow:hidden;box-shadow:0 10px 28px rgba(60,45,15,.25)}
 .som-player[hidden]{display:none}
 .som-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px 0 14px;border-radius:999px;border:1px solid #d9d0bd;background:linear-gradient(135deg,#e7e1d4 0%,#f7f3ea 40%,#fffdf8 55%,#ece6d9 100%);color:var(--ink);font:500 .92rem "Jost",sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(60,45,15,.18)}
@@ -157,11 +157,11 @@ body.com-ck .barra{display:none!important}
 .som-btn.ligado .som-dica{display:none}
 @media (max-width:820px){.som{bottom:92px}.som-dica{display:none}.som-btn{width:48px;padding:0;justify-content:center}}
 body.com-ck .som{display:none}
-.som-row{display:flex;gap:8px;align-items:center}
-.som-ver{display:inline-flex;align-items:center;gap:8px;min-height:48px;min-width:48px;padding:0 14px;border-radius:999px;border:1px solid #111;background:#111;color:#d6c490;cursor:pointer;box-shadow:0 6px 18px rgba(60,45,15,.18)}
+.som-row{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.som-ver{display:inline-flex;align-items:center;justify-content:center;gap:4px;width:48px;height:48px;padding:0;border-radius:999px;border:1px solid #111;background:#111;color:#d6c490;cursor:pointer;box-shadow:0 6px 18px rgba(60,45,15,.18)}
 .som-ver[hidden]{display:none}
 .som-ver:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.som-ver .seta{transition:transform .2s}.som-ver.fechado .seta{transform:rotate(180deg)}
+.som-ver .seta{transition:transform .2s;width:14px;height:14px}.som-ver.fechado .seta{transform:rotate(180deg)}
 .eq{display:inline-flex;align-items:flex-end;gap:2px;height:16px}
 .eq i{width:3px;background:#1ed760;border-radius:2px;height:6px;animation:eq 1s ease-in-out infinite}
 .eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}
