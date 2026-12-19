@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://vlibras.gov.br https://*.vlibras.gov.br; font-src 'self' data: https://fonts.gstatic.com https://vlibras.gov.br https://*.vlibras.gov.br; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br; media-src 'self' blob: https://*.vlibras.gov.br; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <title>Eulalia Design · Cílios e Sobrancelhas · Camaragibe, PE</title>
-<meta name="description" content="Eulalia Design: alongamento de cílios natural, cílios tufinho e design de sobrancelhas, simples ou com henna, em Camaragibe (PE). Agende pelo WhatsApp.">
+<meta name="description" content="Eulalia Design: atendimento no espaço ou em domicílio. Alongamento de cílios natural, cílios tufinho e design de sobrancelhas, simples ou com henna, em Camaragibe (PE). Agende pelo WhatsApp.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239c3d63'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff5f8' font-family='Georgia,serif' font-style='italic'%3EE%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,6 +41,12 @@ h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clam
 .steps{list-style:none;padding:0;margin:0 auto;max-width:560px;counter-reset:s}
 .steps li{counter-increment:s;display:flex;gap:18px;align-items:flex-start;padding:14px 0}
 .steps li::before{content:counter(s);flex:0 0 40px;height:40px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.gal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;max-width:720px;margin:0 auto 28px}
+.modos .card{text-align:center}
+.modos .card p{margin-bottom:1.2em}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
 .center{text-align:center}
 .final{text-align:center}
 .final p{color:var(--muted);margin:0 auto 1.6em;max-width:30em}
@@ -77,13 +83,24 @@ footer a{color:var(--accent)}
   </div>
 </section>
 
+<section id="resultados" aria-labelledby="t-res">
+  <h2 id="t-res">Resultados</h2>
+  <div class="gal">
+    <img src="fotos/tufinho-1.jpg" alt="Cílios tufinho e sobrancelha desenhada, olho de perto" width="720" height="900" loading="lazy">
+    <img src="fotos/tufinho-henna.jpg" alt="Combo de cílios tufinho com design de sobrancelhas com henna" width="720" height="900" loading="lazy">
+    <img src="fotos/sobrancelha.jpg" alt="Sobrancelha com design de perto, fios alinhados" width="720" height="900" loading="lazy">
+    <img src="fotos/resultado.jpg" alt="Cliente sorrindo com sobrancelhas e cílios prontos" width="720" height="900" loading="lazy">
+  </div>
+  <p class="center" style="margin-top:22px"><a href="https://www.instagram.com/eulalia_design/" target="_blank" rel="noopener" style="color:var(--accent)">Ver mais no Instagram</a></p>
+</section>
+
 <section id="agendar" aria-labelledby="t-ag">
-  <h2 id="t-ag">Como agendar</h2>
-  <ol class="steps">
-    <li><span>Mande uma mensagem no WhatsApp dizendo qual serviço você quer.</span></li>
-    <li><span>Escolha o dia e o horário entre os disponíveis.</span></li>
-    <li><span>Chegue no horário marcado e aproveite o momento.</span></li>
-  </ol>
+  <h2 id="t-ag">Como você prefere ser atendida?</h2>
+  <div class="modos">
+    <div class="card"><h3>No espaço</h3><p>Você vem até o espaço, em Camaragibe.</p><a class="btn" href="https://wa.me/5581996620906?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20atendimento%20presencial." target="_blank" rel="noopener">Agendar presencial</a></div>
+    <div class="card"><h3>Em domicílio</h3><p>A Eulalia Design vai até você. Informe o seu bairro na mensagem.</p><a class="btn alt" href="https://wa.me/5581996620906?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20atendimento%20em%20domic%C3%ADlio.%20Meu%20bairro%20%C3%A9%3A%20" target="_blank" rel="noopener">Agendar em casa</a></div>
+  </div>
+  <p class="center" style="color:var(--muted);margin:0">O agendamento é feito pelo WhatsApp: escolha o serviço, o dia e o horário.</p>
 </section>
 
 <section class="final" aria-labelledby="t-fim">
