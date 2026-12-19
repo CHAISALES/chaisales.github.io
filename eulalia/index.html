@@ -48,9 +48,10 @@ h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clam
 .modos .card p{margin-bottom:1.2em}
 .btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
 .ag{max-width:640px;margin:0 auto;display:grid;gap:18px}
-.ag fieldset{min-width:0;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:18px 20px;margin:0;display:flex;flex-wrap:wrap;gap:8px 10px}
-.ag legend{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-weight:600;padding:0 6px}
-.ag label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:.97rem}
+.ag fieldset{min-width:0;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:20px 20px 12px;margin:0;display:block}
+.ag fieldset::after{content:"";display:block;clear:both}
+.ag legend{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-weight:600;float:left;width:100%;padding:0;margin:0 0 14px;line-height:1.2}
+.ag label{margin:0 8px 10px 0;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:.97rem}
 .ag label:has(input:checked){border-color:var(--accent);background:#f6e3e6}
 .ag input[type=checkbox],.ag input[type=radio]{accent-color:var(--accent);width:18px;height:18px;margin:0}
 .ag .bairro{flex-basis:100%;width:100%;white-space:nowrap;border-radius:14px;padding:10px 14px}
