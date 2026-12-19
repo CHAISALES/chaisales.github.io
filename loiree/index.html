@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://corujacriativatech.com.br/loiree/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; style-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; font-src 'self' data: https://vlibras.gov.br https://*.vlibras.gov.br; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br; media-src 'self' blob: https://*.vlibras.gov.br; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <title>Loireê · Salão de Beleza no Butantã (SP) · Loiros, Mechas e Correção de Cor</title>
 <meta name="description" content="Loireê, salão de beleza no Butantã (SP): loiros, reflexos, coloração, correção de cor, corte, tratamentos, sobrancelhas e depilação. Qualidade e preços acessíveis. Agende pelo WhatsApp.">
 <meta property="og:title" content="Loireê · Salão de Beleza no Butantã">
@@ -256,7 +255,6 @@ footer a{color:var(--gold)}
       <label><input type="radio" name="c" value="já tem química ou tintura"> Já tem química</label>
       <label><input type="radio" name="c" value="" checked> Não sei</label>
     </fieldset>
-    <div class="prev"><p class="prev-t">Sua mensagem vai assim:</p><p id="msg" aria-live="polite"></p></div>
     <a class="btn dk" id="go" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">Enviar pelo WhatsApp<span class="vh"> (abre em nova aba)</span></a>
   </form>
 </section>
@@ -288,7 +286,7 @@ txt+='Serviço: '+(s.length?lista(s):'ainda vou escolher, pode me ajudar?')+'\n'
 if(t)txt+='Melhor período: '+t+'\n';
 if(c)txt+='Meu cabelo: '+c+'\n';
 txt+='\nPosso mandar uma foto do meu cabelo para vocês avaliarem. Quais horários e valores vocês têm?';
-out.textContent=txt;go.href='https://wa.me/5511918586600?text='+encodeURIComponent(txt)}
+if(out)out.textContent=txt;go.href='https://wa.me/5511918586600?text='+encodeURIComponent(txt)}
 f.addEventListener('change',upd);upd()})();
 </script>
 <script>
