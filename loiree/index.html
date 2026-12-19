@@ -136,6 +136,13 @@ body.com-ck .barra{display:none!important}
 .vp textarea{resize:vertical;min-height:90px}
 .vp input:focus-visible,.vp textarea:focus-visible{outline:3px solid var(--gold-l);outline-offset:1px;border-color:var(--gold)}
 .vp .btn{justify-self:center;margin-top:18px}
+#playlist{padding:clamp(28px,5vw,44px) 0}
+.spot{display:flex;align-items:center;gap:18px;max-width:560px;margin:0 auto;padding:16px 22px;border-radius:999px;background:#111;color:#f3ead7;text-decoration:none;box-shadow:0 10px 28px rgba(60,45,15,.22)}
+.spot:hover{background:#1c1c1c}
+.spot-t{display:flex;flex-direction:column;flex:1;line-height:1.3}
+.spot-k{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#1ed760}
+.spot-h{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;color:#f3ead7}
+.spot-a{color:#d6c490;flex:0 0 auto}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -263,6 +270,15 @@ footer a{color:var(--gold)}
     <li id="f3">Cleveland Clinic, <a href="https://health.clevelandclinic.org/why-self-care-isnt-selfish-advice-for-women" target="_blank" rel="noopener">Self-care isn’t selfish<span class="vh"> (abre em nova aba)</span></a>.</li>
   </ol>
   <p class="nota">Os serviços são estéticos e não substituem acompanhamento médico ou psicológico.</p>
+</section>
+
+<section id="playlist" aria-labelledby="t-play">
+  <a class="spot" href="https://open.spotify.com/playlist/4onKFMLocxm0P4RWG4C0V2" target="_blank" rel="noopener">
+    <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><path d="M6.2 9.3c3.9-1.2 8.3-.8 11.6 1.1M6.8 12.5c3.2-.9 6.6-.5 9.4 1M7.4 15.4c2.4-.6 4.9-.3 7 .8" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span class="spot-t"><span class="spot-k">Playlist do Loireê</span><span class="spot-h" id="t-play">Ouça a trilha do salão no Spotify</span></span>
+    <svg class="spot-a" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    <span class="vh"> (abre o Spotify em nova aba)</span>
+  </a>
 </section>
 
 <section id="agendar" aria-labelledby="t-ag">
