@@ -58,6 +58,12 @@ details li span:last-child{white-space:nowrap;font-weight:500}
 .role{color:var(--gold)!important;font-size:.85rem!important;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .6em!important}
 .ig{margin-top:.8em!important}
 .ig a{color:var(--gold)}
+.pro{text-align:center;display:flex;flex-direction:column;align-items:center}
+.pro .btn{margin-top:1.2em}
+.mono{width:76px;height:76px;border-radius:50%;background:var(--dark);color:var(--gold-l);display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:2.2rem;margin-bottom:14px}
+.oficial{text-align:center;margin-top:34px}
+.oficial p{margin:0 0 12px;color:var(--muted)}
+.oficial .num{margin:10px 0 0;font-size:.95rem}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -99,6 +105,20 @@ footer a{color:var(--gold-l)}
 </div>
 
 <main class="w">
+<section id="equipe" aria-labelledby="t-eq">
+  <p class="kicker">Quem faz</p>
+  <h2 id="t-eq">Nossos profissionais</h2>
+  <div class="grid eq">
+    <div class="card pro"><div class="mono" aria-hidden="true">V</div><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><a class="btn" href="https://wa.me/5511918586600?text=Oi%2C%20Vine%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com o Vine</a><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt</a></p></div>
+    <div class="card pro"><div class="mono" aria-hidden="true">J</div><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><a class="btn" href="https://wa.me/5511982283487?text=Oi%2C%20Jacqueline%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com a Jacqueline</a><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair</a></p></div>
+  </div>
+  <div class="oficial">
+    <p>Prefere falar com o salão?</p>
+    <a class="btn dk" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">WhatsApp oficial do Loireê</a>
+    <p class="num">(11) 91858-6600</p>
+  </div>
+</section>
+
 <section id="servicos" aria-labelledby="t-serv">
   <p class="kicker">O que fazemos</p>
   <h2 id="t-serv">Serviços</h2>
@@ -124,14 +144,6 @@ footer a{color:var(--gold-l)}
   </div>
 </section>
 
-<section id="equipe" aria-labelledby="t-eq">
-  <p class="kicker">Quem faz</p>
-  <h2 id="t-eq">Equipe</h2>
-  <div class="grid eq">
-    <div class="card"><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt</a></p></div>
-    <div class="card"><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair</a></p></div>
-  </div>
-</section>
 
 <section id="resultados" aria-labelledby="t-res">
   <p class="kicker">Resultados</p>
@@ -209,7 +221,7 @@ if(pr)txt+='Profissional: '+pr+'\n';
 if(t)txt+='Melhor período: '+t+'\n';
 if(c)txt+='Meu cabelo: '+c+'\n';
 txt+='\nPosso mandar uma foto do meu cabelo para vocês avaliarem. Quais horários e valores vocês têm?';
-out.textContent=txt;go.href='https://wa.me/5511918586600?text='+encodeURIComponent(txt)}
+out.textContent=txt;go.href='https://wa.me/'+(pr==='Jacqueline'?'5511982283487':'5511918586600')+'?text='+encodeURIComponent(txt)}
 f.addEventListener('change',upd);upd()})();
 </script>
 <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
