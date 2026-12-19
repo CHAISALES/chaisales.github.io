@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://vlibras.gov.br https://*.vlibras.gov.br; font-src 'self' data: https://fonts.gstatic.com https://vlibras.gov.br https://*.vlibras.gov.br; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br; media-src 'self' blob: https://*.vlibras.gov.br; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <title>Loireê · Salão de Beleza · Butantã, São Paulo</title>
-<meta name="description" content="Loireê, salão de beleza no Butantã (SP): loiros, mechas, morena iluminada, corte e finalização. Qualidade e preços acessíveis. Agende pelo WhatsApp.">
+<meta name="description" content="Loireê, salão de beleza no Butantã (SP): loiros, reflexos, coloração, correção de cor, corte, tratamentos, sobrancelhas e depilação. Qualidade e preços acessíveis. Agende pelo WhatsApp.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23111'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23d6bd7f' font-family='Georgia,serif'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,6 +40,24 @@ h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clam
 .card p{margin:0;color:var(--muted);font-size:.98rem}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .gal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.tabela{max-width:720px;margin:40px auto 0}
+.t3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.9rem;font-weight:500;text-align:center;margin:0 0 .3em}
+.obs{text-align:center;color:var(--muted);font-size:.9rem;margin:0 0 18px}
+.tabela .obs:last-child{margin:18px 0 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 20px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"Jost",sans-serif;font-weight:400;color:var(--gold);margin-left:12px}
+details[open] summary::after{content:"–"}
+summary .n{margin-left:auto;font-family:"Jost",sans-serif;font-size:.85rem;font-weight:400;color:var(--muted)}
+summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:14px}
+details ul{list-style:none;margin:0;padding:0 20px 14px}
+details li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px dashed var(--line);font-size:.98rem}
+details li span:last-child{white-space:nowrap;font-weight:500}
+.eq{max-width:720px;margin:0 auto}
+.role{color:var(--gold)!important;font-size:.85rem!important;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .6em!important}
+.ig{margin-top:.8em!important}
+.ig a{color:var(--gold)}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -74,7 +92,7 @@ footer a{color:var(--gold-l)}
 <section class="hero" id="topo" aria-label="Apresentação">
   <h1 class="brand">LOIREÊ</h1>
   <p class="tag">Sua Beleza · Seu Poder</p>
-  <p class="lead">Salão de beleza no Butantã, especialista em loiros e iluminados. Qualidade e preços acessíveis.</p>
+  <p class="lead">Salão de beleza no Butantã, especialista em loiros, mechas e correção de cor. Qualidade e preços acessíveis.</p>
   <a class="btn" href="#agendar">Agendar meu horário</a>
 </section>
 </div>
@@ -85,10 +103,33 @@ footer a{color:var(--gold-l)}
   <p class="kicker">O que fazemos</p>
   <h2 id="t-serv">Serviços</h2>
   <div class="grid">
-    <div class="card"><h3>Loiro e mechas</h3><p>Do loiro clarinho ao dourado, com mechas pensadas para o seu tom de pele.</p></div>
-    <div class="card"><h3>Morena iluminada</h3><p>Luz nos fios sem perder a base escura, com um resultado natural.</p></div>
-    <div class="card"><h3>Corte</h3><p>Corte com movimento, camadas e franja, de acordo com o seu rosto.</p></div>
-    <div class="card"><h3>Escova e babyliss</h3><p>Finalização com ondas e brilho para sair pronta.</p></div>
+    <div class="card"><h3>Loiro e reflexos</h3><p>Do contorno ao loiro total, com mechas pensadas para o seu tom de pele.</p></div>
+    <div class="card"><h3>Coloração e correção</h3><p>Raiz, global, ruivo e correção de cor para recuperar o tom que você quer.</p></div>
+    <div class="card"><h3>Corte e tratamento</h3><p>Corte, hidratação, nutrição, reconstrução e alisamentos.</p></div>
+    <div class="card"><h3>Beleza completa</h3><p>Sobrancelhas, maquiagem, penteado e depilação no mesmo lugar.</p></div>
+  </div>
+  <div class="tabela" id="precos">
+    <h3 class="t3">Tabela de valores</h3>
+    <p class="obs">Lavagem e finalização com escova ou babyliss já estão incluídas no valor dos serviços de cabelo.</p>
+<details><summary>Reflexos<span class="n">8 itens</span></summary><ul><li><span>Reflexo Contorno</span><span>R$ 350</span></li><li><span>Reflexo Topo e Contorno</span><span>R$ 400</span></li><li><span>Reflexo Morena Iluminada</span><span>R$ 450</span></li><li><span>Reflexo Loiro</span><span>R$ 500</span></li><li><span>Reflexo Total Loiro</span><span>R$ 550</span></li><li><span>Plex</span><span>R$ 60</span></li><li><span>Tonalização</span><span>R$ 150</span></li><li><span>Apagado de Raiz</span><span>R$ 150</span></li></ul></details>
+<details><summary>Colorações<span class="n">8 itens</span></summary><ul><li><span>Coloração Raiz</span><span>R$ 200</span></li><li><span>Aplicação de Coloração Raiz</span><span>R$ 120</span></li><li><span>Coloração Global</span><span>R$ 300</span></li><li><span>Aplicação de Coloração Global</span><span>R$ 200</span></li><li><span>Coloração Ruiva</span><span>R$ 450</span></li><li><span>Tonalização</span><span>R$ 180</span></li><li><span>Correção de Cor</span><span>R$ 350</span></li><li><span>Limpeza de Cor</span><span>R$ 250</span></li></ul></details>
+<details><summary>Corte<span class="n">1 item</span></summary><ul><li><span>Corte</span><span>R$ 120</span></li></ul></details>
+<details><summary>Tratamentos<span class="n">4 itens</span></summary><ul><li><span>Hidratação</span><span>R$ 130</span></li><li><span>Nutrição</span><span>R$ 150</span></li><li><span>Reconstrução</span><span>R$ 180</span></li><li><span>Detox</span><span>R$ 120</span></li></ul></details>
+<details><summary>Finalizações<span class="n">8 itens</span></summary><ul><li><span>Escova</span><span>R$ 75</span></li><li><span>Escova Modelada</span><span>R$ 100</span></li><li><span>Prancha</span><span>R$ 90</span></li><li><span>Ondas</span><span>R$ 90</span></li><li><span>Escova (Mega Hair)</span><span>R$ 100</span></li><li><span>Escova Modelada (Mega Hair)</span><span>R$ 120</span></li><li><span>Prancha (Mega Hair)</span><span>R$ 130</span></li><li><span>Ondas (Mega Hair)</span><span>R$ 130</span></li></ul></details>
+<details><summary>Alisamentos<span class="n">6 itens</span></summary><ul><li><span>Progressiva Raiz</span><span>R$ 150</span></li><li><span>Progressiva Aplicação Total</span><span>R$ 250</span></li><li><span>Progressiva Orgânica Raiz</span><span>R$ 250</span></li><li><span>Progressiva Orgânica Aplicação Total</span><span>R$ 300</span></li><li><span>Botox Raiz</span><span>R$ 190</span></li><li><span>Botox Aplicação Total</span><span>R$ 270</span></li></ul></details>
+<details><summary>Sobrancelhas<span class="n">3 itens</span></summary><ul><li><span>Limpeza de Sobrancelhas</span><span>R$ 45</span></li><li><span>Design de Sobrancelhas</span><span>R$ 55</span></li><li><span>Henna nas Sobrancelhas</span><span>R$ 70</span></li></ul></details>
+<details><summary>Maquiagem e penteado<span class="n">2 itens</span></summary><ul><li><span>Maquiagem</span><span>R$ 250</span></li><li><span>Penteado</span><span>R$ 250</span></li></ul></details>
+<details><summary>Depilação<span class="n">15 itens</span></summary><ul><li><span>Buço</span><span>R$ 50</span></li><li><span>Axilas</span><span>R$ 50</span></li><li><span>Antebraço</span><span>R$ 60</span></li><li><span>Braços</span><span>R$ 60</span></li><li><span>Seios</span><span>R$ 60</span></li><li><span>Costas</span><span>R$ 110</span></li><li><span>Peitoral</span><span>R$ 110</span></li><li><span>Nariz</span><span>R$ 50</span></li><li><span>Orelha</span><span>R$ 50</span></li><li><span>Meia Perna</span><span>R$ 60</span></li><li><span>Perna Inteira</span><span>R$ 110</span></li><li><span>Íntima</span><span>R$ 90</span></li><li><span>Rosto</span><span>R$ 60</span></li><li><span>Virilha Completa</span><span>R$ 110</span></li><li><span>Virilha Cavada</span><span>R$ 90</span></li></ul></details>
+    <p class="obs">Valores de referência. Para reflexos, coloração e correção, o valor final é confirmado na avaliação do cabelo.</p>
+  </div>
+</section>
+
+<section id="equipe" aria-labelledby="t-eq">
+  <p class="kicker">Quem faz</p>
+  <h2 id="t-eq">Equipe</h2>
+  <div class="grid eq">
+    <div class="card"><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt</a></p></div>
+    <div class="card"><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair</a></p></div>
   </div>
 </section>
 
@@ -109,18 +150,29 @@ footer a{color:var(--gold-l)}
   <h2 id="t-ag">Monte o seu agendamento</h2>
   <form class="ag" id="ag" onsubmit="return false">
     <fieldset><legend>1. O que você quer fazer?</legend>
-      <label><input type="checkbox" name="s" value="Loiro e mechas"> Loiro e mechas</label>
-      <label><input type="checkbox" name="s" value="Morena iluminada"> Morena iluminada</label>
+      <label><input type="checkbox" name="s" value="Reflexo ou mechas"> Reflexo ou mechas</label>
+      <label><input type="checkbox" name="s" value="Coloração"> Coloração</label>
+      <label><input type="checkbox" name="s" value="Correção de cor"> Correção de cor</label>
       <label><input type="checkbox" name="s" value="Corte"> Corte</label>
-      <label><input type="checkbox" name="s" value="Escova e babyliss"> Escova e babyliss</label>
+      <label><input type="checkbox" name="s" value="Tratamento"> Tratamento</label>
+      <label><input type="checkbox" name="s" value="Escova ou finalização"> Escova ou finalização</label>
+      <label><input type="checkbox" name="s" value="Alisamento"> Alisamento</label>
+      <label><input type="checkbox" name="s" value="Sobrancelhas"> Sobrancelhas</label>
+      <label><input type="checkbox" name="s" value="Maquiagem ou penteado"> Maquiagem ou penteado</label>
+      <label><input type="checkbox" name="s" value="Depilação"> Depilação</label>
     </fieldset>
-    <fieldset><legend>2. Melhor período</legend>
+    <fieldset><legend>2. Com quem?</legend>
+      <label><input type="radio" name="p" value="Vine"> Vine</label>
+      <label><input type="radio" name="p" value="Jacqueline"> Jacqueline</label>
+      <label><input type="radio" name="p" value="" checked> Quem estiver disponível</label>
+    </fieldset>
+    <fieldset><legend>3. Melhor período</legend>
       <label><input type="radio" name="t" value="manhã"> Manhã</label>
       <label><input type="radio" name="t" value="tarde"> Tarde</label>
       <label><input type="radio" name="t" value="noite"> Noite</label>
       <label><input type="radio" name="t" value="" checked> Tanto faz</label>
     </fieldset>
-    <fieldset><legend>3. Seu cabelo hoje</legend>
+    <fieldset><legend>4. Seu cabelo hoje</legend>
       <label><input type="radio" name="c" value="natural, nunca pintei"> Natural</label>
       <label><input type="radio" name="c" value="já tem química ou tintura"> Já tem química</label>
       <label><input type="radio" name="c" value="" checked> Não sei</label>
@@ -150,9 +202,10 @@ footer a{color:var(--gold-l)}
 <script>
 (function(){var f=document.getElementById('ag');if(!f)return;var go=document.getElementById('go'),out=document.getElementById('msg');
 function lista(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1]}
-function upd(){var s=[].map.call(f.querySelectorAll('input[name=s]:checked'),function(i){return i.value});var t=f.querySelector('input[name=t]:checked').value;var c=f.querySelector('input[name=c]:checked').value;
+function upd(){var s=[].map.call(f.querySelectorAll('input[name=s]:checked'),function(i){return i.value});var t=f.querySelector('input[name=t]:checked').value;var c=f.querySelector('input[name=c]:checked').value;var pr=f.querySelector('input[name=p]:checked').value;
 var txt='Oi! Vim pelo site e quero agendar no Loireê.\n\n';
 txt+='Serviço: '+(s.length?lista(s):'ainda vou escolher, pode me ajudar?')+'\n';
+if(pr)txt+='Profissional: '+pr+'\n';
 if(t)txt+='Melhor período: '+t+'\n';
 if(c)txt+='Meu cabelo: '+c+'\n';
 txt+='\nPosso mandar uma foto do meu cabelo para vocês avaliarem. Quais horários e valores vocês têm?';
