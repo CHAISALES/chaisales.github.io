@@ -90,9 +90,9 @@ sup a{color:var(--gold);text-decoration:none;font-weight:500;padding:0 2px}
 .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--dark);color:var(--gold-l);padding:12px 18px;border-radius:10px;text-decoration:none}
 .skip:focus{top:12px}
 .nav{display:flex;align-items:center;gap:4px}
-.nav a:not(.btn){text-decoration:none;padding:12px 12px;border-radius:999px;font-size:.95rem;color:var(--ink)}
+.nav a:not(.btn):not(.spbtn){text-decoration:none;padding:12px 12px;border-radius:999px;font-size:.95rem;color:var(--ink)}
 .nav a:not(.btn):hover{background:#e9dec6}
-@media (max-width:820px){.nav a:not(.btn){display:none}}
+@media (max-width:820px){.nav a:not(.btn):not(.spbtn){display:none}}
 .ig a,.more a,footer a{display:inline-block;padding:12px 6px}
 sup a{display:inline-block;min-width:24px;min-height:24px;text-align:center;line-height:24px}
 .fontes li{padding:3px 0}
@@ -143,6 +143,17 @@ body.com-ck .barra{display:none!important}
 .spot-k{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#1ed760}
 .spot-h{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;color:#f3ead7}
 .spot-a{color:#d6c490;flex:0 0 auto}
+.spbtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;margin-right:6px}
+.spbtn:hover{background:#e9dec6}
+.som{position:fixed;left:14px;bottom:14px;z-index:55;display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:min(340px,calc(100vw - 28px))}
+.som-player{width:min(340px,calc(100vw - 28px));border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(60,45,15,.25)}
+.som-player[hidden]{display:none}
+.som-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px 0 14px;border-radius:999px;border:1px solid #d9d0bd;background:linear-gradient(135deg,#e7e1d4 0%,#f7f3ea 40%,#fffdf8 55%,#ece6d9 100%);color:var(--ink);font:500 .92rem "Jost",sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(60,45,15,.18)}
+.som-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.som-btn .on{display:none}.som-btn.ligado .on{display:block}.som-btn.ligado .off{display:none}
+.som-btn.ligado .som-dica{display:none}
+@media (max-width:820px){.som{bottom:92px}.som-dica{display:none}.som-btn{width:48px;padding:0;justify-content:center}}
+body.com-ck .som{display:none}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -179,6 +190,7 @@ footer a{color:var(--gold)}
   <a class="logo" href="#topo"><img src="fotos/logo-ouro.png" alt="Loireê, início" width="52" height="52"></a>
   <nav class="nav" aria-label="Seções do site">
     <a href="#equipe">Equipe</a><a href="#precos">Valores</a><a href="#como">Como funciona</a><a href="#resultados">Resultados</a><a href="#perguntas">Dúvidas</a><a href="#local">Endereço</a>
+    <a class="spbtn" href="https://open.spotify.com/playlist/4onKFMLocxm0P4RWG4C0V2" target="_blank" rel="noopener" aria-label="Playlist do Loireê no Spotify (abre em nova aba)"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><path d="M6.2 9.3c3.9-1.2 8.3-.8 11.6 1.1M6.8 12.5c3.2-.9 6.6-.5 9.4 1M7.4 15.4c2.4-.6 4.9-.3 7 .8" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg></a>
     <a class="btn sm" href="#agendar">Agendar</a>
   </nav>
 </header>
@@ -392,6 +404,24 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.targ
 function u(){b.hidden=vh||va}
 new IntersectionObserver(function(e){vh=e[0].isIntersecting;u()}).observe(h);
 new IntersectionObserver(function(e){va=e[0].isIntersecting;u()},{threshold:.15}).observe(a);})();
+</script>
+<div class="som" id="som">
+  <div class="som-player" id="som-player" hidden></div>
+  <button type="button" class="som-btn" id="som-btn" aria-pressed="false" aria-label="Ouvir música do Loireê">
+    <svg class="on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+    <svg class="off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg>
+    <span class="som-dica">Ouvir música</span>
+  </button>
+</div>
+<script>
+(function(){var URI='spotify:playlist:4onKFMLocxm0P4RWG4C0V2',b=document.getElementById('som-btn'),box=document.getElementById('som-player'),ctl=null,on=false,loading=false;
+function set(v){on=v;b.setAttribute('aria-pressed',v?'true':'false');b.setAttribute('aria-label',v?'Desligar a música do Loireê':'Ouvir música do Loireê');b.classList.toggle('ligado',v)}
+function start(){if(ctl){box.hidden=false;try{ctl.resume?ctl.resume():ctl.togglePlay()}catch(e){};set(true);return}
+if(loading)return;loading=true;box.hidden=false;var el=document.createElement('div');box.appendChild(el);
+window.onSpotifyIframeApiReady=function(API){API.createController(el,{uri:URI,width:'100%',height:80},function(c){ctl=c;c.addListener('ready',function(){try{c.play()}catch(e){}});set(true)})};
+var sc=document.createElement('script');sc.src='https://open.spotify.com/embed/iframe-api/v1';sc.async=true;document.body.appendChild(sc)}
+function stop(){if(ctl){try{ctl.pause()}catch(e){}};box.hidden=true;set(false)}
+b.addEventListener('click',function(){on?stop():start()})})();
 </script>
 <div class="ck" id="ck" role="region" aria-label="Aviso de cookies" hidden>
   <p>Este site usa apenas o armazenamento necessário para funcionar. Não usamos cookies de propaganda nem de rastreamento. <a href="privacidade.html">Saiba mais</a></p>
