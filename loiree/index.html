@@ -107,9 +107,11 @@ address{font-style:normal}
 .ck[hidden]{display:none}
 .ck p{margin:0;color:var(--muted)}
 .ck a{color:var(--gold)}
-.ck .btn{min-height:44px;padding:0 20px;flex:0 0 auto}
+.ck .btn{min-height:44px;padding:0 18px;flex:0 0 auto}
+.ck-b{display:flex;gap:8px;flex-wrap:wrap}
+.ck .ck-sem{background:transparent;box-shadow:none;border:1px solid var(--line);color:var(--ink)}
 body.com-ck .barra{display:none!important}
-@media (max-width:520px){.ck{flex-direction:column;align-items:stretch;text-align:left}}
+@media (max-width:620px){.ck{flex-direction:column;align-items:stretch;text-align:left}.ck-b .btn{flex:1}}
 .eq1{max-width:520px;margin:0 auto}
 .eq1 .foto{width:150px;height:150px}
 .bio{text-align:center;line-height:1.7}
@@ -413,23 +415,38 @@ new IntersectionObserver(function(e){va=e[0].isIntersecting;u()},{threshold:.15}
     <span class="som-dica">Ouvir música</span>
   </button>
 </div>
-<script>
-(function(){var URI='spotify:playlist:4onKFMLocxm0P4RWG4C0V2',b=document.getElementById('som-btn'),box=document.getElementById('som-player'),ctl=null,on=false,loading=false;
-function set(v){on=v;b.setAttribute('aria-pressed',v?'true':'false');b.setAttribute('aria-label',v?'Desligar a música do Loireê':'Ouvir música do Loireê');b.classList.toggle('ligado',v)}
-function start(){if(ctl){box.hidden=false;try{ctl.resume?ctl.resume():ctl.togglePlay()}catch(e){};set(true);return}
-if(loading)return;loading=true;box.hidden=false;var el=document.createElement('div');box.appendChild(el);
-window.onSpotifyIframeApiReady=function(API){API.createController(el,{uri:URI,width:'100%',height:80},function(c){ctl=c;c.addListener('ready',function(){try{c.play()}catch(e){}});set(true)})};
-var sc=document.createElement('script');sc.src='https://open.spotify.com/embed/iframe-api/v1';sc.async=true;document.body.appendChild(sc)}
-function stop(){if(ctl){try{ctl.pause()}catch(e){}};box.hidden=true;set(false)}
-b.addEventListener('click',function(){on?stop():start()})})();
-</script>
-<div class="ck" id="ck" role="region" aria-label="Aviso de cookies" hidden>
-  <p>Este site usa apenas o armazenamento necessário para funcionar. Não usamos cookies de propaganda nem de rastreamento. <a href="privacidade.html">Saiba mais</a></p>
-  <button type="button" class="btn" id="ck-ok">Entendi</button>
+<div class="ck" id="ck" role="region" aria-label="Aviso de cookies e música" hidden>
+  <p>O Loireê tem trilha sonora: a nossa playlist toca pelo Spotify, que usa cookies próprios. Fora isso, o site não usa cookies de propaganda nem de rastreamento. <a href="privacidade.html">Saiba mais</a></p>
+  <div class="ck-b">
+    <button type="button" class="btn" id="ck-musica">Com música</button>
+    <button type="button" class="btn ck-sem" id="ck-sem">Sem música</button>
+  </div>
 </div>
 <script>
-(function(){var k='loiree-aviso-cookies',c=document.getElementById('ck');try{if(localStorage.getItem(k))return}catch(e){}
-c.hidden=false;document.body.classList.add('com-ck');document.getElementById('ck-ok').addEventListener('click',function(){try{localStorage.setItem(k,String(Date.now()))}catch(e){}c.hidden=true;document.body.classList.remove('com-ck')})})();
+(function(){
+var K='loiree-musica',PL='spotify:playlist:4onKFMLocxm0P4RWG4C0V2',b=document.getElementById('som-btn'),box=document.getElementById('som-player'),c=document.getElementById('ck');
+var ctl=null,on=false,quer=false,pronto=false,api=false;
+function pref(){try{return localStorage.getItem(K)}catch(e){return null}}
+function salva(v){try{localStorage.setItem(K,v)}catch(e){}}
+function marca(v){on=v;b.setAttribute('aria-pressed',v?'true':'false');b.setAttribute('aria-label',v?'Desligar a música do Loireê':'Ouvir música do Loireê');b.classList.toggle('ligado',v);box.hidden=!v}
+function toca(){quer=true;marca(true);if(!ctl){carrega();return}try{ctl.play()}catch(e){try{ctl.resume()}catch(_){}}}
+function para(){quer=false;marca(false);if(ctl){try{ctl.pause()}catch(e){}}}
+function carrega(){if(api)return;api=true;var el=document.createElement('div');box.appendChild(el);
+window.onSpotifyIframeApiReady=function(API){API.createController(el,{uri:PL,width:'100%',height:80},function(cc){ctl=cc;cc.addListener('ready',function(){pronto=true;if(quer){try{cc.play()}catch(e){}}})})};
+var sc=document.createElement('script');sc.src='https://open.spotify.com/embed/iframe-api/v1';sc.async=true;document.body.appendChild(sc)}
+b.addEventListener('click',function(){if(on){para();salva('nao')}else{toca();salva('sim')}});
+var p=pref();
+if(p===null){c.hidden=false;document.body.classList.add('com-ck');
+ function fecha(){c.hidden=true;document.body.classList.remove('com-ck')}
+ document.getElementById('ck-musica').addEventListener('click',function(){salva('sim');fecha();toca()});
+ document.getElementById('ck-sem').addEventListener('click',function(){salva('nao');fecha()});
+}else if(p==='sim'){
+ carrega();quer=true;
+ var primeiro=function(e){if(e.target.closest&&e.target.closest('#som-btn'))return;document.removeEventListener('pointerdown',primeiro,true);document.removeEventListener('keydown',primeiro,true);if(quer)toca()};
+ document.addEventListener('pointerdown',primeiro,true);document.addEventListener('keydown',primeiro,true);
+ marca(true);
+}
+})();
 </script>
 <script>
 (function(){var f=document.getElementById('vp');if(!f)return;var go=document.getElementById('vp-go');
