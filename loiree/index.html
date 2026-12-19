@@ -7,6 +7,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://vlibras.gov.br https://*.vlibras.gov.br; font-src 'self' data: https://fonts.gstatic.com https://vlibras.gov.br https://*.vlibras.gov.br; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br; media-src 'self' blob: https://*.vlibras.gov.br; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br; worker-src 'self' blob:; frame-src https://vlibras.gov.br https://*.vlibras.gov.br; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <title>Loireê · Salão de Beleza · Butantã, São Paulo</title>
 <meta name="description" content="Loireê, salão de beleza no Butantã (SP): loiros, reflexos, coloração, correção de cor, corte, tratamentos, sobrancelhas e depilação. Qualidade e preços acessíveis. Agende pelo WhatsApp.">
+<meta property="og:title" content="Loireê · Salão de Beleza no Butantã">
+<meta property="og:description" content="Especialista em loiros, mechas e correção de cor. Veja valores, profissionais e agende pelo WhatsApp.">
+<meta property="og:image" content="https://corujacriativatech.com.br/loiree/fotos/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4eee2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23111'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23d6bd7f' font-family='Georgia,serif'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +25,7 @@ a{color:inherit}
 .w{width:min(1040px,100% - 40px);margin-inline:auto}
 .top{background:linear-gradient(180deg,#ece2cc 0%,#f4eee2 100%);color:var(--ink);border-bottom:1px solid var(--line)}
 header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{text-decoration:none;display:inline-flex}.logo img{width:52px;height:52px;display:block}
+.logo{text-decoration:none;display:inline-flex;min-width:52px;min-height:52px}.logo img{width:52px;height:52px;display:block}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--gold-l);color:#111;text-decoration:none;font-weight:500;letter-spacing:.02em;border:0;font:inherit;font-weight:500;cursor:pointer}
 .btn:hover{filter:brightness(1.06)}
 .btn.sm{min-height:42px;padding:0 18px;font-size:.95rem}
@@ -77,6 +82,22 @@ sup a{color:var(--gold);text-decoration:none;font-weight:500;padding:0 2px}
 .fontes{max-width:720px;margin:28px auto 0;padding-left:1.2em;font-size:.82rem;color:var(--muted)}
 .fontes a{color:var(--muted)}
 .nota{font-size:.82rem;color:var(--muted);margin:14px 0 0;text-align:center}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--dark);color:var(--gold-l);padding:12px 18px;border-radius:10px;text-decoration:none}
+.skip:focus{top:12px}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a:not(.btn){text-decoration:none;padding:12px 12px;border-radius:999px;font-size:.95rem;color:var(--ink)}
+.nav a:not(.btn):hover{background:#e9dec6}
+@media (max-width:820px){.nav a:not(.btn){display:none}}
+.ig a,.more a,footer a{display:inline-block;padding:12px 6px}
+sup a{display:inline-block;min-width:24px;min-height:24px;text-align:center;line-height:24px}
+.fontes li{padding:3px 0}
+.fontes a{display:inline-block;padding:4px 0}
+address{font-style:normal}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;justify-content:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(244,238,226,.96);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(60,45,15,.12)}
+.barra[hidden]{display:none}
+.barra .btn{flex:1;max-width:240px;min-height:48px;padding:0 14px;white-space:nowrap}
+@media (min-width:821px){.barra{display:none!important}}
+@media (max-width:820px){body{padding-bottom:84px}}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -97,16 +118,20 @@ sup a{color:var(--gold);text-decoration:none;font-weight:500;padding:0 2px}
 footer{background:#ece2cc;color:var(--muted);border-top:1px solid var(--line);text-align:center;padding:36px 0 44px;font-size:.9rem}
 footer .logo{font-size:1.4rem;display:inline-block;margin-bottom:6px}
 footer a{color:var(--gold)}
-@media (max-width:520px){header .btn{display:none}}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#agendar">Pular para o agendamento</a>
 <div class="top">
 <div class="w">
 <header>
   <a class="logo" href="#topo"><img src="fotos/logo.png" alt="Loireê, início" width="52" height="52"></a>
-  <a class="btn sm" href="#agendar">Agendar</a>
+  <nav class="nav" aria-label="Seções do site">
+    <a href="#equipe">Equipe</a><a href="#precos">Valores</a><a href="#resultados">Resultados</a><a href="#local">Endereço</a>
+    <a class="btn sm" href="#agendar">Agendar</a>
+  </nav>
 </header>
 <section class="hero" id="topo" aria-label="Apresentação">
   <h1 class="vh">Loireê, salão de beleza no Butantã</h1>
@@ -122,12 +147,12 @@ footer a{color:var(--gold)}
   <p class="kicker">Quem faz</p>
   <h2 id="t-eq">Nossos profissionais</h2>
   <div class="grid eq">
-    <div class="card pro"><img class="foto" src="fotos/vine.jpg" alt="Vine Bittencourt" width="240" height="240"><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><a class="btn" href="https://wa.me/5511918586600?text=Oi%2C%20Vine%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com o Vine</a><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt</a></p></div>
-    <div class="card pro"><img class="foto" src="fotos/jacqueline.jpg" alt="Jacqueline Carla" width="240" height="240"><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><a class="btn" href="https://wa.me/5511982283487?text=Oi%2C%20Jacqueline%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com a Jacqueline</a><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair</a></p></div>
+    <div class="card pro"><img class="foto" src="fotos/vine.jpg" alt="Vine Bittencourt" width="240" height="240"><h3>Vine Bittencourt</h3><p class="role">Sócio · Cabeleireiro</p><p>Especialista em mechas e correção de cor. Loiras, iluminadas e ruivas.</p><a class="btn" href="https://wa.me/5511918586600?text=Oi%2C%20Vine%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com o Vine<span class="vh"> (abre em nova aba)</span></a><p class="ig"><a href="https://www.instagram.com/vinebittencourt/" target="_blank" rel="noopener">@vinebittencourt<span class="vh"> (abre em nova aba)</span></a></p></div>
+    <div class="card pro"><img class="foto" src="fotos/jacqueline.jpg" alt="Jacqueline Carla" width="240" height="240"><h3>Jacqueline Carla</h3><p class="role">Cabeleireira</p><p>Realce sua essência, transforme sua beleza.</p><a class="btn" href="https://wa.me/5511982283487?text=Oi%2C%20Jacqueline%21%20Vim%20pelo%20site%20do%20Loire%C3%AA%20e%20quero%20agendar%20com%20voc%C3%AA." target="_blank" rel="noopener">Agendar com a Jacqueline<span class="vh"> (abre em nova aba)</span></a><p class="ig"><a href="https://www.instagram.com/jac_carla.hair/" target="_blank" rel="noopener">@jac_carla.hair<span class="vh"> (abre em nova aba)</span></a></p></div>
   </div>
   <div class="oficial">
     <p>Prefere falar com o salão?</p>
-    <a class="btn dk" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">WhatsApp oficial do Loireê</a>
+    <a class="btn dk" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">WhatsApp oficial do Loireê<span class="vh"> (abre em nova aba)</span></a>
     <p class="num">(11) 91858-6600</p>
   </div>
 </section>
@@ -175,7 +200,7 @@ footer a{color:var(--gold)}
     <img src="fotos/loiro-1.jpg" alt="Cliente com loiro platinado nas pontas e raiz esfumada" width="720" height="900" loading="lazy">
     <img src="fotos/mechas-1.jpg" alt="Mechas douradas em cabelo longo ondulado, de perto" width="720" height="900" loading="lazy">
   </div>
-  <p class="center more"><a href="https://www.instagram.com/loireebutanta/" target="_blank" rel="noopener">Ver mais no Instagram</a></p>
+  <p class="center more"><a href="https://www.instagram.com/loireebutanta/" target="_blank" rel="noopener">Ver mais no Instagram<span class="vh"> (abre em nova aba)</span></a></p>
 </section>
 
 <section id="autocuidado" aria-labelledby="t-auto">
@@ -188,9 +213,9 @@ footer a{color:var(--gold)}
     <div class="card"><h3>Autocuidado não é luxo</h3><p>Para médicos da Cleveland Clinic, autocuidado é reconhecer e atender as próprias necessidades, algo que muitas mulheres deixam para depois<sup><a href="#f3" aria-label="fonte 3">3</a></sup>.</p></div>
   </div>
   <ol class="fontes">
-    <li id="f1">Cleveland Clinic, <a href="https://health.clevelandclinic.org/try-these-small-powerful-ways-to-celebrate-you/" target="_blank" rel="noopener">Small, powerful ways to celebrate you</a>.</li>
-    <li id="f2">Yogo, M. et al. (1990). <a href="https://www.jstage.jst.go.jp/article/jahp/3/1/3_28/_article" target="_blank" rel="noopener">Effects of use of cosmetics on women’s psychological well-being</a>. Japanese Journal of Health Psychology, 3(1).</li>
-    <li id="f3">Cleveland Clinic, <a href="https://health.clevelandclinic.org/why-self-care-isnt-selfish-advice-for-women" target="_blank" rel="noopener">Self-care isn’t selfish</a>.</li>
+    <li id="f1">Cleveland Clinic, <a href="https://health.clevelandclinic.org/try-these-small-powerful-ways-to-celebrate-you/" target="_blank" rel="noopener">Small, powerful ways to celebrate you<span class="vh"> (abre em nova aba)</span></a>.</li>
+    <li id="f2">Yogo, M. et al. (1990). <a href="https://www.jstage.jst.go.jp/article/jahp/3/1/3_28/_article" target="_blank" rel="noopener">Effects of use of cosmetics on women’s psychological well-being<span class="vh"> (abre em nova aba)</span></a>. Japanese Journal of Health Psychology, 3(1).</li>
+    <li id="f3">Cleveland Clinic, <a href="https://health.clevelandclinic.org/why-self-care-isnt-selfish-advice-for-women" target="_blank" rel="noopener">Self-care isn’t selfish<span class="vh"> (abre em nova aba)</span></a>.</li>
   </ol>
   <p class="nota">Os serviços são estéticos e não substituem acompanhamento médico ou psicológico.</p>
 </section>
@@ -228,7 +253,7 @@ footer a{color:var(--gold)}
       <label><input type="radio" name="c" value="" checked> Não sei</label>
     </fieldset>
     <div class="prev"><p class="prev-t">Sua mensagem vai assim:</p><p id="msg" aria-live="polite"></p></div>
-    <a class="btn dk" id="go" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+    <a class="btn dk" id="go" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">Enviar pelo WhatsApp<span class="vh"> (abre em nova aba)</span></a>
   </form>
 </section>
 
@@ -236,10 +261,10 @@ footer a{color:var(--gold)}
   <p class="kicker">Onde estamos</p>
   <h2 id="t-loc">Venha nos visitar</h2>
   <div class="local">
-    <p class="end">Av. Rio Pequeno, 506</p>
-    <p>Butantã · São Paulo, SP</p>
+    <address><p class="end">Av. Rio Pequeno, 506</p>
+    <p>Butantã · São Paulo, SP</p></address>
     <p>WhatsApp: (11) 91858-6600</p>
-    <a class="btn dk" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Rio%20Pequeno%2C%20506%2C%20S%C3%A3o%20Paulo%20SP" target="_blank" rel="noopener">Abrir no mapa</a>
+    <a class="btn dk" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Rio%20Pequeno%2C%20506%2C%20S%C3%A3o%20Paulo%20SP" target="_blank" rel="noopener">Abrir no mapa<span class="vh"> (abre em nova aba)</span></a>
   </div>
 </section>
 </main>
@@ -247,7 +272,7 @@ footer a{color:var(--gold)}
 <footer>
   <img src="fotos/logo.png" alt="Loireê" width="72" height="72" style="display:block;margin:0 auto 8px">
   <p>Sua Beleza · Seu Poder</p>
-  <p><a href="https://www.instagram.com/loireebutanta/" target="_blank" rel="noopener">@loireebutanta</a></p>
+  <p><a href="https://www.instagram.com/loireebutanta/" target="_blank" rel="noopener">@loireebutanta<span class="vh"> (abre em nova aba)</span></a></p>
 </footer>
 <script>
 (function(){var f=document.getElementById('ag');if(!f)return;var go=document.getElementById('go'),out=document.getElementById('msg');
@@ -265,6 +290,16 @@ f.addEventListener('change',upd);upd()})();
 <script>
 (function(){var v=document.querySelectorAll('.vids video');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();p&&p.catch(function(){})}else x.pause()})},{threshold:.5});v.forEach(function(x){io.observe(x)})})();
+</script>
+<nav class="barra" id="barra" aria-label="Agendamento rápido" hidden>
+  <a class="btn" href="#agendar">Agendar</a>
+  <a class="btn dk" href="https://wa.me/5511918586600?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Loire%C3%AA." target="_blank" rel="noopener">WhatsApp<span class="vh"> do salão (abre em nova aba)</span></a>
+</nav>
+<script>
+(function(){var b=document.getElementById('barra'),h=document.querySelector('.hero'),a=document.getElementById('agendar');if(!b||!('IntersectionObserver' in window))return;var vh=true,va=false;
+function u(){b.hidden=vh||va}
+new IntersectionObserver(function(e){vh=e[0].isIntersecting;u()}).observe(h);
+new IntersectionObserver(function(e){va=e[0].isIntersecting;u()},{threshold:.15}).observe(a);})();
 </script>
 <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
 <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
