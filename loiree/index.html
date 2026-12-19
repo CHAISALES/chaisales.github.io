@@ -156,6 +156,17 @@ body.com-ck .barra{display:none!important}
 .som-btn.ligado .som-dica{display:none}
 @media (max-width:820px){.som{bottom:92px}.som-dica{display:none}.som-btn{width:48px;padding:0;justify-content:center}}
 body.com-ck .som{display:none}
+.som-row{display:flex;gap:8px;align-items:center}
+.som-ver{display:inline-flex;align-items:center;gap:8px;min-height:48px;min-width:48px;padding:0 14px;border-radius:999px;border:1px solid #111;background:#111;color:#d6c490;cursor:pointer;box-shadow:0 6px 18px rgba(60,45,15,.18)}
+.som-ver[hidden]{display:none}
+.som-ver:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.som-ver .seta{transition:transform .2s}.som-ver.fechado .seta{transform:rotate(180deg)}
+.eq{display:inline-flex;align-items:flex-end;gap:2px;height:16px}
+.eq i{width:3px;background:#1ed760;border-radius:2px;height:6px;animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:5px}50%{height:16px}}
+@media (prefers-reduced-motion:reduce){.eq i{animation:none;height:10px}}
+.som-player.mini{position:fixed;left:-9999px;bottom:0;width:300px;height:80px;opacity:0;pointer-events:none}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -407,14 +418,20 @@ function u(){b.hidden=vh||va}
 new IntersectionObserver(function(e){vh=e[0].isIntersecting;u()}).observe(h);
 new IntersectionObserver(function(e){va=e[0].isIntersecting;u()},{threshold:.15}).observe(a);})();
 </script>
-<div class="som" id="som">
+<aside class="som" id="som" aria-label="Música do Loireê">
   <div class="som-player" id="som-player" hidden></div>
+  <div class="som-row">
+  <button type="button" class="som-ver" id="som-ver" aria-expanded="true" aria-controls="som-player" aria-label="Esconder o player" hidden>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    <svg class="seta" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </button>
   <button type="button" class="som-btn" id="som-btn" aria-pressed="false" aria-label="Ouvir música do Loireê">
     <svg class="on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
     <svg class="off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg>
     <span class="som-dica">Ouvir música</span>
   </button>
-</div>
+  </div>
+</aside>
 <div class="ck" id="ck" role="region" aria-label="Aviso de cookies e música" hidden>
   <p>O Loireê tem trilha sonora: a nossa playlist toca pelo Spotify, que usa cookies próprios. Fora isso, o site não usa cookies de propaganda nem de rastreamento. <a href="privacidade.html">Saiba mais</a></p>
   <div class="ck-b">
@@ -428,7 +445,10 @@ var K='loiree-musica',PL='spotify:playlist:4onKFMLocxm0P4RWG4C0V2',b=document.ge
 var ctl=null,on=false,quer=false,pronto=false,api=false;
 function pref(){try{return localStorage.getItem(K)}catch(e){return null}}
 function salva(v){try{localStorage.setItem(K,v)}catch(e){}}
-function marca(v){on=v;b.setAttribute('aria-pressed',v?'true':'false');b.setAttribute('aria-label',v?'Desligar a música do Loireê':'Ouvir música do Loireê');b.classList.toggle('ligado',v);box.hidden=!v}
+var ver=document.getElementById('som-ver'),aberto=true;
+function mostra(v){aberto=v;box.classList.toggle('mini',!v);ver.setAttribute('aria-expanded',v?'true':'false');ver.setAttribute('aria-label',v?'Esconder o player (a música continua)':'Mostrar o player');ver.classList.toggle('fechado',!v)}
+ver.addEventListener('click',function(){mostra(!aberto)});
+function marca(v){on=v;b.setAttribute('aria-pressed',v?'true':'false');b.setAttribute('aria-label',v?'Desligar a música do Loireê':'Ouvir música do Loireê');b.classList.toggle('ligado',v);box.hidden=!v;ver.hidden=!v;if(v)mostra(true)}
 function toca(){quer=true;marca(true);if(!ctl){carrega();return}try{ctl.play()}catch(e){try{ctl.resume()}catch(_){}}}
 function para(){quer=false;marca(false);if(ctl){try{ctl.pause()}catch(e){}}}
 function carrega(){if(api)return;api=true;var el=document.createElement('div');box.appendChild(el);
