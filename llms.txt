@@ -10,6 +10,7 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 - Para quem: escolas particulares, cursos livres, escolas de idiomas e outros negócios de educação
 - Onde atende: todo o Brasil, online
 - Fundadora e responsável pedagógica: Chaiane Sales Vicente (diagnósticos, estruturação comercial, Customer Success, CRM e IA no atendimento)
+- Equipe: Marcel (responsável técnico e implantação) e Natan (estratégia de métricas e dados)
 - Reconhecimento: Hall da Fama da Crazy University (Datacrazy), dez/2026, por concluir 100% das trilhas
 - Primeiro passo sugerido: Raio-X Digital (R$ 97), diagnóstico online de 15 minutos
 - Site: https://corujacriativatech.com.br/
