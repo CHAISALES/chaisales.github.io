@@ -114,6 +114,11 @@ body.com-ck .barra{display:none!important}
 .bio{text-align:center;line-height:1.7}
 .esp{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .esp li{border:1px solid var(--line);background:#f6efe0;border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--ink)}
+.passos{list-style:none;padding:0;margin:0 auto;max-width:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:center}
+.passos .num{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold-l);display:grid;place-items:center;margin:0 auto 14px;font-family:"Jost",sans-serif;font-size:1.2rem;font-weight:500;color:var(--gold)}
+.passos h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;font-weight:600;margin:0 0 .3em}
+.passos p{margin:0;color:var(--muted);font-size:.98rem}
+@media (max-width:720px){.passos{grid-template-columns:1fr;gap:30px;max-width:420px}}
 .center{text-align:center}
 .more{margin-top:22px}
 .more a{color:var(--gold)}
@@ -147,7 +152,7 @@ footer a{color:var(--gold)}
 <header>
   <a class="logo" href="#topo"><img src="fotos/logo.png" alt="Loireê, início" width="52" height="52"></a>
   <nav class="nav" aria-label="Seções do site">
-    <a href="#equipe">Equipe</a><a href="#precos">Valores</a><a href="#resultados">Resultados</a><a href="#local">Endereço</a>
+    <a href="#equipe">Equipe</a><a href="#precos">Valores</a><a href="#como">Como funciona</a><a href="#resultados">Resultados</a><a href="#local">Endereço</a>
     <a class="btn sm" href="#agendar">Agendar</a>
   </nav>
 </header>
@@ -200,6 +205,16 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
+
+<section id="como" aria-labelledby="t-como">
+  <p class="kicker">Passo a passo</p>
+  <h2 id="t-como">Como funciona o seu loiro</h2>
+  <ol class="passos">
+    <li><span class="num" aria-hidden="true">1</span><h3>Mande uma foto</h3><p>Pelo WhatsApp, mande uma foto do seu cabelo e conte o que você quer. Assim já entendemos o seu ponto de partida.</p></li>
+    <li><span class="num" aria-hidden="true">2</span><h3>Teste de mecha</h3><p>Antes de clarear, testamos uma mecha para ver como o seu cabelo responde e qual é o caminho mais seguro.</p></li>
+    <li><span class="num" aria-hidden="true">3</span><h3>O seu loiro</h3><p>Com o resultado do teste, fazemos o procedimento e finalizamos com escova ou babyliss, já incluídos no valor.</p></li>
+  </ol>
+</section>
 
 <section id="resultados" aria-labelledby="t-res">
   <p class="kicker">Resultados</p>
