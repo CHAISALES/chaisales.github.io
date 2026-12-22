@@ -14,7 +14,7 @@
 <link rel="preload" href="fontes/bitter-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fotos/por-do-sol.jpg" as="image" media="(min-width: 721px)">
-<link rel="preload" href="fotos/por-do-sol-720.jpg" as="image" media="(max-width: 720px)">
+<link rel="preload" href="fotos/por-do-sol-960.jpg" as="image" media="(max-width: 720px)">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Haras Nova Canaã · Passeios a cavalo em Aldeia">
@@ -232,6 +232,86 @@ footer summary{cursor:pointer;font-weight:700;color:var(--cream);min-height:44px
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* v2: mais curto + inclusão em destaque */
+section{padding:64px 0}
+:root{--pz:linear-gradient(90deg,#2f80ed 0 25%,#f2c94c 25% 50%,#eb5757 50% 75%,#27ae60 75%)}
+.selo-inc{display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:10px 16px;border-radius:14px;background:rgba(18,28,21,.82);border:2px solid transparent;background-clip:padding-box;position:relative;color:#fff;font-weight:700;font-size:.97rem;text-decoration:none;max-width:100%}
+.selo-inc{isolation:isolate}
+.peca{width:22px;height:22px;flex:none;border-radius:5px;background:conic-gradient(#2f80ed 0 25%,#f2c94c 0 50%,#eb5757 0 75%,#27ae60 0)}
+.provas{display:block;margin-top:18px}
+.nav-inc{color:#fff!important;position:relative}
+.nav-inc:after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:3px;border-radius:2px;background:var(--pz)}
+.inc-sec{background:#f6f0e4;color:var(--ink);position:relative;padding-top:72px}
+.inc-sec:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--pz)}
+.inc-sec .eyebrow{color:#1f5fb8}
+.inc-sec .lead{color:var(--ink-m)}
+.inc-sec h2{font-size:clamp(2rem,4.6vw,3rem)}
+.inc-cards{list-style:none;padding:0;margin:22px 0 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.inc-cards li{background:#fff;border-radius:14px;padding:16px;border-top:5px solid #2f80ed;display:flex;flex-direction:column;gap:4px;min-width:0}
+.inc-cards li:nth-child(2){border-top-color:#e0a800}
+.inc-cards li:nth-child(3){border-top-color:#27ae60}
+.inc-cards b{font-family:"Bitter",serif;font-size:1.08rem}
+.inc-cards span{color:var(--ink-m);font-size:.97rem;line-height:1.5}
+@media (max-width:620px){.inc-cards{grid-template-columns:1fr}}
+.btn-inc{background:#1f5fb8;color:#fff}
+.btn-inc:hover{background:#174a91}
+.inc-sec .logo-box{background:var(--bg)}
+.grade{margin-top:26px;grid-template-columns:repeat(3,1fr);gap:16px}
+.exp{text-decoration:none;color:var(--cream);transition:transform .25s,border-color .25s}
+.exp:hover{transform:translateY(-3px);border-color:var(--orange)}
+.exp img{aspect-ratio:16/9;height:auto}
+.exp .corpo{padding:14px 16px 16px;gap:4px}
+.exp .corpo b{font-family:"Bitter",serif;font-size:1.12rem}
+.exp .corpo span:last-child{color:var(--muted);font-size:.95rem}
+.exp .tag{align-self:flex-start;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(240,122,31,.14);color:#ffb37a;border:1px solid rgba(240,122,31,.35);margin-bottom:4px}
+.dica{display:none;font-size:.85rem;color:var(--muted);margin:8px 0 0}
+@media (max-width:900px){.grade{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(240px,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-right:-20px;padding-right:20px;scrollbar-width:thin}.exp{scroll-snap-align:start}.dica{display:block}}
+.agenda{margin-top:22px;gap:10px}
+.ev{padding:12px 14px}
+.av{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
+.av>*{min-width:0}
+.av .video{aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:#000}
+.av .video video{width:100%;height:100%;object-fit:cover}
+.depo{grid-template-columns:1fr 1fr;margin-top:18px;gap:12px}
+.depo blockquote{padding:16px 18px}
+.depo blockquote p{font-size:.98rem;margin-bottom:.5em}
+.lk-g{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:700;color:var(--orange-d)}
+@media (max-width:820px){.av{grid-template-columns:1fr;gap:26px}.av .video{max-width:260px;margin:0 auto;width:100%;order:2}.depo{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(230px,80%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.depo blockquote{scroll-snap-align:start}}
+.mini-passos{padding-left:1.3em;margin:14px 0 22px;color:var(--muted)}
+.mini-passos li{margin-bottom:.35em}
+.duv{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:start}
+.duv>*{min-width:0}
+.duv .faq{margin-top:10px}
+#local{background:#fff;border:1px solid #e2d8c4;border-radius:var(--r);padding:24px;scroll-margin-top:80px}
+#local h2{font-size:1.5rem}
+#local p{color:var(--ink-m)}
+#local .btn-ghost{border-color:var(--ink);color:var(--ink)}
+@media (max-width:820px){.duv{grid-template-columns:1fr;gap:28px}}
+
+@media (max-width:720px){
+ .hero{min-height:0;display:block}
+ .hero picture{position:relative;display:block;height:auto}
+ .hero picture img{position:relative;height:auto;aspect-ratio:16/10;object-position:40% 50%}
+ .hero:after{display:none}
+ .hero .wrap{padding-top:22px;padding-bottom:36px}
+ .hero h1,.hero .lead{text-shadow:none}
+ .hero .eyebrow{position:absolute;top:-52px;left:20px}
+}
+
+.selo-inc{border:3px solid transparent;background:linear-gradient(#121c15,#121c15) padding-box,var(--pz) border-box!important}
+.inc-sec .inc-cards{padding-left:0}
+@media (max-width:820px){.inc-sec .logo-box{display:none}}
+@media (max-width:640px){
+ .ev{grid-template-columns:62px 1fr auto;gap:12px}
+ .ev .btn{grid-column:auto;min-height:44px;padding:8px 14px;font-size:.92rem}
+ .ev .data b{font-size:1.5rem}.ev .data small{font-size:.68rem}
+ .ev p{font-size:.9rem}
+}
+@media (max-width:520px){
+ .ops{grid-template-columns:1fr 1fr}.op span{font-size:.9rem;padding:8px 10px}
+ .linha.duas{grid-template-columns:1fr 1fr}
+}
 </style>
 </head>
 <body>
@@ -241,8 +321,8 @@ footer summary{cursor:pointer;font-weight:700;color:var(--cream);min-height:44px
   <div class="wrap">
     <a class="marca" href="#inicio" aria-label="Haras Nova Canaã, início"><img src="fotos/logo-marca.webp" alt="" width="390" height="294"><span>Haras Nova Canaã</span></a>
     <nav class="menu" aria-label="Principal">
+      <a href="#inclusao" class="nav-inc">Inclusão</a>
       <a href="#experiencias">Experiências</a>
-      <a href="#inclusao">Inclusão</a>
       <a href="#agenda">Agenda</a>
       <a href="#avaliacoes">Avaliações</a>
       <a href="#duvidas">Dúvidas</a>
@@ -255,22 +335,36 @@ footer summary{cursor:pointer;font-weight:700;color:var(--cream);min-height:44px
 <main id="conteudo">
 <section class="hero" id="inicio" aria-labelledby="t-hero">
   <picture>
-    <source media="(max-width:720px)" srcset="fotos/por-do-sol-720.jpg">
+    <source media="(max-width:720px)" srcset="fotos/por-do-sol-960.jpg 960w, fotos/por-do-sol.jpg 1440w" sizes="100vw">
     <img src="fotos/por-do-sol.jpg" alt="Grupo a cavalo contemplando o pôr do sol no Haras Nova Canaã" width="1440" height="770" fetchpriority="high">
   </picture>
   <div class="wrap">
     <p class="eyebrow">Aldeia · Camaragibe · PE</p>
     <h1 id="t-hero">Veja o sol se pôr <em>a cavalo</em>, pertinho do Recife.</h1>
-    <p class="lead">Passeios em meio à natureza, cavalgada noturna com jantar campeiro, aulas de equitação e um atendimento que acolhe todo mundo, inclusive quem nunca montou.</p>
+    <p class="lead">Passeios na natureza, cavalgada noturna, aulas de equitação e um atendimento que acolhe todo mundo, inclusive quem nunca montou.</p>
+    <a class="selo-inc" href="#inclusao"><span class="peca" aria-hidden="true"></span>Atendimento inclusivo: PcD e neurodivergentes são muito bem-vindos</a>
     <div class="acoes">
       <a class="btn btn-wa" href="#reservar">Quero reservar meu passeio</a>
       <a class="btn btn-ghost" href="#agenda">Ver a agenda</a>
     </div>
-    <ul class="provas">
-      <li><span class="estrela" aria-hidden="true">★</span> 4,5 no Google · 47 avaliações</li>
-      <li>Para iniciantes e famílias</li>
-      <li>Atendimento inclusivo</li>
-    </ul>
+    <p class="provas"><span class="estrela" aria-hidden="true">★</span> 4,5 no Google · 47 avaliações</p>
+  </div>
+</section>
+
+<section class="inc-sec" id="inclusao" aria-labelledby="t-inc">
+  <div class="wrap inc">
+    <div class="rv">
+      <p class="eyebrow">Atendimento inclusivo</p>
+      <h2 id="t-inc">Aqui, todo mundo monta no seu tempo.</h2>
+      <p class="lead">O “C” colorido da nossa marca não está ali por acaso. Recebemos pessoas com deficiência, autistas e outras pessoas neurodivergentes com calma, paciência e escuta.</p>
+      <ul class="inc-cards">
+        <li><b>Conte antes</b><span>Pelo WhatsApp, diga quem vem e o que é importante para essa pessoa.</span></li>
+        <li><b>Preparamos tudo</b><span>Cavalo, ritmo e ambiente escolhidos para aquela visita.</span></li>
+        <li><b>Sem pressa</b><span>Chegar perto do cavalo já é uma conquista. Cada um no seu tempo.</span></li>
+      </ul>
+      <a class="btn btn-inc" href="#reservar" data-exp="Atendimento inclusivo" data-inc="1">Planejar uma visita inclusiva</a>
+    </div>
+    <div class="logo-box rv"><img src="fotos/logo-full.webp" alt="Logo do Haras Nova Canaã: cavalo laranja entre ramos de louro, com a letra C colorida como um quebra-cabeça" width="650" height="724" loading="lazy"></div>
   </div>
 </section>
 
@@ -278,187 +372,65 @@ footer summary{cursor:pointer;font-weight:700;color:var(--cream);min-height:44px
   <div class="wrap">
     <p class="eyebrow">Experiências</p>
     <h2 id="t-exp">Escolha o seu jeito de viver o haras</h2>
-    <p class="lead">Cavalos mansos, instrução durante todo o percurso e uma equipe que acompanha cada pessoa no ritmo dela.</p>
     <div class="grade">
-      <article class="exp rv">
-        <img src="fotos/por-do-sol-720.jpg" alt="Cavaleiros em fila ao entardecer" width="720" height="385" loading="lazy">
-        <div class="corpo">
-          <ul class="tags"><li>Fins de semana</li><li>Iniciantes</li></ul>
-          <h3>Passeio do pôr do sol</h3>
-          <p>Uma cavalgada guiada pela mata até o fim da tarde, com aquela vista que pede foto. O jeito mais procurado de conhecer o haras.</p>
-          <a class="lk" href="#reservar" data-exp="Passeio do pôr do sol">Consultar vagas →</a>
-        </div>
-      </article>
-      <article class="exp rv">
-        <img src="fotos/riacho-720.jpg" alt="Riacho entre pedras e vegetação" width="720" height="396" loading="lazy">
-        <div class="corpo">
-          <ul class="tags"><li>Day-use</li><li>Família</li></ul>
-          <h3>Passeio do Rio</h3>
-          <p>Day-use para toda a família: trilha a cavalo, banho de rio e café da manhã. Acontece em datas especiais da agenda.</p>
-          <a class="lk" href="#reservar" data-exp="Passeio do Rio (day-use)">Quero participar →</a>
-        </div>
-      </article>
-      <article class="exp rv">
-        <img src="fotos/fogueira-720.jpg" alt="Fogueira acesa à noite no haras, com cavalos ao fundo" width="720" height="372" loading="lazy" style="object-position:85% 50%">
-        <div class="corpo">
-          <ul class="tags"><li>Noite</li><li>Grupo</li></ul>
-          <h3>Cavalgada noturna</h3>
-          <p>Em grupo, à luz do luar, e terminando em um jantar campeiro. Uma noite diferente para ir com a família ou os amigos.</p>
-          <a class="lk" href="#reservar" data-exp="Cavalgada noturna com jantar campeiro">Quero participar →</a>
-        </div>
-      </article>
-      <article class="exp rv">
-        <img src="fotos/cha-720.jpg" alt="Mesa posta com mulheres reunidas para o chá da tarde" width="720" height="390" loading="lazy">
-        <div class="corpo">
-          <ul class="tags"><li>Só para mulheres</li></ul>
-          <h3>Chávalgada</h3>
-          <p>Um encontro só de mulheres: cavalgada e chá da tarde, com tempo para conversar, rir e desacelerar.</p>
-          <a class="lk" href="#reservar" data-exp="Chávalgada">Quero participar →</a>
-        </div>
-      </article>
-      <article class="exp rv">
-        <img src="fotos/cavalgada-720.jpg" alt="Casal cavalgando com camisetas do haras" width="720" height="352" loading="lazy">
-        <div class="corpo">
-          <ul class="tags"><li>Crianças e adultos</li></ul>
-          <h3>Aulas de equitação</h3>
-          <p>Para aprender a montar com segurança, do primeiro contato com o cavalo até ganhar confiança nas rédeas.</p>
-          <a class="lk" href="#reservar" data-exp="Aulas de equitação">Saber horários →</a>
-        </div>
-      </article>
-      <article class="exp rv">
-        <img src="fotos/jantar-campeiro-720.jpg" alt="Equipe do haras preparando o jantar campeiro" width="720" height="376" loading="lazy">
-        <div class="corpo">
-          <ul class="tags"><li>Eventos</li><li>Empresas</li></ul>
-          <h3>Cavalos para o seu evento</h3>
-          <p>Aniversários, confraternizações e eventos fora do haras: os cavalos e a equipe vão até você.</p>
-          <a class="lk" href="#reservar" data-exp="Locação de cavalos para evento">Pedir orçamento →</a>
-        </div>
-      </article>
+      <a class="exp" href="#reservar" data-exp="Passeio do pôr do sol"><img src="fotos/por-do-sol-720.jpg" srcset="fotos/por-do-sol-720.jpg 720w, fotos/por-do-sol-960.jpg 960w, fotos/por-do-sol.jpg 1440w" sizes="(max-width:900px) 75vw, 380px" alt="" width="720" height="385" loading="lazy"><span class="corpo"><span class="tag">Fins de semana</span><b>Passeio do pôr do sol</b><span>Cavalgada guiada até o fim da tarde.</span></span></a>
+      <a class="exp" href="#reservar" data-exp="Passeio do Rio (day-use)"><img src="fotos/riacho-720.jpg" srcset="fotos/riacho-720.jpg 720w, fotos/riacho-960.jpg 960w, fotos/riacho.jpg 1440w" sizes="(max-width:900px) 75vw, 380px" alt="" width="720" height="396" loading="lazy"><span class="corpo"><span class="tag">Day-use</span><b>Passeio do Rio</b><span>Trilha, banho de rio e café da manhã.</span></span></a>
+      <a class="exp" href="#reservar" data-exp="Cavalgada noturna com jantar campeiro"><img src="fotos/fogueira-720.jpg" srcset="fotos/fogueira-720.jpg 720w, fotos/fogueira-960.jpg 960w, fotos/fogueira.jpg 1440w" sizes="(max-width:900px) 75vw, 380px" alt="" width="720" height="372" loading="lazy" style="object-position:85% 50%"><span class="corpo"><span class="tag">Noite</span><b>Cavalgada noturna</b><span>À luz do luar, com jantar campeiro.</span></span></a>
+      <a class="exp" href="#reservar" data-exp="Chávalgada"><img src="fotos/cha-720.jpg" srcset="fotos/cha-720.jpg 720w, fotos/cha-960.jpg 960w, fotos/cha.jpg 1440w" sizes="(max-width:900px) 75vw, 380px" alt="" width="720" height="390" loading="lazy"><span class="corpo"><span class="tag">Só mulheres</span><b>Chávalgada</b><span>Cavalgada e chá da tarde.</span></span></a>
+      <a class="exp" href="#reservar" data-exp="Aulas de equitação"><img src="fotos/cavalgada-720.jpg" srcset="fotos/cavalgada-720.jpg 720w, fotos/cavalgada-960.jpg 960w, fotos/cavalgada.jpg 1440w" sizes="(max-width:900px) 75vw, 380px" alt="" width="720" height="352" loading="lazy"><span class="corpo"><span class="tag">Crianças e adultos</span><b>Aulas de equitação</b><span>Aprender a montar com segurança.</span></span></a>
+      <a class="exp" href="#reservar" data-exp="Locação de cavalos para evento"><img src="fotos/jantar-campeiro-720.jpg" srcset="fotos/jantar-campeiro-720.jpg 720w, fotos/jantar-campeiro-960.jpg 960w, fotos/jantar-campeiro.jpg 1440w" sizes="(max-width:900px) 75vw, 380px" alt="" width="720" height="376" loading="lazy"><span class="corpo"><span class="tag">Eventos</span><b>Cavalos para o seu evento</b><span>A equipe e os cavalos vão até você.</span></span></a>
     </div>
+    <p class="dica" aria-hidden="true">Deslize para ver mais →</p>
   </div>
 </section>
 
-<section class="alt" id="inclusao" aria-labelledby="t-inc">
-  <div class="wrap inc">
-    <div class="rv">
-      <p class="eyebrow">Atendimento inclusivo</p>
-      <h2 id="t-inc">Aqui, todo mundo monta no seu tempo.</h2>
-      <p class="lead">O “C” colorido da nossa marca não está ali por acaso. Recebemos pessoas com deficiência e neurodivergentes com calma, paciência e escuta.</p>
-      <ul>
-        <li>Conte antes, pelo WhatsApp, quem vem e o que é importante para essa pessoa.</li>
-        <li>A equipe prepara o cavalo, o ritmo e o momento certo de cada etapa.</li>
-        <li>Sem pressa e sem pressão: chegar perto do cavalo já é uma conquista.</li>
-      </ul>
-      <a class="btn btn-wa" href="#reservar" data-exp="Atendimento inclusivo" data-inc="1">Planejar uma visita inclusiva</a>
-    </div>
-    <div class="logo-box rv"><img src="fotos/logo-full.webp" alt="Logo do Haras Nova Canaã: cavalo laranja entre ramos de louro, com a letra C colorida como um quebra-cabeça" width="650" height="724" loading="lazy"></div>
-  </div>
-</section>
-
-<section id="agenda" aria-labelledby="t-ag">
+<section class="alt" id="agenda" aria-labelledby="t-ag">
   <div class="wrap">
     <p class="eyebrow">Agenda</p>
     <h2 id="t-ag">Próximas datas</h2>
-    <p class="lead">As vagas de cada evento são limitadas pelo número de cavalos. Garanta a sua pelo WhatsApp.</p>
     <ul class="agenda" id="lista-agenda">
-      <li class="ev rv" data-fim="2027-01-10">
-        <div class="data"><b>10</b><small>jan · dom</small></div>
-        <div><h3>Passeio do Rio</h3><p>Day-use para toda a família: trilha, banho de rio e café da manhã.</p></div>
-        <a class="btn btn-wa" href="#reservar" data-exp="Passeio do Rio (day-use) em 10/01">Reservar</a>
-      </li>
-      <li class="ev rv" data-fim="2027-01-23">
-        <div class="data"><b>23</b><small>jan · sáb</small></div>
-        <div><h3>Cavalgada noturna</h3><p>Em grupo, à luz do luar, com jantar campeiro.</p></div>
-        <a class="btn btn-wa" href="#reservar" data-exp="Cavalgada noturna em 23/01">Reservar</a>
-      </li>
-      <li class="ev rv" data-fim="2027-02-20">
-        <div class="data"><b>20</b><small>fev · sáb</small></div>
-        <div><h3>Chávalgada</h3><p>Encontro só de mulheres, com cavalgada e chá da tarde.</p></div>
-        <a class="btn btn-wa" href="#reservar" data-exp="Chávalgada em 20/02">Reservar</a>
-      </li>
-      <li class="ev fixo rv">
-        <div class="data"><b>Fins de semana</b></div>
-        <div><h3>Passeio do pôr do sol</h3><p>Nos demais fins de semana, sujeito a vagas.</p></div>
-        <a class="btn btn-wa" href="#reservar" data-exp="Passeio do pôr do sol">Consultar vagas</a>
-      </li>
+      <li class="ev" data-fim="2027-01-10"><div class="data"><b>10</b><small>jan · dom</small></div><div><h3>Passeio do Rio</h3><p>Trilha, banho de rio e café da manhã.</p></div><a class="btn btn-wa" href="#reservar" data-exp="Passeio do Rio (day-use) em 10/01" aria-label="Reservar o Passeio do Rio de 10 de janeiro">Reservar</a></li>
+      <li class="ev" data-fim="2027-01-23"><div class="data"><b>23</b><small>jan · sáb</small></div><div><h3>Cavalgada noturna</h3><p>À luz do luar, com jantar campeiro.</p></div><a class="btn btn-wa" href="#reservar" data-exp="Cavalgada noturna em 23/01" aria-label="Reservar a Cavalgada noturna de 23 de janeiro">Reservar</a></li>
+      <li class="ev" data-fim="2027-02-20"><div class="data"><b>20</b><small>fev · sáb</small></div><div><h3>Chávalgada</h3><p>Só mulheres: cavalgada e chá da tarde.</p></div><a class="btn btn-wa" href="#reservar" data-exp="Chávalgada em 20/02" aria-label="Reservar a Chávalgada de 20 de fevereiro">Reservar</a></li>
     </ul>
-    <p class="nota">Acompanhe as novidades no Instagram <a href="https://www.instagram.com/harasnovacanaa/" target="_blank" rel="noopener">@harasnovacanaa</a>.</p>
-  </div>
-</section>
-
-<section class="paper" id="como" aria-labelledby="t-como">
-  <div class="wrap">
-    <p class="eyebrow">Como funciona</p>
-    <h2 id="t-como">Do primeiro “oi” até a sela</h2>
-    <ol class="passos">
-      <li class="rv"><h3>Escolha a experiência</h3><p>Passeio, evento da agenda, aula ou locação.</p></li>
-      <li class="rv"><h3>Chame no WhatsApp</h3><p>Use o formulário abaixo: a mensagem já chega pronta, com data e número de pessoas.</p></li>
-      <li class="rv"><h3>Confirme a vaga</h3><p>A equipe confirma disponibilidade, valores e horário.</p></li>
-      <li class="rv"><h3>Chegue e aproveite</h3><p>Antes de montar, você recebe as orientações. Durante todo o percurso tem gente da equipe junto.</p></li>
-    </ol>
-    <div class="levar rv">
-      <h3>O que vestir e levar</h3>
-      <ul>
-        <li>Calça comprida confortável</li>
-        <li>Calçado fechado (tênis ou bota)</li>
-        <li>Protetor solar e repelente</li>
-        <li>Garrafinha de água</li>
-        <li>Roupa de banho e toalha, no Passeio do Rio</li>
-        <li>Celular carregado para as fotos</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="fotos" aria-labelledby="t-fotos">
-  <div class="wrap">
-    <p class="eyebrow">Conheça o haras</p>
-    <h2 id="t-fotos">Natureza, cavalos e gente que gosta de receber</h2>
-    <div class="midia">
-      <div class="video rv">
-        <video controls playsinline preload="none" poster="videos/conheca.jpg" width="540" height="960" aria-label="Vídeo de apresentação do Haras Nova Canaã">
-          <source src="videos/conheca.mp4" type="video/mp4">
-        </video>
-      </div>
-      <div class="galeria">
-        <figure class="gde rv"><img src="fotos/trilha.jpg" alt="Cavaleiro na trilha entre a vegetação" width="1440" height="710" loading="lazy"><figcaption>Trilha na mata</figcaption></figure>
-        <figure class="rv"><img src="fotos/banho-de-rio-720.jpg" alt="Visitantes no banho de rio" width="720" height="384" loading="lazy"><figcaption>Banho de rio</figcaption></figure>
-        <figure class="rv"><img src="fotos/lago-720.jpg" alt="Lago e área verde do haras" width="720" height="384" loading="lazy"><figcaption>Área de lazer</figcaption></figure>
-        <figure class="rv"><img src="fotos/riacho-720.jpg" alt="Riacho com pedras" width="720" height="396" loading="lazy"><figcaption>Riacho</figcaption></figure>
-        <figure class="rv"><img src="fotos/fogueira-720.jpg" alt="Fogueira à noite" width="720" height="372" loading="lazy"><figcaption>Noite campeira</figcaption></figure>
-        <figure class="rv"><img src="fotos/jantar-campeiro-720.jpg" alt="Equipe servindo o jantar campeiro" width="720" height="376" loading="lazy"><figcaption>Jantar campeiro</figcaption></figure>
-      </div>
-    </div>
+    <p class="nota">Nos demais fins de semana: <b>passeio do pôr do sol</b>, sujeito a vagas. Novidades no <a href="https://www.instagram.com/harasnovacanaa/" target="_blank" rel="noopener">@harasnovacanaa</a>.</p>
   </div>
 </section>
 
 <section class="paper" id="avaliacoes" aria-labelledby="t-av">
-  <div class="wrap">
-    <p class="eyebrow">Quem foi, recomenda</p>
-    <h2 id="t-av">O que dizem no Google</h2>
-    <div class="nota-g"><span class="num">4,5</span><div><span class="est">de 5 estrelas</span><br>47 avaliações no Google Maps</div></div>
-    <div class="depo">
-      <blockquote class="rv"><span class="s" aria-label="5 estrelas">★★★★★</span><p>“Muito legal, os instrutores são muito legais, os cavalos muito mansos, passeio animado.”</p><cite>Lara G.</cite></blockquote>
-      <blockquote class="rv"><span class="s" aria-label="5 estrelas">★★★★★</span><p>“Excelente passeio, boa recepção, cavalos bons de sela e de rédea!”</p><cite>Islan L.</cite></blockquote>
-      <blockquote class="rv"><span class="s" aria-label="5 estrelas">★★★★★</span><p>“Ótimo passeio, animais dóceis e bem tratados!! Equipe super atenciosa e cuidadosa!”</p><cite>Augusto F.</cite></blockquote>
-      <blockquote class="rv"><span class="s" aria-label="5 estrelas">★★★★★</span><p>“Amei o lugar, todos atenciosos, nos receberam muito bem.”</p><cite>Solange M. B.</cite></blockquote>
-      <blockquote class="rv"><span class="s" aria-label="5 estrelas">★★★★★</span><p>“Excelente lugar para aprender e andar a cavalo! Todos bastante atenciosos!”</p><cite>Alcides L.</cite></blockquote>
-      <blockquote class="rv"><span class="s" aria-label="5 estrelas">★★★★★</span><p>“Um lugar pra você que quer aproveitar um momento com a natureza.”</p><cite>Carlos A.</cite></blockquote>
+  <div class="wrap av">
+    <div class="video rv">
+      <video controls playsinline preload="none" poster="videos/conheca.jpg" width="540" height="960" aria-label="Vídeo de apresentação do Haras Nova Canaã">
+        <source src="videos/conheca.mp4" type="video/mp4">
+      </video>
     </div>
-    <p style="margin-top:24px"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></p>
+    <div>
+      <p class="eyebrow">Quem foi, recomenda</p>
+      <h2 id="t-av">4,5 no Google, com 47 avaliações</h2>
+      <div class="depo">
+        <blockquote><p>“Os instrutores são muito legais, os cavalos muito mansos, passeio animado.”</p><cite>Lara G.</cite></blockquote>
+        <blockquote><p>“Ótimo passeio, animais dóceis e bem tratados!! Equipe super atenciosa e cuidadosa!”</p><cite>Augusto F.</cite></blockquote>
+        <blockquote><p>“Excelente lugar para aprender e andar a cavalo! Todos bastante atenciosos!”</p><cite>Alcides L.</cite></blockquote>
+        <blockquote><p>“Excelente passeio, boa recepção, cavalos bons de sela e de rédea!”</p><cite>Islan L.</cite></blockquote>
+      </div>
+      <a class="lk-g" href="https://www.google.com/maps/search/?api=1&amp;query=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe" target="_blank" rel="noopener">Ver todas as avaliações no Google →</a>
+    </div>
   </div>
 </section>
 
 <section id="reservar" aria-labelledby="t-res">
   <div class="wrap reserva">
-    <div class="rv">
+    <div>
       <p class="eyebrow">Reservas</p>
       <h2 id="t-res">Monte seu pedido em 1 minuto</h2>
-      <p class="lead">Preencha o que souber. A mensagem abre no WhatsApp do haras já organizada, e a equipe responde com disponibilidade e valores.</p>
-      <p>Prefere falar direto?</p>
-      <a class="btn btn-ghost" id="wa-direto" href="https://wa.me/5581994689399?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Haras%20Nova%20Cana%C3%A3%20e%20quero%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp (81) 99468-9399</a>
+      <ol class="mini-passos">
+        <li>Escolha a experiência e a data.</li>
+        <li>A mensagem abre pronta no WhatsApp do haras.</li>
+        <li>A equipe confirma vaga, horário e valores.</li>
+      </ol>
+      <a class="btn btn-ghost" href="https://wa.me/5581994689399?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Haras%20Nova%20Cana%C3%A3%20e%20quero%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Falar direto: (81) 99468-9399</a>
     </div>
-    <form class="f rv" id="form" novalidate>
+    <form class="f" id="form" novalidate>
       <fieldset>
         <legend>Qual experiência?</legend>
         <div class="ops" id="ops-exp">
@@ -474,7 +446,7 @@ footer summary{cursor:pointer;font-weight:700;color:var(--cream);min-height:44px
         <div><label class="campo" for="data">Data desejada</label><input type="date" id="data" name="data"></div>
         <div><label class="campo" for="nome">Seu nome</label><input type="text" id="nome" name="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></div>
       </div>
-      <div class="linha">
+      <div class="linha duas">
         <div><label class="campo" for="adultos">Adultos</label><input type="number" id="adultos" name="adultos" min="0" max="60" inputmode="numeric" placeholder="0"></div>
         <div><label class="campo" for="criancas">Crianças</label><input type="number" id="criancas" name="criancas" min="0" max="60" inputmode="numeric" placeholder="0"></div>
       </div>
@@ -496,40 +468,31 @@ footer summary{cursor:pointer;font-weight:700;color:var(--cream);min-height:44px
 </section>
 
 <section class="paper" id="duvidas" aria-labelledby="t-faq">
-  <div class="wrap">
-    <p class="eyebrow">Dúvidas frequentes</p>
-    <h2 id="t-faq">Antes de vir</h2>
-    <div class="faq">
-      <details><summary>Nunca andei a cavalo. Posso fazer o passeio?</summary><p>Pode, sim. Os cavalos são mansos e você recebe as orientações antes de montar. Durante todo o percurso tem alguém da equipe acompanhando.</p></details>
-      <details><summary>Crianças podem participar?</summary><p>Podem. Há cavalos adequados para crianças e atividades pensadas para elas. Informe a idade no pedido de reserva para a equipe indicar a melhor experiência.</p></details>
-      <details><summary>Quanto custa?</summary><p>Os valores variam conforme a experiência, a data e o número de pessoas. Envie seu pedido pelo WhatsApp e a equipe responde com o valor exato.</p></details>
-      <details><summary>Preciso reservar com antecedência?</summary><p>Sim. As vagas dependem da quantidade de cavalos disponíveis, principalmente nos eventos da agenda. Quanto antes você chamar, mais fácil garantir a data.</p></details>
-      <details><summary>Existe alguma restrição para montar?</summary><p>Gestantes e pessoas com problemas de coluna, cardíacos ou outra condição de saúde devem conversar com a equipe antes de reservar, para avaliar a melhor opção com segurança.</p></details>
-      <details><summary>Como funciona o atendimento inclusivo?</summary><p>Conte no WhatsApp quem vem e o que é importante para essa pessoa. A equipe prepara o cavalo, o ritmo e o ambiente para que a experiência seja tranquila.</p></details>
-      <details><summary>Como chego ao haras?</summary><p>O haras fica em Aldeia, Camaragibe. Antes de sair, peça a localização pelo WhatsApp: a equipe indica o melhor caminho até a porteira.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="local" aria-labelledby="t-local">
-  <div class="wrap local">
-    <div class="rv">
-      <p class="eyebrow">Como chegar</p>
-      <h2 id="t-local">A gente te espera em Aldeia</h2>
-      <ul class="info">
-        <li><b>Onde</b><span>Aldeia, Camaragibe – PE</span></li>
-        <li><b>Reservas</b><span><a href="https://wa.me/5581994689399" target="_blank" rel="noopener">WhatsApp (81) 99468-9399</a></span></li>
-        <li><b>Instagram</b><span><a href="https://www.instagram.com/harasnovacanaa/" target="_blank" rel="noopener">@harasnovacanaa</a></span></li>
-      </ul>
-      <div class="acoes">
-        <a class="btn btn-wa" href="https://www.google.com/maps/search/?api=1&amp;query=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe" target="_blank" rel="noopener">Abrir no Google Maps</a>
-        <a class="btn btn-ghost" href="https://waze.com/ul?q=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe&amp;navigate=yes" target="_blank" rel="noopener">Ir com o Waze</a>
+  <div class="wrap duv">
+    <div>
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2 id="t-faq">Antes de vir</h2>
+      <div class="faq">
+        <details><summary>Nunca andei a cavalo. Posso ir?</summary><p>Pode, sim. Os cavalos são mansos e você recebe as orientações antes de montar. Durante todo o percurso tem alguém da equipe junto.</p></details>
+        <details><summary>Crianças podem participar?</summary><p>Podem. Há cavalos adequados para crianças. Informe a idade no pedido para a equipe indicar a melhor experiência.</p></details>
+        <details><summary>Quanto custa?</summary><p>Depende da experiência, da data e do número de pessoas. Envie o pedido pelo WhatsApp e a equipe responde com o valor exato.</p></details>
+        <details><summary>O que vestir e levar?</summary><p>Calça comprida, calçado fechado, protetor solar, repelente e água. No Passeio do Rio, roupa de banho e toalha.</p></details>
+        <details><summary>Existe restrição para montar?</summary><p>Gestantes e pessoas com problemas de coluna, cardíacos ou outra condição de saúde devem falar com a equipe antes de reservar.</p></details>
       </div>
     </div>
-    <div class="mapa rv"><iframe title="Mapa com a localização do Haras Nova Canaã" src="https://maps.google.com/maps?q=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div id="local">
+      <p class="eyebrow">Como chegar</p>
+      <h2>Aldeia, Camaragibe – PE</h2>
+      <p>Antes de sair, peça a localização pelo WhatsApp: a equipe indica o melhor caminho até a porteira.</p>
+      <div class="acoes">
+        <a class="btn btn-wa" href="https://www.google.com/maps/search/?api=1&amp;query=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe" target="_blank" rel="noopener">Google Maps</a>
+        <a class="btn btn-ghost" href="https://waze.com/ul?q=Haras%20Nova%20Cana%C3%A3%20Aldeia%20Camaragibe&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+      </div>
+    </div>
   </div>
 </section>
 </main>
+
 
 <footer>
   <div class="wrap">
