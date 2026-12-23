@@ -12,14 +12,14 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 - Fundadora e responsável pedagógica: Chaiane Sales Vicente (diagnósticos, estruturação comercial, Customer Success, CRM e IA no atendimento)
 - Equipe: Marcel (responsável técnico e implantação) e Natan (estratégia de métricas e dados)
 - Reconhecimento: Hall da Fama da Crazy University (Datacrazy), dez/2026, por concluir 100% das trilhas
-- Primeiro passo sugerido: Raio-X Digital (R$ 97), diagnóstico online de 15 minutos
+- Primeiro passo sugerido: Boletim da Escola (R$ 97), diagnóstico online de 15 minutos
 - Site: https://corujacriativatech.com.br/
 
 ## Páginas principais
 - [Início](https://corujacriativatech.com.br/): o que a Coruja faz e os cinco pilares da estruturação comercial
 - [Serviços](https://corujacriativatech.com.br/servicos/): estruturação comercial e os demais serviços
 - [Sobre](https://corujacriativatech.com.br/sobre/): quem conduz e a equipe
-- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre a Coruja, estruturação comercial, rematrícula, CRM, IA no atendimento e Raio-X
+- [Perguntas frequentes](https://corujacriativatech.com.br/perguntas/): respostas diretas sobre a Coruja, estruturação comercial, rematrícula, CRM, IA no atendimento e Boletim da Escola
 - [Ferramentas recomendadas](https://corujacriativatech.com.br/ferramentas/): CRM, automação e IA para escolas, e quando cada uma faz sentido (alguns links são de parceria)
 - [Loja](https://corujacriativatech.com.br/loja/): kits de prompts de IA e guias para atender as gerações Z e Alpha
 - [Blog](https://corujacriativatech.com.br/blog/): artigos sobre captação, rematrícula, experiência do cliente, IA e gerações
@@ -35,7 +35,7 @@ A Coruja começa pelo que a escola já faz bem: se não funcionasse, a escola n�
 
 ## Produtos
 - [Política de IA para escolas](https://corujacriativatech.com.br/politica-de-ia/): política de uso de inteligência artificial em uma página, escrita com a equipe da escola, para publicar no site (onde a IA é usada, passagem para humano, dados das crianças, uso pelos alunos, papel do professor e acessibilidade).
-- [Raio-X Digital](https://corujacriativatech.com.br/raio-x/): diagnóstico online do atendimento e da rematrícula em 5 áreas, com relatório por e-mail, 5 ações escolhidas pelas respostas e comparação de antes e depois ao refazer; perguntas ajustadas para escolas, cursos livres e escolas de idiomas (R$ 97).
+- [Boletim da Escola](https://corujacriativatech.com.br/boletim-da-escola/): diagnóstico online do atendimento e da rematrícula em 5 áreas, com relatório por e-mail, 5 ações escolhidas pelas respostas e comparação de antes e depois ao refazer; perguntas ajustadas para escolas, cursos livres e escolas de idiomas (R$ 97).
 
 ## Case
 - [Antes e depois: estruturação comercial e de CS em 90 dias](https://corujacriativatech.com.br/casos/estruturacao-comercial-e-cs/): case real e anonimizado de um negócio de educação que só tinha WhatsApp, site e Instagram. Entregas: funil comercial no CRM, ciclo de Customer Success com NPS, plano de carreira, gestão por setor e assistente digital de matrículas.

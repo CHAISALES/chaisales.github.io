@@ -37,9 +37,9 @@
       o: ['comercial', 'produtos']
     },
     produtos: {
-      q: 'Raio-X Digital e Loja',
-      t: 'O <b>Raio-X Digital</b> é um diagnóstico de como a sua escola atende e acompanha as famílias. Na <b>Loja</b> ficam o guia Da mensagem à matrícula e os kits de prompts para a equipe.',
-      l: [['Raio-X Digital', '/raio-x/'], ['Loja', '/loja/']],
+      q: 'Boletim da Escola e Loja',
+      t: 'O <b>Boletim da Escola</b> é um diagnóstico de como a sua escola atende e acompanha as famílias. Na <b>Loja</b> ficam o guia Da mensagem à matrícula e os kits de prompts para a equipe.',
+      l: [['Boletim da Escola', '/boletim-da-escola/'], ['Loja', '/loja/']],
       o: ['comercial', 'pessoa']
     },
     crm: {
@@ -56,7 +56,7 @@
     },
     preco: {
       q: 'Quanto custa?',
-      t: 'A consultoria é sob proposta, porque depende do tamanho da instituição e do que ela já tem funcionando. O Raio-X Digital custa R$ 97 e o ebook R$ 27. Para uma proposta, o melhor é conversar com a Chaiane.',
+      t: 'A consultoria é sob proposta, porque depende do tamanho da instituição e do que ela já tem funcionando. O Boletim da Escola custa R$ 97 e o ebook R$ 27. Para uma proposta, o melhor é conversar com a Chaiane.',
       w: 'Quero saber o investimento da estruturação comercial.',
       o: ['comercial', 'produtos']
     },
@@ -85,7 +85,7 @@
     ['tempo', /(quanto tempo|prazo|demora|dura)/],
     ['rematricula', /(rematr[ií]cula|evas[aã]o|perd(er|endo)|cancel|reten[cç][aã]o|sa[ií]ram|transfer)/],
     ['ia', /(\bia\b|intelig[eê]ncia artificial|chatgpt|rob[oô]|agente|automa)/],
-    ['produtos', /(raio|diagn[oó]stico|loja|kit|produto)/],
+    ['produtos', /(raio|boletim|diagn[oó]stico|loja|kit|produto)/],
     ['conteudo', /(ebook|e-book|livro|artigo|blog|conte[uú]do|material|guia)/],
     ['comercial', /(comercial|vend|matr[ií]cula|capta|funil|atendimento|secretaria|estrutur|consultoria|processo)/],
     ['pessoa', /(whats|falar|contato|telefone|e-?mail|humano|pessoa|chaiane|ligar)/]

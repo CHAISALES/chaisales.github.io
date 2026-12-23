@@ -9,7 +9,7 @@
     pixel: '1422703696346136',    // ex.: '123456789012345' (Meta Pixel)
     clarity: 'z1zgwv0edg'   // ex.: 'abcd1234ef'      (Microsoft Clarity)
   };
-  var RAIOX = { currency: 'BRL', value: 97, items: [{ item_id: 'raio-x-digital', item_name: 'Raio-X Digital', price: 97 }] };
+  var RAIOX = { currency: 'BRL', value: 97, items: [{ item_id: 'raio-x-digital', item_name: 'Boletim da Escola', price: 97 }] };
 
   var w = window, d = document, KEY = 'coruja-consent', UKEY = 'coruja-utm';
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -92,7 +92,7 @@
     try { w.navigator.sendBeacon(API, new Blob([JSON.stringify(o)], { type: 'text/plain;charset=utf-8' })); } catch (er) {}
   }
   function itemDaPagina() {
-    if (/^\/raio-x\/?(index\.html)?$/.test(path)) return 'raiox';
+    if (/^\/(raio-x|boletim-da-escola)\/?(index\.html)?$/.test(path)) return 'raiox';
     if (/^\/selo\//.test(path)) return 'selo';
     if (/^\/trilha\//.test(path)) return 'trilha';
     if (/^\/loja\//.test(path)) return 'loja';
@@ -110,9 +110,9 @@
 
   function pageEvents(metaOnly) {
     var ga = !metaOnly;
-    if (path === '/raio-x/' || path === '/raio-x/index.html')
-      track(ga && 'view_item', RAIOX, M('ViewContent'), { content_name: 'Raio-X Digital', content_ids: ['raio-x-digital'], value: 97, currency: 'BRL' });
-    else if (path.indexOf('/raio-x/questionario') === 0)
+    if (path === '/boletim-da-escola/' || path === '/boletim-da-escola/index.html')
+      track(ga && 'view_item', RAIOX, M('ViewContent'), { content_name: 'Boletim da Escola', content_ids: ['raio-x-digital'], value: 97, currency: 'BRL' });
+    else if (path.indexOf('/boletim-da-escola/questionario') === 0)
       track(ga && 'raiox_questionario_aberto', {}, MC('QuestionarioAberto'));
     else if (path.indexOf('/servicos') === 0)
       track(ga && 'view_servicos', {}, M('ViewContent'), { content_name: 'Serviços' });
@@ -123,14 +123,14 @@
     if (!a) return;
     if (a.getAttribute('data-track')) track(a.getAttribute('data-track'), { link_url: a.href || '' });
     var h = a.href || '';
-    if (h.indexOf('pay.kiwify.com.br') >= 0) { decorate(a); track('begin_checkout', RAIOX, M('InitiateCheckout'), { content_name: 'Raio-X Digital', value: 97, currency: 'BRL' }); conta('checkout', { i: itemDoLink(h), f: primeira('clicou') ? 1 : 0 }); }
+    if (h.indexOf('pay.kiwify.com.br') >= 0) { decorate(a); track('begin_checkout', RAIOX, M('InitiateCheckout'), { content_name: 'Boletim da Escola', value: 97, currency: 'BRL' }); conta('checkout', { i: itemDoLink(h), f: primeira('clicou') ? 1 : 0 }); }
     else if (h.indexOf('wa.me/') >= 0) { track('contato_whatsapp', { page: path }, M('Contact'), { content_name: 'WhatsApp' }); conta('whatsapp', { f: primeira('whats') ? 1 : 0 }); }
     else if (h.indexOf('mailto:') === 0) track('contato_email', { page: path }, M('Contact'), { content_name: 'E-mail' });
     else if (/\/ebook\/?/.test(h)) track('clique_ebook', { page: path }, MC('CliqueEbook'));
   }, true);
 
   w.addEventListener('rx:enviado', function () {
-    track('generate_lead', { currency: 'BRL', value: 97, lead_source: 'raio-x' }, M('CompleteRegistration'), { content_name: 'Raio-X Digital', value: 97, currency: 'BRL' });
+    track('generate_lead', { currency: 'BRL', value: 97, lead_source: 'raio-x' }, M('CompleteRegistration'), { content_name: 'Boletim da Escola', value: 97, currency: 'BRL' });
   });
 
   /* ---------- 4. Banner de consentimento (só aparece se houver ferramenta ligada) ---------- */
