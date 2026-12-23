@@ -1,5 +1,5 @@
 /* Coruja Criativa Tech · medição do site (v2, 04/11/2026: contagem anônima própria para o painel /comercial/)
-   - Repassa a origem da visita (UTM) para o checkout da Kiwify, mesmo sem nenhuma ferramenta ligada.
+   - Guarda a origem da visita (UTM) por 30 dias para saber quais canais geram vendas (venda só por Pix, desde 23/12/2026).
    - GA4, Meta Pixel e Microsoft Clarity só ligam quando o ID estiver preenchido abaixo.
    - LGPD: GA4 roda em modo de consentimento (sem cookies até a pessoa aceitar); Pixel e Clarity só depois do aceite. */
 (function () {
@@ -37,15 +37,6 @@
   if (got.utm_source) { got.ts = Date.now(); set(UKEY, JSON.stringify(got)); utm = got; }
   else { try { utm = JSON.parse(get(UKEY) || 'null'); } catch (e) {} if (utm && Date.now() - utm.ts > 30 * 864e5) utm = null; }
 
-  function decorate(a) {
-    if (!utm || !a.href || a.href.indexOf('pay.kiwify.com.br') < 0) return;
-    try {
-      var u = new URL(a.href);
-      P.forEach(function (k) { if (utm[k] && !u.searchParams.get(k)) u.searchParams.set(k, utm[k]); });
-      if (!u.searchParams.get('src')) u.searchParams.set('src', utm.utm_source);
-      a.href = u.toString();
-    } catch (e) {}
-  }
 
   /* ---------- 2. Ferramentas (só com ID) ---------- */
   var anyTool = C.ga4 || C.pixel || C.clarity;
@@ -98,7 +89,8 @@
     if (/^\/loja\//.test(path)) return 'loja';
     return '';
   }
-  function itemDoLink(h) { return h.indexOf('LRc2RIx') >= 0 ? 'raiox' : h.indexOf('rbKe2An') >= 0 ? 'kit' : h.indexOf('TBvIycC') >= 0 ? 'ebook' : ''; }
+  // produto de um bloco de Pix, pelo QR Code dele
+  function itemDoPix(el) { var b = el.closest && el.closest('.pix-box'); var img = b && b.querySelector('img[src*="/assets/pix/"]'); var s = img ? img.getAttribute('src') : ''; return /raio-x|boletim/.test(s) ? 'raiox' : /kit-/.test(s) ? 'kit' : /guia/.test(s) ? 'ebook' : ''; }
   (function () { var it = itemDaPagina(); conta('pagina', { n: primeira('visita') ? 1 : 0, i: it, f: it ? (primeira('viu') ? 1 : 0) : 0 }); })();
 
   /* ---------- 3. Eventos do funil ---------- */
@@ -119,11 +111,15 @@
   }
 
   d.addEventListener('click', function (ev) {
-    var a = ev.target.closest && ev.target.closest('a,[data-track]');
+    var a = ev.target.closest && ev.target.closest('a,[data-track],summary,button');
     if (!a) return;
     if (a.getAttribute('data-track')) track(a.getAttribute('data-track'), { link_url: a.href || '' });
     var h = a.href || '';
-    if (h.indexOf('pay.kiwify.com.br') >= 0) { decorate(a); track('begin_checkout', RAIOX, M('InitiateCheckout'), { content_name: 'Boletim da Escola', value: 97, currency: 'BRL' }); conta('checkout', { i: itemDoLink(h), f: primeira('clicou') ? 1 : 0 }); }
+    var pixAbre = ev.target.closest && ev.target.closest('.pix-box > summary');
+    if (pixAbre && !pixAbre.parentNode.open) { var it = itemDoPix(pixAbre); track('begin_checkout', it === 'raiox' ? RAIOX : { currency: 'BRL' }, M('InitiateCheckout'), { content_name: it || 'produto', currency: 'BRL' }); conta('checkout', { i: it, f: primeira('checkout-' + it) ? 1 : 0 }); return; }
+    if (a.tagName === 'BUTTON' && a.closest && a.closest('.pix-box') && /copiar/i.test(a.textContent || '')) { var ic = itemDoPix(a); track('add_payment_info', { payment_type: 'pix', item: ic }, M('AddPaymentInfo'), { content_name: ic || 'produto' }); conta('pix_copiado', { i: ic }); return; }
+    if (h.indexOf('wa.me/') >= 0 && /Paguei/i.test(decodeURIComponent(h))) { track('pix_comprovante', { page: path }, MC('PixComprovante')); conta('pix_comprovante', { i: itemDaPagina() }); return; }
+    if (false) {}
     else if (h.indexOf('wa.me/') >= 0) { track('contato_whatsapp', { page: path }, M('Contact'), { content_name: 'WhatsApp' }); conta('whatsapp', { f: primeira('whats') ? 1 : 0 }); }
     else if (h.indexOf('mailto:') === 0) track('contato_email', { page: path }, M('Contact'), { content_name: 'E-mail' });
     else if (/\/ebook\/?/.test(h)) track('clique_ebook', { page: path }, MC('CliqueEbook'));
@@ -152,7 +148,6 @@
   w.corujaCookies = function () { if (anyTool) banner(); };
 
   function ready() {
-    Array.prototype.forEach.call(d.querySelectorAll('a[href*="pay.kiwify.com.br"]'), decorate);
     if (!anyTool) return;
     pageEvents(false);
     if (consent === 'all') startMarketing();
