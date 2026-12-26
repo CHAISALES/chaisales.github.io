@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Rádio da Coruja</title><meta name="robots" content="noindex">
+<meta name="description" content="A playlist da Coruja Criativa Tech para ouvir enquanto trabalha.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon.png" sizes="32x32"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#F4F1EA">
+<style>
+@font-face{font-family:Fraunces;src:url(/assets/fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:#F4F1EA;color:#0E2B31;font:16px/1.5 Inter,system-ui,sans-serif;display:grid;align-content:center;padding:24px 16px}
+main{width:100%;max-width:560px;margin:0 auto}
+.topo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;border-bottom:2px solid #0E2B31;padding:0 4px}
+h1{font:600 clamp(30px,8vw,44px)/1.05 Fraunces,Georgia,serif;margin:0 0 6px}
+.topo p{margin:0 0 18px;color:#3F5A60}
+.topo img{width:96px;height:auto;display:block;transform-origin:50% 100%;margin-bottom:-3px}
+.tocando .topo img{animation:danca .9s ease-in-out infinite alternate}@keyframes danca{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+#caixa{margin-top:20px;border-radius:14px;overflow:hidden}
+.lig{display:block;width:100%;min-height:64px;border:0;border-radius:14px;background:#0E2B31;color:#fff;font:600 18px Inter,sans-serif;cursor:pointer}
+.lig:hover{background:#17404a}:focus-visible{outline:3px solid #B24A27;outline-offset:3px}
+.nota{font-size:15px;color:#3F5A60;margin:16px 4px 0}a{color:#B24A27}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><main id="m">
+<div class="topo"><div><h1>Rádio da Coruja</h1><p>A playlist da equipe, para trabalhar junto.</p></div><img src="charles.webp" width="220" height="336" alt="Charles, a coruja de crochê, de fone de ouvido"></div>
+<div id="caixa"><button class="lig" id="lig">Ligar a rádio</button></div>
+<p class="nota" id="nota">O player é do Spotify, que usa cookies próprios. Ele só carrega quando você liga.</p>
+<noscript><p class="nota"><a href="https://open.spotify.com/playlist/14Rd0f492Ohf9PtVVxk9E2">Abrir a playlist no Spotify</a></p></noscript>
+</main>
+<script>
+(function(){
+var ID='14Rd0f492Ohf9PtVVxk9E2',caixa=document.getElementById('caixa'),nota=document.getElementById('nota'),m=document.getElementById('m'),feito=false;
+var AVISO='Se a música não começar, aperte o play. Deixe esta página aberta e volte para o sistema. Para ouvir as músicas inteiras, entre na sua conta do Spotify neste navegador. <a href="https://open.spotify.com/playlist/'+ID+'" target="_blank" rel="noopener">Abrir no Spotify</a>';
+// player simples, igual ao do Loireê, se o controle do Spotify não carregar
+function simples(){if(feito)return;feito=true;var f=document.createElement('iframe');f.src='https://open.spotify.com/embed/playlist/'+ID+'?utm_source=generator&theme=0';f.title='Playlist da Coruja no Spotify';f.width='100%';f.height='420';f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';f.style.cssText='border:0;display:block';caixa.innerHTML='';caixa.appendChild(f)}
+document.getElementById('lig').onclick=function(){
+ this.disabled=true;this.textContent='Carregando…';nota.innerHTML=AVISO;
+ window.onSpotifyIframeApiReady=function(api){if(feito)return;feito=true;caixa.innerHTML='<div id="sp"></div>';
+  api.createController(document.getElementById('sp'),{uri:'spotify:playlist:'+ID,width:'100%',height:420,theme:'dark'},function(c){
+   c.addListener('ready',function(){try{c.play()}catch(e){}});
+   c.addListener('playback_update',function(e){m.classList.toggle('tocando',!e.data.isPaused)})})};
+ var s=document.createElement('script');s.src='https://open.spotify.com/embed/iframe-api/v1';s.async=true;s.onerror=simples;document.head.appendChild(s);setTimeout(simples,6000)};
+})();
+</script></body></html>
