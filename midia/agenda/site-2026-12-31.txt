@@ -1,0 +1,14 @@
+MELHORIA DO SITE · 31/12/2026
+
+Página: https://corujacriativatech.com.br/servicos/
+Onde: título da chamada final, logo acima do botão "Falar com o consultor".
+
+Trecho atual:
+Qual é o maior gargalo da sua instituição hoje?
+
+Trecho novo:
+O que a sua instituição já faz bem e pode render mais?
+
+Motivo: a página abre com "Começamos pelo que a sua instituição já faz bem", mas fecha perguntando pelo problema. Com a troca, o fim confirma o começo e combina com a chamada final da página inicial. Também fica mais fácil puxar conversa por um acerto do que por uma falha.
+
+Observação: trecho conferido no código do site neste repositório, não na página aberta no navegador.
