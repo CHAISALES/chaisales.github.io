@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delícias da Lau</title>
+<meta name="claude:search" content="Site da Delícias da Lau, cozinha caseira com entrega. Mostra as especialidades e o cardápio do almoço e da noite; a pessoa escolhe os pratos e manda o pedido pronto pelo WhatsApp. Visual de bistrô, claro. Também chamado de cardápio digital.">
+<meta name="description" content="Cozinha caseira com entrega. Cardápio do almoço e da noite, com pedido pelo WhatsApp."><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Gloock;src:url(img/gloock.woff2);font-display:swap}@font-face{font-family:Jost;font-weight:400;src:url(img/jost400.woff2);font-display:swap}@font-face{font-family:Jost;font-weight:500;src:url(img/jost500.woff2);font-display:swap}@font-face{font-family:Jost;font-weight:600;src:url(img/jost600.woff2);font-display:swap}
+:root{--y:#f7dcd7;--r:#2c3e55;--b:#9b3a50;--az:#d6e3ec;--cr:#fbf6ee;--l:rgba(44,62,85,.2)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--r);font:400 18px/1.5 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(34px,5vw,48px)}p{margin:0}img{max-width:100%;display:block;height:auto}
+.band{padding:clamp(48px,7vw,96px) max(6vw,22px)}.in{max-width:1080px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 28px;border-radius:4px;border:0;background:var(--b);color:#fff;font:500 18px Jost;text-decoration:none;cursor:pointer;text-align:center}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div id="casa">
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(6vw,22px);min-height:68px;border-bottom:1px solid var(--l)}header a{color:var(--r);text-decoration:none}.nome{font:400 24px Gloock}header nav{display:flex;gap:22px}header nav a{min-height:44px;display:flex;align-items:center;font-weight:500}
+.topo{display:grid;grid-template-columns:1fr 1fr;background:var(--cr);min-height:min(78vh,680px)}.topo>div{padding:clamp(40px,6vw,88px) max(6vw,22px);align-self:center}.topo h1{font-size:clamp(42px,5.4vw,70px)}.topo p{margin:18px 0 28px;font-size:20px;max-width:32ch}.topo img{width:100%;height:100%;object-fit:cover}
+@media(max-width:720px){.topo{grid-template-columns:1fr;min-height:0}.topo img{height:auto;aspect-ratio:1/1;grid-row:1}.topo>div{padding-block:36px 44px}header nav a:first-child{display:none}}
+</style>
+<header><a class="nome" href="#inicio">Delícias da Lau</a><nav><a href="#especialidades">Especialidades</a><a href="#cardapio">Cardápio</a></nav></header>
+<main>
+<section class="topo" id="inicio"><div><h1>Cozinha caseira, entregue na sua casa</h1><p>Parmegiana, lasanha, feijoada e o prato do dia, no almoço e à noite.</p><a class="btn" href="#cardapio">Ver cardápio</a></div><img src="img/porta.jpg" alt="Desenho de uma porta azul com uma sacola de entrega da Lau na entrada" width="1080" height="1350"></section>
+<style>
+.esp{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,4vw,52px);margin-top:34px}.esp img{width:100%;border-radius:6px}.esp h3{font-size:30px;margin:18px 0 6px}
+@media(max-width:720px){.esp{grid-template-columns:1fr}}
+</style>
+<section class="band" id="especialidades"><div class="in"><h2>Especialidades da casa</h2><div class="esp"><div><img src="https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800&amp;h=800&amp;fit=crop&amp;q=80&amp;auto=format" alt="Parmegiana com molho de tomate e queijo" width="800" height="800" loading="lazy"><h3>Parmegiana</h3><p>Frango empanado, queijo e molho de tomate. No almoço e à noite.</p></div><div><img src="https://images.unsplash.com/photo-1619895092538-128341789043?w=800&amp;h=800&amp;fit=crop&amp;q=80&amp;auto=format" alt="Fatia de lasanha com manjericão" width="800" height="800" loading="lazy"><h3>Lasanha</h3><p>Artesanal, montada em camadas. Sai à noite.</p></div><div><img src="https://images.unsplash.com/photo-1627906327792-4ede6149189f?w=800&amp;h=800&amp;fit=crop&amp;q=80&amp;auto=format" alt="Tigela de feijão preto com carne" width="800" height="800" loading="lazy"><h3>Feijoada</h3><p>Completa. O dia é confirmado pelo WhatsApp.</p></div></div><p style="font-size:15px;margin-top:26px">Fotos ilustrativas.</p></div></section>
+<style>
+.card{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,84px);margin-top:36px}.card h3{font-size:31px}.card .n{margin:6px 0 16px}.it{display:grid;grid-template-columns:1fr auto auto;gap:0 18px;align-items:center;border-top:1px solid var(--l);padding:13px 0;min-height:74px}.it b{font-weight:500;font-size:20px;line-height:1.25;display:block}.it small{font-size:16px}.v{font-weight:500;white-space:nowrap}
+.q{display:flex;align-items:center}.q button{width:44px;height:44px;border:1px solid var(--r);background:none;color:var(--r);border-radius:50%;font:400 24px/1 Jost;cursor:pointer}.q button:hover{background:var(--az)}.q output{width:34px;text-align:center;font-weight:600}
+@media(max-width:720px){.card{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cardapio"><div class="in"><h2>Cardápio</h2><div class="card"><div><h3>Almoço</h3><p class="n">Com arroz, feijão, macarrão e salada. Os pratos mudam conforme o dia e o valor é confirmado no WhatsApp.</p><div id="almoco"></div></div><div><h3>Noite</h3><p class="n">Valores sem a entrega, que varia conforme o bairro.</p><div id="jantar"></div></div></div></div></section>
+<style>
+#pedido{background:var(--az)}form{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}label{font-weight:500;display:grid;gap:6px;align-content:start}.todo{grid-column:1/-1}input,select{font:400 17px Jost;padding:12px 14px;border:1px solid #6d8296;border-radius:4px;background:#fff;color:var(--r);width:100%;min-height:52px}
+#res{grid-column:1/-1;border-block:1px solid var(--r);padding:16px 0}#res ul{margin:0;padding:0;list-style:none}#res a{color:var(--b);font-weight:500}#aviso{grid-column:1/-1;color:var(--b);font-weight:600;min-height:1.5em}.nota{font-size:16px;grid-column:1/-1}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="pedido"><div class="in" style="max-width:780px"><h2>Seu pedido</h2><form id="f" novalidate><div id="res"><ul id="itens"></ul><p id="sub" style="font-weight:600;margin-top:6px"></p><p id="vazio">Nenhum prato escolhido. <a href="#cardapio">Ir para o cardápio</a></p></div>
+<label for="nome">Nome<input id="nome" autocomplete="given-name" maxlength="60"></label><label for="bairro">Bairro da entrega<input id="bairro" autocomplete="address-level3" maxlength="60"></label><label for="pag">Pagamento<select id="pag"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select></label><label for="obs">Observação (opcional)<input id="obs" maxlength="160" placeholder="Ex.: sem cebola"></label>
+<p id="aviso" role="alert"></p><a class="btn todo" id="enviar" href="https://wa.me/5581985901407" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><p class="nota">O WhatsApp abre com o pedido escrito, e você confere antes de enviar. Este site não guarda seus dados.</p></form></div></section>
+</main>
+<style>footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px;align-items:end}footer a{color:var(--r);display:inline-block;padding:8px 0}
+.barra{position:sticky;bottom:0;z-index:6;background:var(--r);color:#fff;padding:10px max(6vw,22px);display:flex;align-items:center;justify-content:space-between;gap:12px}.barra a{color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center}</style>
+<footer class="band" style="padding-block:48px"><div class="in"><div><div style="font:400 34px Gloock">Delícias da Lau</div><p>Cozinha caseira, somente entrega</p></div><div><a href="https://wa.me/5581985901407" target="_blank" rel="noopener">WhatsApp (81) 98590-1407</a><p>Instagram @deliciasdalau</p><p style="font-size:15px;margin-top:6px">Site por Coruja Criativa Tech</p></div></div></footer>
+<div class="barra" id="barra" hidden><span id="conta" aria-live="polite"></span><a href="#pedido">Revisar pedido</a></div>
+</div>
+
+<script>{
+// Para mostrar um valor no site, preencha "preco" (ex.: preco: 18.5). Com null, a Lau confirma no WhatsApp.
+const PRATOS=[
+ {id:'parm',n:'Parmegiana de frango',preco:null},{id:'figado',n:'Fígado acebolado',preco:null},{id:'peixe',n:'Filé de merluza',preco:null},{id:'bisteca',n:'Bisteca suína',preco:null},{id:'calabresa',n:'Calabresa',preco:null},{id:'feijoada',n:'Feijoada completa',d:'Dia a confirmar',preco:null},
+ {id:'burger',noite:1,n:'Hambúrguer artesanal',d:'Com batata frita',preco:20},{id:'combo',noite:1,n:'Combo dois hambúrgueres',d:'Com batata grande e refrigerante',preco:59.9},{id:'lasanha',noite:1,n:'Lasanha artesanal',preco:30},{id:'parmn',noite:1,n:'Frango à parmegiana',preco:25}];
+const $=i=>document.getElementById(i),q={},rs=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const row=p=>`<div class="it"><div><b>${p.n}</b>${p.d?`<small>${p.d}</small>`:''}</div><span class="v">${p.preco?rs(p.preco):''}</span><div class="q" role="group" aria-label="Quantidade de ${p.n}"><button type="button" id="m-${p.id}" data-p="${p.id}" data-v="-1" aria-label="Tirar ${p.n}" hidden>−</button><output id="q-${p.id}" hidden>0</output><button type="button" data-p="${p.id}" data-v="1" aria-label="Adicionar ${p.n}">+</button></div></div>`;
+$('almoco').innerHTML=PRATOS.filter(p=>!p.noite).map(row).join('');$('jantar').innerHTML=PRATOS.filter(p=>p.noite).map(row).join('');
+const sel=()=>PRATOS.filter(p=>q[p.id]),soma=()=>sel().reduce((a,p)=>a+(p.preco||0)*q[p.id],0),falta=()=>sel().some(p=>!p.preco),linha=p=>`${q[p.id]}x ${p.n}${p.noite?' (noite)':' (almoço)'}${p.preco?' - '+rs(p.preco*q[p.id]):''}`;
+function msg(){const v=i=>$(i).value.trim();let t='Oi, Lau! Quero fazer um pedido pelo site:\n\n'+sel().map(linha).join('\n');if(soma())t+='\nSubtotal'+(falta()?' dos pratos com preço':'')+', sem a entrega: '+rs(soma());
+ if(v('nome'))t+='\n\nNome: '+v('nome');if(v('bairro'))t+='\nBairro: '+v('bairro');t+='\nPagamento: '+$('pag').value;if(v('obs'))t+='\nObservação: '+v('obs');return t+'\n\nTem hoje? Qual o valor total com a entrega?'}
+function tudo(){const s=sel(),n=s.reduce((a,p)=>a+q[p.id],0);PRATOS.forEach(p=>{const k=q[p.id]||0;$('q-'+p.id).textContent=k;$('q-'+p.id).hidden=$('m-'+p.id).hidden=!k});
+ $('itens').innerHTML=s.map(p=>`<li>${linha(p)}</li>`).join('');$('sub').textContent=soma()?'Subtotal: '+rs(soma())+', sem a entrega'+(falta()?'. O valor do almoço é confirmado no WhatsApp.':''):'';$('vazio').hidden=n>0;$('barra').hidden=!n;
+ $('conta').textContent=n+(n>1?' itens':' item')+(soma()&&!falta()?', '+rs(soma()):'');$('enviar').href='https://wa.me/5581985901407?text='+encodeURIComponent(msg());if(n)$('aviso').textContent=''}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){q[b.dataset.p]=Math.min(20,Math.max(0,(q[b.dataset.p]||0)+ +b.dataset.v));tudo();if(b.hidden)b.parentNode.lastElementChild.focus()}});
+$('f').addEventListener('input',tudo);$('f').addEventListener('submit',e=>e.preventDefault());
+$('enviar').addEventListener('click',e=>{const f=!sel().length?'Escolha pelo menos um prato no cardápio.':!$('nome').value.trim()?'Escreva seu nome.':!$('bairro').value.trim()?'Escreva o bairro da entrega.':'';if(f){e.preventDefault();$('aviso').textContent=f}});
+const st=()=>({q,c:['nome','bairro','pag','obs'].map(i=>[i,$(i).value])}),ini=d=>{if(d&&d.q){Object.assign(q,d.q);d.c.forEach(([i,v])=>$(i).value=v)}tudo()};
+const h=window.claude&&window.claude.hot;if(h){h.snapshot&&h.snapshot(st);h.ready?h.ready(ini):ini(h.data)}else ini();
+}</script></body></html>
