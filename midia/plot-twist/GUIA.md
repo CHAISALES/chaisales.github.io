@@ -22,7 +22,9 @@ python3 plot_twist.py --linhas "A FAMÍLIA|NÃO SUMIU.|ELA ESTAVA|ESPERANDO|A SU
 | igreja | igreja azul, São Lourenço da Mata | dia comum |
 | praia | jangadas | lazer: no máximo 1 vez por mês |
 
-- Nunca repita a cena do plot twist anterior.
+- **Nunca repita uma foto de fundo** (regra da Chai, 01 e 02/01/2027). Foto que já saiu no Instagram não volta, nem meses depois.
+- Já usadas: marco-zero (08/12/2026), igreja (24/12/2026), praia (aprovada em 27/12/2026). A mesa foi recusada três vezes. Ou seja, nenhuma cena pronta pode ser usada.
+- Sem foto nova em `fundos/novos/`, não faça plot twist: faça a mesma frase como criativo único.
 - Fotos novas de lugar enviadas pela Chai ficam em `fundos/novos/`. Use primeiro as que ainda não saíram, com `--fundo fundos/novos/arquivo.jpg`. A foto tem de ser dela, sem criança nem rosto em destaque.
 - Não gere imagem de lugar com IA e não pegue foto da internet.
 
@@ -38,5 +40,5 @@ Uma ou duas linhas curtas e UMA pergunta. Sem textão, sem emoji, sem chamada de
 ## Antes de mandar para o ok, abra a imagem e confira
 1. Parece foto de celular?
 2. Todas as letras e acentos legíveis, nada fora do papel?
-3. Cena diferente da anterior?
+3. Foto de fundo que nunca saiu?
 4. Nenhum resto de texto, logo ou desenho?
